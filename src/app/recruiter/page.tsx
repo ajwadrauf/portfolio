@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { cookies } from "next/headers";
+import { z } from "zod";
+import type { WorkplaceContent } from "@/components/recruiter/RecruiterPortfolioChapters";
 import { RecruiterCodeForm } from "@/components/recruiter/RecruiterAccess";
 import { RECRUITER_COOKIE, verifyRecruiterSession } from "@/lib/recruiterAccess";
 
@@ -11,6 +13,22 @@ export const metadata: Metadata = {
   description: "A role-specific portfolio walkthrough with recruiter access.",
   robots: { index: false, follow: false, nocache: true },
 };
+
+const workplaceSchema = z.object({
+  title: z.string(),
+  awards: z.array(z.object({ name: z.string(), distinction: z.string(), tone: z.enum(["gold", "silver"]) })),
+  examples: z.array(z.object({ title: z.string(), detail: z.string() })),
+});
+
+function readWorkplace(): WorkplaceContent {
+  const fallback = { title: "AI at work", awards: [], examples: [] };
+  try {
+    const parsed = workplaceSchema.safeParse(JSON.parse(process.env.RECRUITER_WORKPLACE ?? "{}"));
+    return parsed.success ? parsed.data : fallback;
+  } catch {
+    return fallback;
+  }
+}
 
 function readLabels() {
   try {
@@ -48,6 +66,7 @@ export default async function RecruiterPage({ searchParams }: {
       {Showcase ? (
         <Showcase
           {...readLabels()}
+          workplace={readWorkplace()}
           imageAvailable={Boolean(process.env.RECRUITER_SOCIAL_FRAME)}
           graphAvailable={Boolean(process.env.RECRUITER_COMFY_GRAPH)}
         />

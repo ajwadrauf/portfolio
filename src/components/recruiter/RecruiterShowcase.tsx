@@ -2,13 +2,15 @@
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import styles from "./recruiter-showcase.module.css";
+import { VeluneShowcase, WorkplaceAwards, WorkplaceExamples, WorkroomTour, type WorkplaceContent } from "./RecruiterPortfolioChapters";
 
 const chapters = [
-  { id: "campaign-production", label: "Campaign workflow", short: "Forge" },
+  { id: "campaign-production", label: "AI at work", short: "Work" },
+  { id: "workroom", label: "The Workroom", short: "Studio" },
+  { id: "velune", label: "VELUNE", short: "VELUNE" },
   { id: "persopot", label: "PersoPot app", short: "App" },
   { id: "connections", label: "Chrome & ChatGPT", short: "Tools" },
   { id: "social-production", label: "Social production", short: "Social" },
-  { id: "coaching-and-ownership", label: "Team adoption", short: "Teams" },
   { id: "discovery", label: "Search & discovery", short: "Search" },
 ] as const;
 
@@ -79,7 +81,7 @@ function Section({ index, title, detail, label, children }: { index: number; tit
   );
 }
 
-function ChapterIndex({ projectName }: { projectName: string }) {
+function ChapterIndex({ workplaceTitle }: { workplaceTitle: string }) {
   const [active, setActive] = useState<string>(chapters[0].id);
   const navRef = useRef<HTMLElement>(null);
 
@@ -124,8 +126,8 @@ function ChapterIndex({ projectName }: { projectName: string }) {
       <div className={styles.indexTitle}>Contents <span>{position} / {chapters.length}</span></div>
       <div className={styles.indexLinks}>
         {chapters.map(({ id, label, short }, i) => (
-          <a key={id} href={"#" + id} aria-label={i === 0 ? projectName : label} aria-current={active === id ? "location" : undefined}>
-            <span className={styles.fullLabel}>{i === 0 ? projectName : label}</span><span aria-hidden="true" className={styles.shortLabel}>{short}</span>
+          <a key={id} href={"#" + id} aria-label={i === 0 ? workplaceTitle : label} aria-current={active === id ? "location" : undefined}>
+            <span className={styles.fullLabel}>{i === 0 ? workplaceTitle : label}</span><span aria-hidden="true" className={styles.shortLabel}>{short}</span>
           </a>
         ))}
       </div>
@@ -364,7 +366,7 @@ function SocialGraph({ imageAvailable, graphAvailable }: { imageAvailable: boole
   );
 }
 
-export function RecruiterShowcase({ employer, role, projectName, result, imageAvailable, graphAvailable }: { employer: string; role: string; projectName: string; result: string; imageAvailable: boolean; graphAvailable: boolean }) {
+export function RecruiterShowcase({ employer, role, projectName, result, imageAvailable, graphAvailable, workplace }: { employer: string; role: string; projectName: string; result: string; imageAvailable: boolean; graphAvailable: boolean; workplace: WorkplaceContent }) {
   return (
     <main id="recruiter-main" className={styles.showcase}>
       <div className={styles.opening}>
@@ -372,8 +374,8 @@ export function RecruiterShowcase({ employer, role, projectName, result, imageAv
           <div>
             <p className={styles.label}>{employer} · {role}</p>
             <h1>AI in the<br />work itself.</h1>
-            <p>A campaign tool my team adopted, an app I shipped, and the workflows behind both.</p>
-            <a href="#campaign-production" className={styles.start}>Start with {projectName} <span aria-hidden="true">↓</span></a>
+            <p>How I use AI at Loblaw, the creative studio I built, and a consumer app I shipped.</p>
+            <a href="#campaign-production" className={styles.start}>Start with {workplace.title} <span aria-hidden="true">↓</span></a>
           </div>
           <div className={styles.heroArt} aria-hidden="true">
             <div className={styles.heroTile}><span>Campaign</span><i /><i /><i /><b>Ready for review <span>↗</span></b></div>
@@ -383,34 +385,31 @@ export function RecruiterShowcase({ employer, role, projectName, result, imageAv
         </div>
       </div>
       <div className={styles.body}>
-        <ChapterIndex projectName={projectName} />
+        <ChapterIndex workplaceTitle={workplace.title} />
         <div className={styles.chapters}>
-          <Section index={0} label={projectName} title="From brief to build." detail="One workflow for the marketer, campaign manager and developer.">
+          <Section index={0} label="Current workplace" title={workplace.title} detail="Building tools for campaign production and helping colleagues use AI in their own work.">
+            <WorkplaceAwards awards={workplace.awards} />
             <ForgeDemo projectName={projectName} />
             <div className={styles.result}><b>About one day</b><span>{result}</span></div>
+            <WorkplaceExamples examples={workplace.examples} />
           </Section>
-          <Section index={1} title="From a tab to a try-on." detail="I built PersoPot around a familiar decision: what would I actually wear?">
+          <Section index={1} title="The Workroom." detail="I built a creative workspace to take a product from artwork to campaign, motion and review.">
+            <WorkroomTour />
+          </Section>
+          <Section index={2} title="Wonder within." detail="An independent chocolate campaign. I directed the reveal and carried it into stills, social and film.">
+            <VeluneShowcase />
+          </Section>
+          <Section index={3} title="From a tab to a try-on." detail="I built PersoPot around a familiar decision: what would I actually wear?">
             <AppDemo />
             <ModelMap />
           </Section>
-          <Section index={2} title="Take the app where people already are." detail="Save while shopping in Chrome, or work with your wardrobe in ChatGPT.">
+          <Section index={4} title="Take the app where people already are." detail="Save while shopping in Chrome, or work with your wardrobe in ChatGPT.">
             <Connections />
           </Section>
-          <Section index={3} title="Direct the shot before the render." detail="Here’s the actual ComfyUI workflow behind a take for PersoPot’s social campaign. Click a stage to see what it does.">
+          <Section index={5} title="Direct the shot before the render." detail="Here’s the actual ComfyUI workflow behind a take for PersoPot’s social campaign. Click a stage to see what it does.">
             <SocialGraph imageAvailable={imageAvailable} graphAvailable={graphAvailable} />
           </Section>
-          <Section index={4} title="Teach it. Hand it over." detail="I built a campaign QA workflow with a colleague. They can now run it independently.">
-            <ol className={styles.teamFlow}>
-              <li><b>Watch the work</b><span>Start with how the team already checks a campaign.</span></li>
-              <li><b>Build it together</b><span>Walk through a real brief and agree on what needs human review.</span></li>
-              <li><b>Give them the controls</b><span>Let the owner run it themselves and bring back what needs improving.</span></li>
-            </ol>
-            <details className={styles.details}>
-              <summary>How I assess tools for the agency</summary>
-              <p>I test whether a provider fits production, ask how it handles data and retention, and document where approval and human review have to sit.</p>
-            </details>
-          </Section>
-          <Section index={5} title="What I still want to prove." detail="Can the people looking for an outfit solution find PersoPot and use it?">
+          <Section index={6} title="What I still want to prove." detail="Can the people looking for an outfit solution find PersoPot and use it?">
             <div className={styles.discovery}>
               <div><b>On PersoPot today</b><p>Search-friendly homepage, crawlable FAQ and a public sitemap.</p></div>
               <div><b>Next experiment</b><p>Publish a photo try-on guide and an outfit comparison guide. Measure which searches lead to a first try-on.</p></div>
