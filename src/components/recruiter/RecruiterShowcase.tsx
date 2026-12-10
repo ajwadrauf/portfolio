@@ -14,7 +14,6 @@ const chapters = [
 
 const storeUrl = "https://apps.apple.com/ca/app/persopot/id6817541024";
 const chromeUrl = "https://chromewebstore.google.com/detail/jbjmknhkoeokgbnmlkaopnlafmihghhp";
-const archiveUrl = "https://cloud.comfy.org/#5b63fd87-79a9-4feb-b175-14f51262e737";
 const wearable = "/homepage/persopot-navy.webp";
 const appStoreImage = (path: string) => "https://is1-ssl.mzstatic.com/image/thumb/" + path + "/400x0w.jpg";
 
@@ -329,7 +328,7 @@ const stillNodes = [
 ];
 const stillPaths = ["M 15 32 V 38 H 50 V 45", "M 30 60 H 35", "M 65 60 H 70", "M 85 76 V 90", "M 30 15 H 95 V 91"];
 
-function SocialGraph({ imageAvailable }: { imageAvailable: boolean }) {
+function SocialGraph({ imageAvailable, graphAvailable }: { imageAvailable: boolean; graphAvailable: boolean }) {
   const [graph, setGraph] = useState<"motion" | "still">("motion");
   const [node, setNode] = useState(4);
   const motion = graph === "motion";
@@ -353,7 +352,7 @@ function SocialGraph({ imageAvailable }: { imageAvailable: boolean }) {
           ))}
         </div>
         <div className={styles.graphDetails} aria-live="polite"><b>{nodes[node].label}</b><p>{nodes[node].detail}</p></div>
-        <div className={styles.graphFoot}><span>Stages grouped from the saved graph</span><JumpLink href={motion ? archiveUrl : "https://cloud.comfy.org/#8e231a43-ccb1-4fd4-879b-341e8d5d6fb5"}>Open in Comfy Cloud</JumpLink></div>
+        <div className={styles.graphFoot}><span>Stages grouped from the saved graph</span>{motion ? (graphAvailable && <a className={styles.link} href="/recruiter/comfy-graph" download>Download run graph ↓</a>) : <JumpLink href="https://cloud.comfy.org/#8e231a43-ccb1-4fd4-879b-341e8d5d6fb5">Open in Comfy Cloud</JumpLink>}</div>
       </div>
       {imageAvailable && motion && (
         <figure className={styles.socialShot}>
@@ -365,7 +364,7 @@ function SocialGraph({ imageAvailable }: { imageAvailable: boolean }) {
   );
 }
 
-export function RecruiterShowcase({ employer, role, projectName, result, imageAvailable }: { employer: string; role: string; projectName: string; result: string; imageAvailable: boolean }) {
+export function RecruiterShowcase({ employer, role, projectName, result, imageAvailable, graphAvailable }: { employer: string; role: string; projectName: string; result: string; imageAvailable: boolean; graphAvailable: boolean }) {
   return (
     <main id="recruiter-main" className={styles.showcase}>
       <div className={styles.opening}>
@@ -398,7 +397,7 @@ export function RecruiterShowcase({ employer, role, projectName, result, imageAv
             <Connections />
           </Section>
           <Section index={3} title="Direct the shot before the render." detail="Here’s the actual ComfyUI workflow behind a take for PersoPot’s social campaign. Click a stage to see what it does.">
-            <SocialGraph imageAvailable={imageAvailable} />
+            <SocialGraph imageAvailable={imageAvailable} graphAvailable={graphAvailable} />
           </Section>
           <Section index={4} title="Teach it. Hand it over." detail="I built a campaign QA workflow with a colleague. They can now run it independently.">
             <ol className={styles.teamFlow}>

@@ -46,7 +46,11 @@ export default async function RecruiterPage({ searchParams }: {
         </div>
       </header>
       {Showcase ? (
-        <Showcase {...readLabels()} imageAvailable={Boolean(process.env.RECRUITER_SOCIAL_FRAME)} />
+        <Showcase
+          {...readLabels()}
+          imageAvailable={Boolean(process.env.RECRUITER_SOCIAL_FRAME)}
+          graphAvailable={Boolean(process.env.RECRUITER_COMFY_GRAPH)}
+        />
       ) : (
         <main id="recruiter-main" className="ar-recruiter-wrap ar-recruiter-locked">
           <h1>Have a recruiter code?</h1>
