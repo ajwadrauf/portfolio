@@ -3,11 +3,12 @@
 import { useEffect, useId, useRef, useState, type FormEvent, type Ref } from "react";
 import "./recruiter.css";
 
-const errors: Record<string, string> = {
-  invalid: "That code didn’t match. Check the code Ajwad shared with you.",
-  wait: "Too many attempts. Give it a few minutes and try again.",
-  unavailable: "Access is temporarily unavailable. Try again in a moment.",
-};
+const errors = new Map([
+  ["invalid", "That code didn’t match. Check the code Ajwad shared with you."],
+  ["wait", "Too many attempts. Give it a few minutes and try again."],
+  ["unavailable", "Access is temporarily unavailable. Try again in a moment."],
+]);
+const unavailable = "Access is temporarily unavailable. Try again in a moment.";
 
 export function RecruiterCodeForm({ initialError = "", inputRef }: {
   initialError?: string;
@@ -15,7 +16,7 @@ export function RecruiterCodeForm({ initialError = "", inputRef }: {
 }) {
   const id = useId();
   const [pending, setPending] = useState(false);
-  const [error, setError] = useState(errors[initialError] ?? "");
+  const [error, setError] = useState(errors.get(initialError) ?? "");
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -34,9 +35,9 @@ export function RecruiterCodeForm({ initialError = "", inputRef }: {
         return;
       }
       const data = await result.json().catch(() => null);
-      setError(errors[data?.error] ?? errors.unavailable);
+      setError(errors.get(data?.error) ?? unavailable);
     } catch {
-      setError(errors.unavailable);
+      setError(unavailable);
     } finally {
       setPending(false);
     }
