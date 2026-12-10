@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Instrument_Serif } from "next/font/google";
 import { HomeNav } from "@/components/HomeNav";
+import { RecruiterAccess } from "@/components/recruiter/RecruiterAccess";
 import { HomeCampaignGraph } from "@/components/home/HomeCampaignGraph";
 import { SmoothAnchors } from "@/components/home/SmoothAnchors";
 import { ViewportPreview } from "@/components/home/ViewportPreview";
@@ -250,6 +251,7 @@ export default function Home() {
           <a className="ar-link" href="#ar-top">Back to top ↑</a>
         </div>
       </footer>
+      <RecruiterAccess />
     </div>
   );
 }
