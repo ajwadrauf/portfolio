@@ -261,3 +261,9 @@
 .graph[data-graph="still"] button[data-node="2"] { grid-area: 2 / 2; }
 .graph[data-graph="still"] button[data-node="3"] { grid-area: 2 / 3; }
 .graph[data-graph="still"] button[data-node="4"] { grid-area: 3 / 3; }
+
+.copyCheck { padding: 10px 11px; margin: 0 0 10px; border-left: 3px solid #536bc7; background: #eff2fb; font-size: .82rem; }
+.copyCheck > b { color: #2a43a0; font-weight: 700; }
+.copyCheck p { line-height: 1.35; margin: 4px 0 0; }
+.copyCheck .fix { margin-top: 7px; background: #fff; border: 1px solid #c7d1ea; }
+.copyCheck .fix:hover { background: #e3e9fa; }

@@ -143,16 +143,17 @@ function ForgeDemo({ projectName }: { projectName: string }) {
   const [step, setStep] = useState(0);
   const [playing, setPlaying] = useState(false);
   const [tracked, setTracked] = useState(false);
+  const [copyAccepted, setCopyAccepted] = useState(false);
 
   useEffect(() => {
     if (!playing) return;
     const timer = window.setTimeout(() => {
-      if (step === 3 && !tracked) setTracked(true);
+      if (step === 3 && !copyAccepted) { setCopyAccepted(true); setTracked(true); }
       else if (step === forgeSteps.length - 1) setPlaying(false);
       else setStep(step + 1);
     }, 3200);
     return () => window.clearTimeout(timer);
-  }, [playing, step, tracked]);
+  }, [playing, step, copyAccepted]);
 
   function select(next: number) {
     setPlaying(false);
@@ -197,6 +198,11 @@ function ForgeDemo({ projectName }: { projectName: string }) {
         {step === 3 && (
           <div className={styles.brief}>
             <h3>Review before release</h3>
+            <div className={styles.copyCheck} aria-live="polite">
+              <b>{copyAccepted ? "Subject line approved" : "AI copy check · sample"}</b>
+              <p>{copyAccepted ? "20% off selected weekend favourites" : "“20% off sitewide” overstates the offer. The brief says selected items."}</p>
+              {!copyAccepted && <button type="button" className={styles.fix} onClick={() => setCopyAccepted(true)}>Use suggested wording</button>}
+            </div>
             <ul className={styles.lines}>
               <li><span aria-hidden="true">✓</span><b>Copy fits the layout</b><small>Passed</small></li>
               <li><span aria-hidden="true">✓</span><b>Offer dates match</b><small>Passed</small></li>
@@ -223,6 +229,7 @@ function ForgeDemo({ projectName }: { projectName: string }) {
             if (playing) { setPlaying(false); return; }
             setStep(0);
             setTracked(false);
+            setCopyAccepted(false);
             setPlaying(true);
           }}>{playing ? "Pause" : step === 0 ? "▶ Play walkthrough" : "↻ Replay"}</button>
           {step < forgeSteps.length - 1 && <button type="button" onClick={() => select(step + 1)}>Next <span aria-hidden="true">→</span></button>}
