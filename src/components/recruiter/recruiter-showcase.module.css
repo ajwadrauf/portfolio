@@ -196,7 +196,10 @@
 .graph path { fill: none; stroke: #94aaff; stroke-width: 1.5; vector-effect: non-scaling-stroke; }
 .graph button { border: 1px solid #7286a5; background: #253650; padding: 7px; text-align: left; border-radius: 5px; line-height: 1.1; color: #fff; cursor: pointer; overflow-wrap: anywhere; }
 .graph button:hover { background: #314971; }
-.graph button[aria-pressed="true"] { background: #d9e7af; border-color: #d9e7af; color: #1d2d27; }
+.graph button[aria-pressed="true"] {
+  background: #31475c; border-color: var(--lime); box-shadow: inset 3px 0 var(--lime);
+}
+.graph button:focus-visible { outline: 2px solid #e6efff; outline-offset: 2px; }
 .graph button b { display: block; font-size: .77rem; }
 .graph button small { display: block; margin-top: 4px; font-size: .67rem; opacity: .89; }
 .graph button[data-node="0"] { grid-area: 1 / 1; }
