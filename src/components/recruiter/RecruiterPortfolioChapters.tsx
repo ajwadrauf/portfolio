@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import styles from "./recruiter-showcase.module.css";
-import { weeklySalesCaseId } from "./RecruiterSalesCase";
+import { recruiterCaseHref } from "@/lib/recruiterCases";
 
 export type WorkplaceContent = {
   title: string;
@@ -68,7 +68,7 @@ export function WorkplaceAwards({ awards }: { awards: WorkplaceContent["awards"]
             <b>{name}</b>
             <span>{distinction}</span>
             {name === "AI Hackathon 2nd Place" && (
-              <a className={styles.awardCaseLink} href={"#" + weeklySalesCaseId}>Case study <span aria-hidden="true">↓</span></a>
+              <a className={styles.awardCaseLink} href={recruiterCaseHref("weekly-sales-update")}>Case study <span aria-hidden="true">↗</span></a>
             )}
           </div>
         </li>

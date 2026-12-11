@@ -2,8 +2,9 @@
 
 import { useState } from "react";
 import styles from "./recruiter-showcase.module.css";
+import { recruiterCaseHref } from "@/lib/recruiterCases";
 
-const sampleWeeks = [
+export const sampleWeeks = [
   { planned: 142, logged: 156, capacity: 192, forecast: 126 },
   { planned: 162, logged: 171, capacity: 202, forecast: 150 },
   { planned: 173, logged: 211, capacity: 192, forecast: 144 },
@@ -42,8 +43,8 @@ const opsExamples = [
 const plotMax = 240;
 const scale = (hours: number) => (hours / plotMax * 100) + "%";
 
-function WeeklyCapacity() {
-  const [view, setView] = useState<"history" | "scenario">("history");
+export function WeeklyCapacity({ initialView = "history" }: { initialView?: "history" | "scenario" }) {
+  const [view, setView] = useState<"history" | "scenario">(initialView);
   const [weekIndex, setWeekIndex] = useState(2);
   const [reserve, setReserve] = useState(25);
   const isScenario = view === "scenario";
@@ -123,7 +124,7 @@ function WeeklyCapacity() {
   );
 }
 
-function OpsPlaybook() {
+export function OpsPlaybook() {
   const [selected, setSelected] = useState(0);
   const example = opsExamples[selected];
   return (
@@ -150,6 +151,7 @@ export function RecruiterOperations() {
     <section id="loblaw-operations" className={styles.opsSection} aria-labelledby="loblaw-operations-title">
       <h3 id="loblaw-operations-title">Production operations</h3>
       <p>I built the capacity view so production leads could compare planned and logged hours and test 2027 staffing assumptions. A refresh guide kept the definitions and data checks in one place.</p>
+      <a className={styles.fullCaseLink} href={recruiterCaseHref("production-operations")}>Open the full operations dashboard <span aria-hidden="true">↗</span></a>
       <WeeklyCapacity />
       <OpsPlaybook />
     </section>

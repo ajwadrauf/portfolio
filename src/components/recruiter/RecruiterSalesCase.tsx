@@ -2,12 +2,13 @@
 
 import { useState } from "react";
 import styles from "./recruiter-showcase.module.css";
+import { recruiterCaseHref } from "@/lib/recruiterCases";
 
 export const weeklySalesCaseId = "weekly-sales-update";
 
 const views = ["Source inputs", "Evidence check", "Leadership readout"] as const;
 
-const sources = [
+export const sources = [
   { name: "Sales export", sample: "Sales +4% vs. previous week", review: "Reporting period confirmed", status: "Use" },
   { name: "Loyalty recap", sample: "Offer redemptions +12% vs. previous week", review: "Reporting period confirmed", status: "Use" },
   { name: "Paid media screenshot", sample: "2,400 clicks listed", review: "Date range is missing", status: "Hold" },
@@ -22,6 +23,7 @@ export function RecruiterSalesCase() {
       <p className={styles.label}>Hackathon case study</p>
       <h3 id="weekly-sales-title">Weekly Sales Update Assistant</h3>
       <p>We built a ChatGPT plugin to turn weekly inputs from 10+ teams into one sales update leadership could act on.</p>
+      <a className={styles.fullCaseLink} href={recruiterCaseHref("weekly-sales-update")}>Open the full weekly report <span aria-hidden="true">↗</span></a>
 
       <div className={styles.salesDemo}>
         <div className={styles.tourBar}>

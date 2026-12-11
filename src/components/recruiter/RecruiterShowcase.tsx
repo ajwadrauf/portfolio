@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import styles from "./recruiter-showcase.module.css";
+import { recruiterCaseHref } from "@/lib/recruiterCases";
 import { RecruiterOperations } from "./RecruiterOperations";
 import { RecruiterSalesCase } from "./RecruiterSalesCase";
 import { VeluneShowcase, WorkplaceAwards, WorkplaceExamples, WorkroomTour, type WorkplaceContent } from "./RecruiterPortfolioChapters";
@@ -393,6 +394,7 @@ export function RecruiterShowcase({ employer, role, projectName, result, imageAv
             <a className={styles.opsJump} href="#loblaw-operations">Jump to operations <span aria-hidden="true">↓</span></a>
             <WorkplaceAwards awards={workplace.awards} />
             <RecruiterSalesCase />
+            <a className={styles.fullCaseLink} href={recruiterCaseHref("badgeforge")}>Open the full {projectName} workspace <span aria-hidden="true">↗</span></a>
             <ForgeDemo projectName={projectName} />
             <div className={styles.result}><b>About one day</b><span>{result}</span></div>
             <RecruiterOperations />

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useId, useRef, useState, type FormEvent, type Ref } from "react";
+import { recruiterReturnPath } from "@/lib/recruiterCases";
 import "./recruiter.css";
 
 const errors = new Map([
@@ -10,11 +11,13 @@ const errors = new Map([
 ]);
 const unavailable = "Access is temporarily unavailable. Try again in a moment.";
 
-export function RecruiterCodeForm({ initialError = "", inputRef }: {
+export function RecruiterCodeForm({ initialError = "", inputRef, returnTo }: {
   initialError?: string;
   inputRef?: Ref<HTMLInputElement>;
+  returnTo?: string;
 }) {
   const id = useId();
+  const destination = recruiterReturnPath(returnTo);
   const [pending, setPending] = useState(false);
   const [error, setError] = useState(errors.get(initialError) ?? "");
 
@@ -28,10 +31,10 @@ export function RecruiterCodeForm({ initialError = "", inputRef }: {
       const result = await fetch("/api/recruiter-access", {
         method: "POST",
         headers: { Accept: "application/json" },
-        body: new URLSearchParams({ code: typeof code === "string" ? code : "" }),
+        body: new URLSearchParams({ code: typeof code === "string" ? code : "", returnTo: destination }),
       });
       if (result.ok) {
-        window.location.assign("/recruiter");
+        window.location.assign(destination);
         return;
       }
       const data = await result.json().catch(() => null);
@@ -45,6 +48,7 @@ export function RecruiterCodeForm({ initialError = "", inputRef }: {
 
   return (
     <form action="/api/recruiter-access" method="post" onSubmit={submit} className="ar-recruiter-form">
+      <input type="hidden" name="returnTo" value={destination} />
       <label htmlFor={id}>Recruiter code</label>
       <div className="ar-recruiter-fields">
         <input id={id} ref={inputRef} name="code" type="password" autoComplete="off"

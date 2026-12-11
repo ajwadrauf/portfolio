@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { recruiterReturnPath } from "@/lib/recruiterCases";
 import {
   RECRUITER_COOKIE,
   RECRUITER_SESSION_SECONDS,
@@ -28,14 +29,14 @@ function allowAttempt(request: Request) {
   return true;
 }
 
-function response(request: Request, status: number, error?: string) {
+function response(request: Request, status: number, error?: string, returnTo = "/recruiter") {
   const headers = { "Cache-Control": "private, no-store", "X-Robots-Tag": "noindex" };
   if (request.headers.get("accept")?.includes("application/json")) {
     return NextResponse.json(error ? { error } : { ok: true }, { status, headers });
   }
   return new NextResponse(null, {
     status: 303,
-    headers: { ...headers, Location: error ? "/recruiter?status=" + encodeURIComponent(error) : "/recruiter" },
+    headers: { ...headers, Location: error ? returnTo + "?status=" + encodeURIComponent(error) : returnTo },
   });
 }
 
@@ -53,13 +54,14 @@ export async function POST(request: Request) {
   const body = await request.text().catch(() => "");
   const form = new URLSearchParams(body);
   const code = form.get("code")?.trim() ?? "";
+  const returnTo = recruiterReturnPath(form.get("returnTo"));
   if (body.length > 1024 || !/^[a-zA-Z0-9-]{1,48}$/.test(code) || !verifyRecruiterCode(code)) {
-    return response(request, 401, "invalid");
+    return response(request, 401, "invalid", returnTo);
   }
   const session = createRecruiterSession();
-  if (!session) return response(request, 503, "unavailable");
+  if (!session) return response(request, 503, "unavailable", returnTo);
 
-  const unlocked = response(request, 200);
+  const unlocked = response(request, 200, undefined, returnTo);
   unlocked.cookies.set(RECRUITER_COOKIE, session, {
     httpOnly: true,
     secure: process.env.NODE_ENV === "production",
