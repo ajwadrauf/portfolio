@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import styles from "./recruiter-showcase.module.css";
+import { RecruiterOperations } from "./RecruiterOperations";
 import { VeluneShowcase, WorkplaceAwards, WorkplaceExamples, WorkroomTour, type WorkplaceContent } from "./RecruiterPortfolioChapters";
 
 const chapters = [
@@ -388,9 +389,11 @@ export function RecruiterShowcase({ employer, role, projectName, result, imageAv
         <ChapterIndex workplaceTitle={workplace.title} />
         <div className={styles.chapters}>
           <Section index={0} label="Current workplace" title={workplace.title} detail="Building tools for campaign production and helping colleagues use AI in their own work.">
+            <a className={styles.opsJump} href="#loblaw-operations">Jump to operations <span aria-hidden="true">↓</span></a>
             <WorkplaceAwards awards={workplace.awards} />
             <ForgeDemo projectName={projectName} />
             <div className={styles.result}><b>About one day</b><span>{result}</span></div>
+            <RecruiterOperations />
             <WorkplaceExamples examples={workplace.examples} />
           </Section>
           <Section index={1} title="The Workroom." detail="I built a creative workspace to take a product from artwork to campaign, motion and review.">

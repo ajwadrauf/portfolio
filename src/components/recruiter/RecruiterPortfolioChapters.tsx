@@ -75,11 +75,15 @@ export function WorkplaceAwards({ awards }: { awards: WorkplaceContent["awards"]
 
 export function WorkplaceExamples({ examples }: { examples: WorkplaceContent["examples"] }) {
   if (!examples.length) return null;
+  const topics = examples.map(example => example.title === "AI vendor evaluation" ? {
+    title: "AI vendor platform assessment",
+    detail: "Compare how a platform handles revisions, what each approved asset costs, and who owns review and support. Ask for written clarity on usage rights and data handling.",
+  } : example);
   return (
     <div id="coaching-and-ownership" className={styles.workplaceExamples}>
       <h3>How I help the team use AI</h3>
       <dl>
-        {examples.map(({ title, detail }) => (
+        {topics.map(({ title, detail }) => (
           <div key={title}>
             <dt>{title}</dt>
             <dd>{detail}</dd>
