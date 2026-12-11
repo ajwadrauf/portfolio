@@ -85,6 +85,18 @@ function Section({ chapter, title, detail, label, children }: { chapter: Chapter
   );
 }
 
+function GalleryFeature({ id, title, detail, children }: { id: string; title: string; detail: string; children: ReactNode }) {
+  return (
+    <article id={id} className={styles.galleryFeature} aria-labelledby={id + "-title"}>
+      <header className={styles.projectHeading}>
+        <h3 id={id + "-title"}>{title}</h3>
+        <p>{detail}</p>
+      </header>
+      {children}
+    </article>
+  );
+}
+
 function ChapterIndex() {
   const [active, setActive] = useState<string>(chapters[0].id);
   const navRef = useRef<HTMLElement>(null);
@@ -265,14 +277,17 @@ function AppDemo() {
 }
 
 function ModelMap() {
-  const [selected, setSelected] = useState(1);
   return (
     <div className={styles.models}>
-      <h3>What the models do</h3>
-      <div className={styles.stepRail} role="group" aria-label="PersoPot model roles">
-        {models.map(([name], i) => <button type="button" key={name} aria-pressed={i === selected} onClick={() => setSelected(i)}>{name}</button>)}
-      </div>
-      <p aria-live="polite"><b>{models[selected][1]}</b> <span>{models[selected][2]}</span></p>
+      <h4>What the models do</h4>
+      <dl>
+        {models.map(([name, model, description]) => (
+          <div key={name}>
+            <dt>{name}<span>{model}</span></dt>
+            <dd>{description}</dd>
+          </div>
+        ))}
+      </dl>
     </div>
   );
 }
@@ -376,10 +391,24 @@ export function RecruiterShowcase({ employer, role, projectName, result, imageAv
     <main id="recruiter-main" className={styles.showcase}>
       <div className={styles.opening}>
         <header className={styles.hero}>
-          <p className={styles.label}>{employer} · {role}</p>
-          <h1>Marketing AI in practice.</h1>
-          <p>How I build marketing workflows, help people use them independently, and decide what to test next.</p>
-          <a href="#campaign-production" className={styles.start}>Start with BadgeForge <span aria-hidden="true">↓</span></a>
+          <div className={styles.heroCopy}>
+            <p className={styles.label}>{employer} · {role}</p>
+            <h1>Marketing AI<br />in practice.</h1>
+            <p>How I build marketing workflows, help people use them independently, and decide what to test next.</p>
+            <div className={styles.heroLinks}>
+              <a href="#campaign-production" className={styles.start}>Start with BadgeForge <span aria-hidden="true">↓</span></a>
+              <a href="#more-work" className={styles.browse}>Browse more examples <span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
+          <figure className={styles.heroWorkflow}>
+            <figcaption>BadgeForge workflow</figcaption>
+            <p>From brief to release</p>
+            <ol>
+              <li><b>Brief and plan</b><span>Offer and calendar</span></li>
+              <li><b>Preview and check</b><span>Creative and tracking</span></li>
+              <li><b>Hand off</b><span>Approved assets and HTML</span></li>
+            </ol>
+          </figure>
         </header>
       </div>
 
@@ -406,39 +435,49 @@ export function RecruiterShowcase({ employer, role, projectName, result, imageAv
           </Section>
 
           <Section chapter={more} title="More examples">
-            <div className={styles.additionalWork}>
-              <details id="loblaw-more">
-                <summary>{workplace.title} · Awards, reporting and operations</summary>
-                <WorkplaceAwards awards={workplace.awards} />
-                <RecruiterSalesCase />
-                <RecruiterOperations />
-                <WorkplaceExamples examples={workplace.examples} />
-              </details>
-              <details id="workroom">
-                <summary>The Workroom · Campaign tools</summary>
+            <nav className={styles.galleryJump} aria-label="More examples by topic">
+              <a href="#workroom">Campaign production <span aria-hidden="true">↓</span></a>
+              <a href="#persopot">PersoPot <span aria-hidden="true">↓</span></a>
+              <a href="#loblaw-more">AI at work <span aria-hidden="true">↓</span></a>
+            </nav>
+
+            <div className={styles.galleryGrid}>
+              <GalleryFeature id="workroom" title="The Workroom" detail="A creative workspace for making, adapting and reviewing campaign assets.">
                 <WorkroomTour />
-              </details>
-              <details id="velune">
-                <summary>VELUNE · Independent campaign</summary>
+              </GalleryFeature>
+              <GalleryFeature id="velune" title="VELUNE" detail="An independent campaign, from packaging design to artwork and film.">
                 <VeluneShowcase />
-              </details>
-              <details id="persopot">
-                <summary>PersoPot · App flow and models</summary>
+              </GalleryFeature>
+
+              <GalleryFeature id="persopot" title="PersoPot app" detail="Follow an outfit from a saved garment to a try-on and a friend’s feedback.">
                 <AppDemo />
                 <ModelMap />
-              </details>
-              <details id="social-production">
-                <summary>PersoPot · Social production graph</summary>
+              </GalleryFeature>
+              <GalleryFeature id="social-production" title="PersoPot social production" detail="Explore the ComfyUI stages behind a motion render and a product edit.">
                 <SocialGraph imageAvailable={imageAvailable} graphAvailable={graphAvailable} />
-              </details>
-              <details id="discovery">
-                <summary>PersoPot · Search and discovery</summary>
-                <div className={styles.discovery}>
-                  <div><b>On PersoPot today</b><p>Search-friendly homepage, crawlable FAQ and a public sitemap.</p></div>
-                  <div><b>Next experiment</b><p>Publish a photo try-on guide and an outfit comparison guide. Measure which searches lead to a first try-on.</p></div>
-                </div>
-              </details>
+              </GalleryFeature>
             </div>
+
+            <section id="discovery" className={styles.discovery} aria-labelledby="discovery-title">
+              <h3 id="discovery-title">Search and discovery</h3>
+              <dl>
+                <div><dt>On PersoPot today</dt><dd>Search-friendly homepage, crawlable FAQ and a public sitemap.</dd></div>
+                <div><dt>Next experiment</dt><dd>Publish guides for photo try-ons and outfit comparison. Measure which searches lead to a first try-on.</dd></div>
+              </dl>
+            </section>
+
+            <section id="loblaw-more" className={styles.workplaceGallery} aria-labelledby="workplace-gallery-title">
+              <header className={styles.projectHeading}>
+                <h3 id="workplace-gallery-title">{workplace.title}</h3>
+                <p>Reporting, capacity planning and helping teams use AI in their day-to-day work.</p>
+              </header>
+              <WorkplaceAwards awards={workplace.awards} />
+              <div className={styles.galleryGrid}>
+                <RecruiterSalesCase />
+                <RecruiterOperations />
+              </div>
+              <WorkplaceExamples examples={workplace.examples} />
+            </section>
           </Section>
           <footer className={styles.footer}><a href="mailto:hello@ajwadrauf.com">hello@ajwadrauf.com</a><a href="#recruiter-main">Back to top ↑</a></footer>
         </div>

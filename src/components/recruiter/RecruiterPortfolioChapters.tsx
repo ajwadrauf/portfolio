@@ -103,20 +103,19 @@ export function WorkroomTour() {
   const tool = workroomTools[selected];
   return (
     <div className={styles.workroomTour}>
-      <div className={styles.tourBar}><b>The Workroom</b><a href="/ai-studio" target="_blank" rel="noreferrer">Open workspace <span aria-hidden="true">↗</span></a></div>
+      <figure id="workroom-preview" key={tool.name} className={styles.toolImage} data-tool={selected}>
+        <img src={tool.image} alt={tool.alt} loading="lazy" />
+      </figure>
       <div className={styles.toolRail} role="group" aria-label="Workroom tools">
         {workroomTools.map(({ name }, i) => (
-          <button key={name} type="button" aria-controls="workroom-preview" aria-pressed={i === selected} onClick={() => setSelected(i)}>{name}</button>
+          <button key={name} type="button" aria-controls="workroom-preview workroom-description" aria-pressed={i === selected} onClick={() => setSelected(i)}>{name}</button>
         ))}
       </div>
-      <div id="workroom-preview" className={styles.toolPreview} aria-live="polite">
-        <figure key={tool.name} className={styles.toolImage} data-tool={selected}>
-          <img src={tool.image} alt={tool.alt} loading="lazy" />
-        </figure>
-        <div className={styles.toolDescription}>
-          <h3>{tool.name}</h3>
-          <p>{tool.caption}</p>
+      <div id="workroom-description" className={styles.toolDescription}>
+        <p aria-live="polite">{tool.caption}</p>
+        <div className={styles.projectLinks}>
           <a className={styles.link} href={tool.href} target="_blank" rel="noreferrer">Open {tool.name} <span aria-hidden="true">↗</span></a>
+          <a className={styles.link} href="/ai-studio" target="_blank" rel="noreferrer">Open workspace <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </div>
@@ -126,13 +125,7 @@ export function WorkroomTour() {
 export function VeluneShowcase() {
   const [selected, setSelected] = useState(0);
   return (
-    <div className={styles.veluneShowcase}>
-      <div className={styles.tourBar}><b>VELUNE <span>Wonder within.</span></b><a href="/velune" target="_blank" rel="noreferrer">Full case study <span aria-hidden="true">↗</span></a></div>
-      <div className={styles.deliveryRail} role="group" aria-label="VELUNE campaign examples">
-        {deliveryViews.map(({ name }, i) => (
-          <button key={name} type="button" aria-controls="velune-deliverable" aria-pressed={i === selected} onClick={() => setSelected(i)}>{name}</button>
-        ))}
-      </div>
+    <div>
       <div id="velune-deliverable" className={styles.veluneFrame}>
         {selected === 0 && <img className={styles.veluneStill} src="/studio/velune/delivery/velune-campaign-still.png" alt="VELUNE campaign still with three filled chocolates and the Wonder within headline" width={1920} height={1080} loading="lazy" />}
         {selected === 1 && (
@@ -154,9 +147,17 @@ export function VeluneShowcase() {
           </video>
         )}
       </div>
+      <div className={styles.deliveryRail} role="group" aria-label="VELUNE campaign examples">
+        {deliveryViews.map(({ name }, i) => (
+          <button key={name} type="button" aria-controls="velune-deliverable" aria-pressed={i === selected} onClick={() => setSelected(i)}>{name}</button>
+        ))}
+      </div>
       <div className={styles.veluneCaption}>
         <p aria-live="polite">{deliveryViews[selected].context}</p>
-        <a href="/velune#campaign-assembly" target="_blank" rel="noreferrer">Explore the campaign workflow <span aria-hidden="true">↗</span></a>
+        <div className={styles.projectLinks}>
+          <a className={styles.link} href="/velune#campaign-assembly" target="_blank" rel="noreferrer">Explore the campaign workflow <span aria-hidden="true">↗</span></a>
+          <a className={styles.link} href="/velune" target="_blank" rel="noreferrer">Full case study <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </div>
   );
