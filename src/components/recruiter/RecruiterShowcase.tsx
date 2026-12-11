@@ -5,14 +5,13 @@ import styles from "./recruiter-showcase.module.css";
 import { recruiterCaseHref } from "@/lib/recruiterCases";
 import { RecruiterOperations } from "./RecruiterOperations";
 import { RecruiterSalesCase } from "./RecruiterSalesCase";
-import { FirstQuoteExample, ModelReleaseEvidence, QACoaching } from "./RecruiterInterviewEvidence";
+import { ModelReleaseEvidence, QACoaching } from "./RecruiterInterviewEvidence";
 import { VeluneShowcase, WorkplaceAwards, WorkplaceExamples, WorkroomTour, type WorkplaceContent } from "./RecruiterPortfolioChapters";
 
 const chapters = [
   { id: "campaign-production", label: "BadgeForge", short: "BadgeForge" },
   { id: "connections", label: "PersoPot MCP and model tests", short: "MCP + tests" },
   { id: "qa-coaching", label: "QA coaching", short: "QA" },
-  { id: "first-quote", label: "First-quote growth", short: "Growth" },
   { id: "more-work", label: "More examples", short: "More" },
 ] as const;
 
@@ -386,7 +385,7 @@ function SocialGraph({ imageAvailable, graphAvailable }: { imageAvailable: boole
 }
 
 export function RecruiterShowcase({ employer, role, projectName, result, imageAvailable, graphAvailable, workplace }: { employer: string; role: string; projectName: string; result: string; imageAvailable: boolean; graphAvailable: boolean; workplace: WorkplaceContent }) {
-  const [forge, persopot, coaching, growth, more] = chapters;
+  const [forge, persopot, coaching, more] = chapters;
   return (
     <main id="recruiter-main" className={styles.showcase}>
       <div className={styles.opening}>
@@ -394,7 +393,7 @@ export function RecruiterShowcase({ employer, role, projectName, result, imageAv
           <div className={styles.heroCopy}>
             <p className={styles.label}>{employer} · {role}</p>
             <h1>Marketing AI<br />in practice.</h1>
-            <p>How I build marketing workflows, help people use them independently, and decide what to test next.</p>
+            <p>How I build marketing workflows, test them, and help teams use them independently.</p>
             <div className={styles.heroLinks}>
               <a href="#campaign-production" className={styles.start}>Start with BadgeForge <span aria-hidden="true">↓</span></a>
               <a href="#more-work" className={styles.browse}>Browse more examples <span aria-hidden="true">↓</span></a>
@@ -430,10 +429,6 @@ export function RecruiterShowcase({ employer, role, projectName, result, imageAv
             <QACoaching />
           </Section>
 
-          <Section chapter={growth} label="Jobber · Proposed experiment" title="Which ads lead to a first quote?" detail="Group ads by the customer need they speak to. Then compare which messages bring in trial customers who go on to send a quote.">
-            <FirstQuoteExample />
-          </Section>
-
           <Section chapter={more} title="More examples">
             <nav className={styles.galleryJump} aria-label="More examples by topic">
               <a href="#workroom">Campaign production <span aria-hidden="true">↓</span></a>
@@ -460,10 +455,7 @@ export function RecruiterShowcase({ employer, role, projectName, result, imageAv
 
             <section id="discovery" className={styles.discovery} aria-labelledby="discovery-title">
               <h3 id="discovery-title">Search and discovery</h3>
-              <dl>
-                <div><dt>On PersoPot today</dt><dd>Search-friendly homepage, crawlable FAQ and a public sitemap.</dd></div>
-                <div><dt>Next experiment</dt><dd>Publish guides for photo try-ons and outfit comparison. Measure which searches lead to a first try-on.</dd></div>
-              </dl>
+              <p>PersoPot has a search-friendly homepage, a crawlable FAQ and a public sitemap.</p>
             </section>
 
             <section id="loblaw-more" className={styles.workplaceGallery} aria-labelledby="workplace-gallery-title">

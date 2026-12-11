@@ -504,20 +504,6 @@
 }
 .evidenceRows dt { font-weight: 670; }
 .evidenceRows dd { color: var(--muted); margin: 0; max-width: 59ch; }
-.quoteAnalysis { background: var(--white); border: 1px solid var(--line); border-top: 3px solid var(--navy); }
-.quoteTop { display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 15px; justify-content: space-between; padding: 10px 14px; border-bottom: 1px solid var(--line); }
-.quoteTop h3 { margin: 0; font-size: 1.13rem; font-weight: 650; }
-.quoteTop span { color: var(--muted); font-size: .88rem; }
-.quoteAnalysis .stepRail { padding: 6px 13px; }
-.quoteRows { margin: 0; padding: 3px 14px 0; }
-.quoteRows > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; align-items: center; gap: 5px 12px; padding: 8px 0; border-bottom: 1px solid var(--line); }
-.quoteRows dt { font-weight: 650; }
-.quoteRows dd { margin: 0; }
-.quoteRows strong { display: block; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
-.quoteBar { height: 6px; background: #e0e6eb; }
-.quoteBar span { display: block; height: 100%; background: #36578c; }
-.quoteObservation { margin: 0; padding: 9px 14px 12px; max-width: 72ch; color: var(--muted); }
-.quoteNext { margin-top: 14px; }
 .galleryJump {
   display: flex; flex-wrap: wrap; gap: 0 20px; margin: -6px 0 clamp(20px, 3vw, 32px);
 }
@@ -564,9 +550,7 @@
   border-top: 1px solid #939e9e; scroll-margin-top: 68px;
 }
 .discovery h3 { margin: 0 0 10px; font-size: clamp(1.42rem, 2.4vw, 1.9rem); font-weight: 650; letter-spacing: -.025em; }
-.discovery dl { margin: 0; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 13px 30px; }
-.discovery dt { font-weight: 670; }
-.discovery dd { margin: 4px 0 0; color: var(--muted); max-width: 54ch; }
+.discovery p { margin: 0; color: var(--muted); max-width: 62ch; }
 .workplaceGallery {
   margin-top: clamp(35px, 5vw, 58px); padding-top: 20px;
   border-top: 1px solid #939e9e; scroll-margin-top: 68px;
@@ -582,12 +566,6 @@
 @media (max-width: 880px) {
   .galleryGrid { grid-template-columns: minmax(0,1fr); }
 }
-@media (max-width: 650px) {
-  .discovery dl { grid-template-columns: minmax(0,1fr); }
-}
 @media (max-width: 550px) {
   .evidenceRows > div { grid-template-columns: minmax(0, 1fr); }
-  .quoteRows > div { grid-template-columns: minmax(0, 1fr) auto; }
-  .quoteRows dd.quoteBar { grid-column: 1/-1; grid-row: 2; }
-  .quoteRows dd:last-child { grid-column: 2; grid-row: 1; }
 }

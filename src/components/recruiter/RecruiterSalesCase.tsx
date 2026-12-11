@@ -9,10 +9,10 @@ export const weeklySalesCaseId = "weekly-sales-update";
 const views = ["Source inputs", "Evidence check", "Leadership readout"] as const;
 
 export const sources = [
-  { name: "Sales export", sample: "Sales +4% vs. previous week", review: "Reporting period confirmed", status: "Use" },
-  { name: "Loyalty recap", sample: "Offer redemptions +12% vs. previous week", review: "Reporting period confirmed", status: "Use" },
-  { name: "Paid media screenshot", sample: "2,400 clicks listed", review: "Date range is missing", status: "Hold" },
-  { name: "Store update", sample: "Awaiting submission", review: "No source received", status: "Missing" },
+  { area: "Sales", name: "Sales export", sample: "Sales +4% vs. previous week", review: "Reporting period confirmed", status: "Use", action: "Check the offer’s contribution with the sales team before expanding it." },
+  { area: "Loyalty", name: "Loyalty recap", sample: "Offer redemptions +12% vs. previous week", review: "Reporting period confirmed", status: "Use", action: "Read redemptions alongside sales over the next reporting period." },
+  { area: "Paid media", name: "Paid media screenshot", sample: "2,400 clicks listed", review: "Date range is missing", status: "Hold", action: "Ask for a dated export before comparing clicks against sales or redemptions." },
+  { area: "Stores", name: "Store update", sample: "Awaiting submission", review: "No source received", status: "Missing", action: "Request the store update before drawing conclusions about store activity." },
 ] as const;
 
 export function RecruiterSalesCase() {
