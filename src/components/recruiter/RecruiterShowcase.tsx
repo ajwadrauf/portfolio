@@ -5,17 +5,18 @@ import styles from "./recruiter-showcase.module.css";
 import { recruiterCaseHref } from "@/lib/recruiterCases";
 import { RecruiterOperations } from "./RecruiterOperations";
 import { RecruiterSalesCase } from "./RecruiterSalesCase";
+import { FirstQuoteExample, ModelReleaseEvidence, QACoaching } from "./RecruiterInterviewEvidence";
 import { VeluneShowcase, WorkplaceAwards, WorkplaceExamples, WorkroomTour, type WorkplaceContent } from "./RecruiterPortfolioChapters";
 
 const chapters = [
-  { id: "campaign-production", label: "AI at work", short: "Work" },
-  { id: "workroom", label: "The Workroom", short: "Studio" },
-  { id: "velune", label: "VELUNE", short: "VELUNE" },
-  { id: "persopot", label: "PersoPot app", short: "App" },
-  { id: "connections", label: "Chrome & ChatGPT", short: "Tools" },
-  { id: "social-production", label: "Social production", short: "Social" },
-  { id: "discovery", label: "Search & discovery", short: "Search" },
+  { id: "campaign-production", label: "BadgeForge", short: "BadgeForge" },
+  { id: "connections", label: "PersoPot MCP and model tests", short: "MCP + tests" },
+  { id: "qa-coaching", label: "QA coaching", short: "QA" },
+  { id: "first-quote", label: "First-quote growth", short: "Growth" },
+  { id: "more-work", label: "More examples", short: "More" },
 ] as const;
+
+type Chapter = (typeof chapters)[number];
 
 const storeUrl = "https://apps.apple.com/ca/app/persopot/id6817541024";
 const chromeUrl = "https://chromewebstore.google.com/detail/jbjmknhkoeokgbnmlkaopnlafmihghhp";
@@ -70,21 +71,21 @@ function JumpLink({ href, children }: { href: string; children: ReactNode }) {
   return <a className={styles.link} href={href} target="_blank" rel="noreferrer">{children}<span aria-hidden="true"> ↗</span></a>;
 }
 
-function Section({ index, title, detail, label, children }: { index: number; title: string; detail: string; label?: string; children: ReactNode }) {
-  const chapter = chapters[index];
+function Section({ chapter, title, detail, label, children }: { chapter: Chapter; title: string; detail?: string; label?: string; children: ReactNode }) {
+  const { id } = chapter;
   return (
-    <section id={chapter.id} aria-labelledby={chapter.id + "-title"} className={styles.chapter}>
-      <div className={styles.sectionHeading}>
-        <p className={styles.label}>{label ?? chapter.label}</p>
-        <h2 id={chapter.id + "-title"}>{title}</h2>
-        <p>{detail}</p>
-      </div>
+    <section id={id} aria-labelledby={id + "-title"} className={styles.chapter}>
+      <header className={styles.sectionHeading}>
+        {label ? <p className={styles.label}>{label}</p> : null}
+        <h2 id={id + "-title"}>{title}</h2>
+        {detail ? <p>{detail}</p> : null}
+      </header>
       {children}
     </section>
   );
 }
 
-function ChapterIndex({ workplaceTitle }: { workplaceTitle: string }) {
+function ChapterIndex() {
   const [active, setActive] = useState<string>(chapters[0].id);
   const navRef = useRef<HTMLElement>(null);
 
@@ -128,9 +129,9 @@ function ChapterIndex({ workplaceTitle }: { workplaceTitle: string }) {
     <nav ref={navRef} aria-label="Presentation sections" className={styles.index}>
       <div className={styles.indexTitle}>Contents <span>{position} / {chapters.length}</span></div>
       <div className={styles.indexLinks}>
-        {chapters.map(({ id, label, short }, i) => (
-          <a key={id} href={"#" + id} aria-label={i === 0 ? workplaceTitle : label} aria-current={active === id ? "location" : undefined}>
-            <span className={styles.fullLabel}>{i === 0 ? workplaceTitle : label}</span><span aria-hidden="true" className={styles.shortLabel}>{short}</span>
+        {chapters.map(({ id, label, short }) => (
+          <a key={id} href={"#" + id} aria-label={label} aria-current={active === id ? "location" : undefined}>
+            <span className={styles.fullLabel}>{label}</span><span aria-hidden="true" className={styles.shortLabel}>{short}</span>
           </a>
         ))}
       </div>
@@ -277,7 +278,7 @@ function ModelMap() {
 }
 
 function Connections() {
-  const [channel, setChannel] = useState<"chrome" | "chat">("chrome");
+  const [channel, setChannel] = useState<"chrome" | "chat">("chat");
   const [step, setStep] = useState(0);
   return (
     <div className={styles.demo}>
@@ -298,11 +299,11 @@ function Connections() {
         </div>
       ) : (
         <div className={styles.chatStage}>
-          <p className={styles.label}>Example conversation · demo</p>
+          <p className={styles.label}>MCP pilot · fictional wardrobe replay</p>
           <p className={styles.bubble}>Pair the navy top with something in my saved clothes.</p>
           <div className={styles.chatReply} aria-live="polite">
             <b>{step === 0 ? "Find an outfit from the wardrobe" : step === 1 ? "Navy top + cream trousers" : "Saved to Shopping Picks"}</b>
-            <p>{step === 0 ? "ChatGPT calls a tool I built to find a pair in the signed-in wardrobe." : step === 1 ? "A light neutral makes the top the focus. The shopper chooses whether to save the pair." : "The saved look is available in the app."}</p>
+            <p>{step === 0 ? "The pilot checks the signed-in account, then calls a tool I built to find pairings in that shopper’s saved clothes." : step === 1 ? "A light neutral makes the top the focus. The shopper chooses whether to save the pair." : "In the pilot, a confirmed save writes to the same account record the app reads."}</p>
             <button type="button" className={styles.fix} onClick={() => setStep((step + 1) % 3)}>{step === 0 ? "Show pairing" : step === 1 ? "Save the look" : "Reset demo"}</button>
           </div>
         </div>
@@ -370,56 +371,73 @@ function SocialGraph({ imageAvailable, graphAvailable }: { imageAvailable: boole
 }
 
 export function RecruiterShowcase({ employer, role, projectName, result, imageAvailable, graphAvailable, workplace }: { employer: string; role: string; projectName: string; result: string; imageAvailable: boolean; graphAvailable: boolean; workplace: WorkplaceContent }) {
+  const [forge, persopot, coaching, growth, more] = chapters;
   return (
     <main id="recruiter-main" className={styles.showcase}>
       <div className={styles.opening}>
-        <div className={styles.hero}>
-          <div>
-            <p className={styles.label}>{employer} · {role}</p>
-            <h1>AI in the<br />work itself.</h1>
-            <p>How I use AI at Loblaw, the creative studio I built, and a consumer app I shipped.</p>
-            <a href="#campaign-production" className={styles.start}>Start with {workplace.title} <span aria-hidden="true">↓</span></a>
-          </div>
-          <div className={styles.heroArt} aria-hidden="true">
-            <div className={styles.heroTile}><span>Campaign</span><i /><i /><i /><b>Ready for review <span>↗</span></b></div>
-            <div className={styles.heroPhone}><img src={wearable} alt="" width={152} height={209} fetchPriority="high" /></div>
-            <div className={styles.heroRoute}><i /><span>Brief</span><b>→</b><span>Build</span><b>→</b><span>Deliver</span></div>
-          </div>
-        </div>
+        <header className={styles.hero}>
+          <p className={styles.label}>{employer} · {role}</p>
+          <h1>Marketing AI in practice.</h1>
+          <p>How I build marketing workflows, help people use them independently, and decide what to test next.</p>
+          <a href="#campaign-production" className={styles.start}>Start with BadgeForge <span aria-hidden="true">↓</span></a>
+        </header>
       </div>
+
       <div className={styles.body}>
-        <ChapterIndex workplaceTitle={workplace.title} />
+        <ChapterIndex />
         <div className={styles.chapters}>
-          <Section index={0} label="Current workplace" title={workplace.title} detail="Building tools for campaign production and helping colleagues use AI in their own work.">
-            <a className={styles.opsJump} href="#loblaw-operations">Jump to operations <span aria-hidden="true">↓</span></a>
-            <WorkplaceAwards awards={workplace.awards} />
-            <RecruiterSalesCase />
-            <a className={styles.fullCaseLink} href={recruiterCaseHref("badgeforge")}>Open the full {projectName} workspace <span aria-hidden="true">↗</span></a>
-            <ForgeDemo projectName={projectName} />
+          <Section chapter={forge} label="Loblaw · Adopted workflow" title="BadgeForge" detail="I built one workflow for campaign briefing, QA and production handoff. Marketers, reviewers and developers could work from the same approved offer.">
             <div className={styles.result}><b>About one day</b><span>{result}</span></div>
-            <RecruiterOperations />
-            <WorkplaceExamples examples={workplace.examples} />
+            <ForgeDemo projectName={projectName} />
+            <a className={styles.fullCaseLink} href={recruiterCaseHref("badgeforge")}>Open the full BadgeForge workspace <span aria-hidden="true">↗</span></a>
           </Section>
-          <Section index={1} title="The Workroom." detail="I built a creative workspace to take a product from artwork to campaign, motion and review.">
-            <WorkroomTour />
-          </Section>
-          <Section index={2} title="Wonder within." detail="An independent chocolate campaign. I directed the reveal and carried it into stills, social and film.">
-            <VeluneShowcase />
-          </Section>
-          <Section index={3} title="From a tab to a try-on." detail="I built PersoPot around a familiar decision: what would I actually wear?">
-            <AppDemo />
-            <ModelMap />
-          </Section>
-          <Section index={4} title="Take the app where people already are." detail="Save while shopping in Chrome, or work with your wardrobe in ChatGPT.">
+
+          <Section chapter={persopot} label="PersoPot" title="MCP and model tests" detail="I built a signed-in MCP pilot for a shopper’s saved clothes. I also tested and released a change to the model that checks incoming photos.">
             <Connections />
+            <ModelReleaseEvidence />
           </Section>
-          <Section index={5} title="Direct the shot before the render." detail="Here’s the actual ComfyUI workflow behind a take for PersoPot’s social campaign. Click a stage to see what it does.">
-            <SocialGraph imageAvailable={imageAvailable} graphAvailable={graphAvailable} />
+
+          <Section chapter={coaching} label="Loblaw · Enablement" title="A QA workflow a teammate runs" detail="I worked with an email tester to build a ChatGPT Enterprise assistant around the checks they already owned.">
+            <QACoaching />
           </Section>
-          <Section index={6} title="What I still want to prove." detail="Can the people looking for an outfit solution find PersoPot and use it?">
-            <div className={styles.discovery}>
-              <div><b>On PersoPot today</b><p>Search-friendly homepage, crawlable FAQ and a public sitemap.</p></div>
-              <div><b>Next experiment</b><p>Publish a photo try-on guide and an outfit comparison guide. Measure which searches lead to a first try-on.</p></div>
+
+          <Section chapter={growth} label="Jobber · Proposed experiment" title="Which ads lead to a first quote?" detail="Group ads by the customer need they speak to. Then compare which messages bring in trial customers who go on to send a quote.">
+            <FirstQuoteExample />
+          </Section>
+
+          <Section chapter={more} title="More examples">
+            <div className={styles.additionalWork}>
+              <details id="loblaw-more">
+                <summary>{workplace.title} · Awards, reporting and operations</summary>
+                <WorkplaceAwards awards={workplace.awards} />
+                <RecruiterSalesCase />
+                <RecruiterOperations />
+                <WorkplaceExamples examples={workplace.examples} />
+              </details>
+              <details id="workroom">
+                <summary>The Workroom · Campaign tools</summary>
+                <WorkroomTour />
+              </details>
+              <details id="velune">
+                <summary>VELUNE · Independent campaign</summary>
+                <VeluneShowcase />
+              </details>
+              <details id="persopot">
+                <summary>PersoPot · App flow and models</summary>
+                <AppDemo />
+                <ModelMap />
+              </details>
+              <details id="social-production">
+                <summary>PersoPot · Social production graph</summary>
+                <SocialGraph imageAvailable={imageAvailable} graphAvailable={graphAvailable} />
+              </details>
+              <details id="discovery">
+                <summary>PersoPot · Search and discovery</summary>
+                <div className={styles.discovery}>
+                  <div><b>On PersoPot today</b><p>Search-friendly homepage, crawlable FAQ and a public sitemap.</p></div>
+                  <div><b>Next experiment</b><p>Publish a photo try-on guide and an outfit comparison guide. Measure which searches lead to a first try-on.</p></div>
+                </div>
+              </details>
             </div>
           </Section>
           <footer className={styles.footer}><a href="mailto:hello@ajwadrauf.com">hello@ajwadrauf.com</a><a href="#recruiter-main">Back to top ↑</a></footer>
