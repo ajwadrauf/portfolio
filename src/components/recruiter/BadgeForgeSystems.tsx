@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import styles from "./badgeforge-case.module.css";
-import base from "./recruiter-full-cases.module.css";
+import { BadgeForgeChatPreview } from "./BadgeForgeChatPreview";
 
 const handoffs = [
   { name: "New brief", recipient: "Submitter and production team", subject: "Brief received · Badge build due Thursday", detail: "Confirm the request, repeat the build due date, and link to the brief." },
@@ -21,16 +21,9 @@ const stack = [
   { tool: "HTML, CSV + AMPscript", purpose: "Email assets, tracked links and developer handoff." },
 ] as const;
 
-const questions = [
-  { prompt: "What’s waiting for my review?", result: "Weekend favourites is in review. Compare the English and French offer copy before recording your decision." },
-  { prompt: "What’s blocking Friday’s send?", result: "The bilingual badge has been approved. Campaign tracking is still open, so the final HTML and CSV are pending." },
-] as const;
-
 export function BadgeForgeSystems() {
   const [notification, setNotification] = useState(0);
-  const [question, setQuestion] = useState(0);
   const handoff = handoffs[notification];
-  const chat = questions[question];
 
   return (
     <>
@@ -40,15 +33,25 @@ export function BadgeForgeSystems() {
           <h2 id="badge-notifications-title">How work changes hands</h2>
           <p>I built SendGrid notifications around the stages of a campaign. Each email tells the right people what changed and gives them a way back to the work.</p>
         </header>
-        <div className={styles.systemPanel}>
-          <div className={base.controls} role="group" aria-label="Notification triggers">
-            {handoffs.map(({ name }, i) => <button type="button" key={name} aria-pressed={notification === i} onClick={() => setNotification(i)}>{name}</button>)}
+        <div className={styles.handoffPreview}>
+          <div className={styles.handoffIndex} role="group" aria-label="Notification triggers">
+            {handoffs.map(({ name }, index) => (
+              <button type="button" key={name} aria-pressed={notification === index} onClick={() => setNotification(index)}>
+                {name}<span aria-hidden="true">↗</span>
+              </button>
+            ))}
           </div>
-          <div className={styles.notificationSample} aria-live="polite">
-            <div><span>Example notification</span><b>{handoff.subject}</b></div>
-            <div><span>Who gets it</span><b>{handoff.recipient}</b></div>
+          <article className={styles.notificationSample} aria-label="Example email" aria-live="polite">
+            <header>
+              <span>Sample email</span>
+              <h3>{handoff.subject}</h3>
+            </header>
+            <dl>
+              <div><dt>From</dt><dd>BadgeForge via SendGrid</dd></div>
+              <div><dt>To</dt><dd>{handoff.recipient}</dd></div>
+            </dl>
             <p>{handoff.detail}</p>
-          </div>
+          </article>
         </div>
         <h3 className={styles.stackHeading}>Tools it works with</h3>
         <dl className={styles.systemStack}>
@@ -62,15 +65,7 @@ export function BadgeForgeSystems() {
           <h2 id="badge-mcp-title">Ask BadgeForge from ChatGPT</h2>
           <p>Give authorized teammates a way to check the status of their work in ChatGPT, using the same access they have in BadgeForge.</p>
         </header>
-        <div className={styles.systemPanel}>
-          <div className={base.controls} role="group" aria-label="Example ChatGPT questions">
-            {questions.map(({ prompt }, i) => <button type="button" key={prompt} aria-pressed={question === i} onClick={() => setQuestion(i)}>{prompt}</button>)}
-          </div>
-          <div className={styles.chatExample} aria-live="polite">
-            <b>Example answer · Fictional campaign</b>
-            <p>{chat.result}</p>
-          </div>
-        </div>
+        <BadgeForgeChatPreview />
         <h3 className={styles.stackHeading}>How I would secure it</h3>
         <ol className={styles.securitySteps}>
           <li><b>Use company sign-in</b><p>Connect over HTTPS with OAuth 2.1 and PKCE. Verify each token’s signature, issuer, audience, expiry and scopes.</p></li>

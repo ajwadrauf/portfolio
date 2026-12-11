@@ -12,7 +12,7 @@
   position:fixed; z-index:45;
   inset:auto max(18px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) auto;
   display:grid; justify-items:end; gap:8px;
-  font-family:var(--font-space-grotesk),system-ui,sans-serif;
+  font-family:var(--font-reading),system-ui,sans-serif;
 }
 .ar-recruiter-widget :focus-visible, .ar-recruiter-page :focus-visible {
   outline:3px solid #437d9c; outline-offset:3px;
@@ -48,7 +48,7 @@
 .ar-recruiter-fields button:disabled { opacity:.7; cursor:wait; }
 .ar-recruiter-error { margin:8px 0 0; color:#972c2e; line-height:1.4; font-size:.9rem; }
 .ar-recruiter-page {
-  min-height:100vh; background:var(--rec-paper); font-family:var(--font-space-grotesk),system-ui,sans-serif;
+  min-height:100vh; background:var(--rec-paper); font-family:var(--font-reading),system-ui,sans-serif;
   line-height:1.58;
 }
 .ar-recruiter-page a { text-underline-offset:4px; }

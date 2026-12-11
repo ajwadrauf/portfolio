@@ -37,7 +37,7 @@
 #ajwad-home .ar-opening .ar-link { color: var(--ar-light); }
 #ajwad-home .ar-opening .ar-primary { background: var(--ar-light); color: #15202b; border-color: var(--ar-light); }
 #ajwad-home .ar-opening .ar-primary:hover { background: #cbd9df; border-color: #cbd9df; }
-#ajwad-home .ar-kicker { font: 600 .72rem/1.5 var(--font-jetbrains-mono), monospace; color: var(--ar-plum); letter-spacing: .035em; }
+#ajwad-home .ar-kicker { font: 650 .86rem/1.5 var(--font-reading), sans-serif; color: var(--ar-plum); letter-spacing: .035em; }
 #ajwad-home :is(h1,h2,h3) { margin: 0; font-family: var(--ar-serif); font-weight: 400; letter-spacing: -.024em; line-height: 1; }
 #ajwad-home h1 { margin-block: .65rem 1.1rem; font-size: clamp(3.55rem, 6.2vw, 6rem); }
 #ajwad-home h1 em { color: #bdccd4; }
@@ -53,7 +53,7 @@
 #ajwad-home .ar-primary:hover { background: var(--ar-plum); border-color: var(--ar-plum); }
 #ajwad-home .ar-link { color: var(--ar-plum); text-decoration: underline; text-underline-offset: .25em; text-decoration-thickness: 1px; }
 #ajwad-home .ar-link:hover { text-decoration-thickness: 2px; }
-#ajwad-home figcaption { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .2rem 1rem; padding-top: .58rem; color: var(--ar-muted); font: .73rem/1.45 var(--font-jetbrains-mono), monospace; }
+#ajwad-home figcaption { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .2rem 1rem; padding-top: .58rem; color: var(--ar-muted); font: .89rem/1.45 var(--font-reading), sans-serif; }
 #ajwad-home .ar-stage { position: relative; min-width: 0; height: clamp(20rem,35vw,30rem); }
 #ajwad-home .ar-stage ul { position: relative; height: 100%; z-index: 1; }
 #ajwad-home .ar-stage::before { content: ""; position: absolute; inset: 5% 0 3% 13%; border: 1px solid #a7bfcc3b; background: linear-gradient(146deg,#abccdd14,transparent 48%); transform: skewY(-3deg); }
@@ -83,7 +83,7 @@
 #ajwad-home .ar-campaign-grid { display: grid; grid-template-columns: minmax(0, .67fr) minmax(0, 1.33fr); gap: 1.6rem clamp(1.6rem, 4.5vw, 4.75rem); align-items: center; }
 #ajwad-home .ar-campaign h3 { margin-block: .55rem .95rem; font-size: clamp(3.45rem, 6vw, 5.7rem); }
 #ajwad-home .ar-campaign h3 em { display: block; color: #754555; font-size: .62em; }
-#ajwad-home .ar-campaign-copy > p:not(.ar-kicker):not(.ar-lead), #ajwad-home .ar-motion p:not(.ar-kicker) { font-size: .94rem; line-height: 1.65; color: var(--ar-muted); margin-top: .8rem; max-width: 45ch; }
+#ajwad-home .ar-campaign-copy > p:not(.ar-kicker):not(.ar-lead), #ajwad-home .ar-motion p:not(.ar-kicker) { font-size: 1rem; line-height: 1.6; color: var(--ar-muted); margin-top: .8rem; max-width: 45ch; }
 #ajwad-home .ar-motion p:not(.ar-kicker) { color: var(--ar-dark-muted); }
 #ajwad-home .ar-video { min-width: 0; }
 #ajwad-home .ar-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #1e1516; object-fit: contain; color-scheme: dark; }

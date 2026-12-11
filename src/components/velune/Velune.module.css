@@ -15,7 +15,7 @@
 .page h2 { font: 400 clamp(37px, 5.2vw, 66px)/1.03 Georgia, serif; letter-spacing: -.045em; }
 .page h3 { font-size: 23px; line-height: 1.25; }
 .page em { font-family: Georgia, serif; font-weight: 400; }
-.eyebrow { font-family: var(--font-jetbrains-mono), monospace; font-size: 11px; text-transform: uppercase; letter-spacing: .09em; line-height: 1.6; }
+.eyebrow { font-size: .85rem; font-weight: 650; letter-spacing: .025em; line-height: 1.6; }
 .skip { position: absolute; top: 0; left: 20px; transform: translateY(-130%); padding: 12px; background: var(--background); z-index: 12; }
 .skip:focus { transform: none; }
 .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; border-bottom: 1px solid var(--border); }
@@ -70,7 +70,7 @@
 .section { padding-block: clamp(44px, 6vw, 78px); }
 .sectionHead { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: end; margin-bottom: 32px; }
 .sectionHead h2 { margin-top: 10px; }
-.sectionHead > p { font-size: 15px; line-height: 1.75; max-width: 52ch; }
+.sectionHead > p { font-size: 1.0625rem; line-height: 1.6; max-width: 56ch; }
 .cinema { background: #211713; color: #f5ecd9; padding-block: 60px; scroll-margin-top: 24px; }
 .cinema p { color: #d0c5b9; }
 .cinema .referenceJump, .cinema .mediaNote a { color: #f0d7b5; }
@@ -98,7 +98,7 @@
 .decisions article { padding: 26px 26px 30px 0; }
 .decisions article + article { border-left: 1px solid var(--border); padding-left: 26px; }
 .decisions h3 { margin-bottom: 8px; font-size: 19px; }
-.decisions p { font-size: 14px; line-height: 1.75; }
+.decisions p { font-size: 1rem; line-height: 1.6; }
 .repairs { padding-block: 24px; border-top: 1px solid var(--border); }
 .repairs h3 { font-size: 20px; margin-bottom: 20px; }
 .repairs dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
@@ -107,7 +107,7 @@
 .reveal { border-block: 1px solid var(--border); }
 .reveal summary { cursor: pointer; padding: 13px 0; font-size: 14px; font-weight: 600; }
 .contactSheet { margin: 8px auto 20px; max-width: 780px; border: 1px solid var(--border); background: var(--surface); }
-.page figcaption { color: var(--muted); font-size: 12px; padding-block: 14px; }
+.page figcaption { color: var(--muted); font-size: .9rem; padding-block: 14px; }
 .contactSheet figcaption { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 10px 20px; }
 .contactSheet figcaption a { display: inline-flex; align-items: center; min-height: 36px; color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
 .referenceSection { padding-block: 72px; background: #f1ede4; color: #3f1e30; scroll-margin-top: 24px; }

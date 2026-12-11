@@ -49,22 +49,28 @@
   --color-success: var(--success);
   --color-warning: var(--warning);
   --color-danger: var(--danger);
-  --font-sans: var(--font-space-grotesk);
+  --font-sans: var(--font-reading);
   --font-mono: var(--font-jetbrains-mono);
+  --text-sm: 0.9375rem;
+  --text-sm--line-height: 1.45;
+  --text-base: 1.0625rem;
+  --text-base--line-height: 1.55;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-space-grotesk), system-ui, sans-serif;
+  font-family: var(--font-reading), system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.55;
 }
 
-/* Headings sit at 500, not bold — the scale carries the emphasis. */
+/* Give headings enough weight to scan at smaller sizes. */
 h1,
 h2,
 h3 {
-  font-weight: 500;
-  letter-spacing: -0.03em;
+  font-weight: 600;
+  letter-spacing: -0.025em;
 }
 
 ::selection {
@@ -266,20 +272,18 @@ a:hover > .wordmark > .wordmark-mark > span:last-child {
   }
 }
 
-/* Mono eyebrow/label — the system's connective tissue. */
+/* Use the reading face for labels and keep monospace for technical details. */
 .label {
-  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
-  font-size: 12px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-size: .875rem;
+  font-weight: 650;
+  letter-spacing: .015em;
   color: var(--muted);
 }
 
 .label-sm {
-  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
-  font-size: 11px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-size: .8125rem;
+  font-weight: 650;
+  letter-spacing: .01em;
   color: var(--muted);
 }
 
@@ -316,3 +320,23 @@ a:hover > .wordmark > .wordmark-mark > span:last-child {
   @apply w-full rounded-[6px] border border-border-soft bg-surface px-3 py-2 text-sm text-foreground outline-none transition placeholder:text-muted/60 focus:border-accent;
 }
 
+
+/* A text-first index for cases and reference pages. */
+.editorial-index {
+  border-top: 1px solid var(--border-strong);
+}
+.editorial-index-row {
+  display: grid;
+  gap: .35rem 1.2rem;
+  min-width: 0;
+  padding: 1.05rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.editorial-index-row p { max-width: 58ch; }
+@media (min-width: 680px) {
+  .editorial-index-row { grid-template-columns: minmax(0, .85fr) minmax(0, 1.7fr); align-items: baseline; }
+}
+@media (min-width: 960px) {
+  .editorial-index-row:has(> a:last-child) { grid-template-columns: minmax(0, .85fr) minmax(0, 1.7fr) minmax(150px, auto); }
+  .editorial-index-row > a:last-child { justify-self: end; }
+}

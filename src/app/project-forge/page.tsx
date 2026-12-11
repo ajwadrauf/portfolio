@@ -327,11 +327,11 @@ export default function ProjectForgePage() {
           Google Cloud project.
         </p>
 
-        <ul className="mt-7 flex flex-wrap gap-2.5">
+        <ul className="mt-7 grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
           {STACK.map((s) => (
             <li
               key={s.name}
-              className="rounded-[6px] border border-border-soft bg-surface px-3.5 py-2 text-sm"
+              className="border-t border-border-soft py-3 text-sm"
             >
               {s.name}
               {s.role && <span className="text-muted"> · {s.role}</span>}
@@ -339,11 +339,11 @@ export default function ProjectForgePage() {
           ))}
         </ul>
 
-        <div className="mt-8 grid gap-5 lg:grid-cols-2">
+        <div className="editorial-index mt-8">
           {HIGHLIGHTS.map((h) => (
-            <div key={h.h} className="card p-6 sm:p-7">
+            <div key={h.h} className="editorial-index-row">
               <h3 className="text-[1.12rem] tracking-[-0.01em]">{h.h}</h3>
-              <p className="mt-2.5 text-[15px] leading-[1.65] text-muted">
+              <p className="text-muted">
                 {h.p}
               </p>
             </div>

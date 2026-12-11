@@ -25,7 +25,6 @@ const TOOLS = [
     name: "Motion",
     task: "Shape a product ad with a beat sheet, references and sound direction",
     body: "Preset ad recipes any SKU can run through, with editable aesthetics, beat-by-beat action and overlay specs. Reference-to-video keeps the product consistent. Sound is built in layers rather than asked for in one go.",
-    tags: ["Short-form video", "Prompt systems", "Sound design"],
     cta: "Open Motion",
   },
   {
@@ -33,7 +32,6 @@ const TOOLS = [
     name: "Campaigns",
     task: "Build an editable campaign brief and a multi-format creative pack",
     body: "Vision analysis, an AI-written brief you can edit, then stills and video across formats, languages and seasons. Each deliverable goes to the model that suits it at the price it deserves.",
-    tags: ["Stills", "Motion", "EN/FR versioning"],
     cta: "Open Campaigns",
   },
   {
@@ -41,7 +39,6 @@ const TOOLS = [
     name: "Product Shots",
     task: "Turn product photos or packaging artwork into usable views",
     body: "Start from photos, or map flat artwork onto a measured package. Inspect it in 3D, render clean views and send the full set into Campaigns. Reconstructed views remain flagged for label QA.",
-    tags: ["Product on white", "A/B bake-offs", "Governance"],
     cta: "Open Product Shots",
   },
   {
@@ -49,7 +46,6 @@ const TOOLS = [
     name: "Creative Flows",
     task: "See what changed from the same input to two generated treatments",
     body: "Inspect the ComfyUI and Figma Weave nodes, compare the results and see where the approved carton face was restored.",
-    tags: ["Reference inputs", "Node graphs", "Creative direction"],
     cta: "Open Creative Flows",
   },
   {
@@ -57,7 +53,6 @@ const TOOLS = [
     name: "Review",
     task: "Record the evidence and decision for a specific asset version",
     body: "Use the existing project checklist for product fidelity, language and release checks. Save or export a review for handoff.",
-    tags: ["Asset versions", "Human review", "Handoff"],
     cta: "Open Review",
   },
   {
@@ -65,7 +60,6 @@ const TOOLS = [
     name: "Blender",
     task: "Build a shot brief for editable 3D motion guidance",
     body: "Settle camera, timing and blocking in geometry before a generative pass ever runs. This is the route that produced the study above. The builder checks the brief for mistakes that fail quietly.",
-    tags: ["3D control passes", "Camera plans", "Motion reference"],
     cta: "Build a Blender brief",
   },
   {
@@ -73,7 +67,6 @@ const TOOLS = [
     name: "Prompt Builder",
     task: "Give references distinct roles and plan the timeline",
     body: "Register, subject, and what each reference is actually for, then a timeline that makes you spend the seconds on purpose. Every field says what goes wrong without it.",
-    tags: ["Teaching", "Prompt structure", "Timing"],
     cta: "Open Prompt Builder",
   },
   {
@@ -81,7 +74,6 @@ const TOOLS = [
     name: "Model landscape",
     task: "Compare the configured models and choose a route for the job",
     body: "Image, video and sound in one table, with each route’s price, strengths and limits. Pick a model for the job rather than out of habit.",
-    tags: ["Routing", "Cost per render", "Ready / emerging"],
     cta: "Open the model landscape",
   },
 ] as const;
@@ -181,27 +173,16 @@ export default function StudioOverview() {
           </p>
         </div>
 
-        {/*
-          Cards are articles with one button inside, not links wrapping links.
-          A whole-card anchor with a second anchor inside it is invalid, and the
-          version where the action is a caption is the discoverability problem
-          the homepage just fixed.
-        */}
-        <div className="mt-9 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {TOOLS.map((t) => (
-            <article key={t.href} className="card flex flex-col p-6">
-              <h3 className="text-lg tracking-[-0.02em]">{t.name}</h3>
-              <p className="mt-1.5 text-sm font-medium text-accent">{t.task}</p>
-              <p className="mt-3 flex-1 text-sm leading-relaxed text-muted">{t.body}</p>
-              <div className="mt-4 flex flex-wrap gap-1.5">
-                {t.tags.map((tag) => (
-                  <span key={tag} className="chip">
-                    {tag}
-                  </span>
-                ))}
+        <div className="editorial-index mt-8">
+          {TOOLS.map((tool) => (
+            <article key={tool.href} className="editorial-index-row">
+              <div>
+                <h3 className="text-xl font-semibold">{tool.name}</h3>
+                <p className="text-sm font-medium text-accent">{tool.task}</p>
               </div>
-              <Link href={t.href} className="btn-block mt-5">
-                {t.cta} <span aria-hidden>↗</span>
+              <p className="text-muted">{tool.body}</p>
+              <Link href={tool.href} className="link-rule my-1 min-h-11 w-fit">
+                {tool.cta} <span aria-hidden>↗</span>
               </Link>
             </article>
           ))}
@@ -260,11 +241,11 @@ export default function StudioOverview() {
             from hitting the limits rather than reading about them.
           </p>
         </div>
-        <div className="mt-8 grid gap-px overflow-hidden rounded-[6px] border border-border-soft bg-border-soft sm:grid-cols-2">
+        <div className="editorial-index mt-8">
           {LEARNED.map((l) => (
-            <div key={l.h} className="bg-surface p-6">
+            <div key={l.h} className="editorial-index-row">
               <h3 className="font-semibold leading-snug">{l.h}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-muted">{l.p}</p>
+              <p className="text-muted">{l.p}</p>
             </div>
           ))}
         </div>
