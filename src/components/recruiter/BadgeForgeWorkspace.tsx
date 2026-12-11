@@ -3,6 +3,7 @@
 import { useState } from "react";
 import base from "./recruiter-full-cases.module.css";
 import styles from "./badgeforge-case.module.css";
+import { BadgeForgeSystems } from "./BadgeForgeSystems";
 import {
   badgeContrast, buildSampleEmail, demoLegal, isHttpsDestination, sampleBrief, sampleCopy, sampledDestinations, sampleImage,
   sampleLinkPlan, sampleSubject, suggestedSubject, trackedDestination, type BadgeType, type Language, type LocalCopy,
@@ -84,7 +85,11 @@ export function BadgeForgeWorkspace() {
           <p className={styles.kicker}>Campaign production · Interactive case study</p>
           <h1>BadgeForge</h1>
           <p>A campaign brief, bilingual email build, and approved production handoff in one workflow.</p>
-          <a href="#badgeforge-workspace">Try the workspace <span aria-hidden="true">↓</span></a>
+          <nav className={styles.heroLinks} aria-label="BadgeForge sections">
+            <a href="#badgeforge-workspace">Try the workspace <span aria-hidden="true">↓</span></a>
+            <a href="#badgeforge-notifications">Notifications &amp; tools <span aria-hidden="true">↓</span></a>
+            <a href="#badgeforge-mcp">MCP roadmap <span aria-hidden="true">↓</span></a>
+          </nav>
         </div>
       </div>
       <div className={base.appWrap}>
@@ -226,6 +231,7 @@ export function BadgeForgeWorkspace() {
             </div>
           </div>
         </section>
+        <BadgeForgeSystems />
         <section className={styles.after} aria-labelledby="badge-handoff-title">
           <h2 id="badge-handoff-title">What production gets</h2>
           <ol>{outcomeSteps.map(([title, detail]) => <li key={title}><b>{title}</b><p>{detail}</p></li>)}</ol>
