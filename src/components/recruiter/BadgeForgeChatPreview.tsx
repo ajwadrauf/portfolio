@@ -46,7 +46,7 @@ const demoRecords: Record<string, { campaign: string; status: string; next: stri
   },
 };
 
-const stageNames = ["ChatGPT picks a tool", "MCP checks access", "BadgeForge returns data"];
+const stageNames = ["ChatGPT picks a tool", "MCP checks access", "BadgeForge lookup"];
 
 export function BadgeForgeChatPreview() {
   const [run, setRun] = useState<{ question: number; stage: number } | null>(null);

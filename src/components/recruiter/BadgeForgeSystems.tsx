@@ -5,11 +5,11 @@ import styles from "./badgeforge-case.module.css";
 import { BadgeForgeChatPreview } from "./BadgeForgeChatPreview";
 
 const handoffs = [
-  { name: "New brief", recipient: "Submitter and production team", subject: "Brief received · Badge build due Thursday", detail: "Confirm the request, repeat the build due date, and link to the brief." },
-  { name: "Build submitted", recipient: "Submitters and reviewers", subject: "Badge build ready for review", detail: "Send the build to reviewers with a link to the badge they need to check." },
-  { name: "Review decision", recipient: "Submitter and QA team", subject: "Badge approved · Campaign tracking is next", detail: "Send the decision and comments to the submitter. Approval prompts QA to add tracking links." },
-  { name: "Files ready", recipient: "Team preparing the files", subject: "Tracked links added · HTML and CSV ready", detail: "Confirm the final files are available and point the team to the file viewer." },
-  { name: "Weekday follow-up", recipient: "Reviewers and people with open work", subject: "Daily digest · Builds, reviews and tracking", detail: "Summarize open work and remind the relevant people about due builds, missing tracking or changes they still owe." },
+  { name: "New brief", recipient: "Submitter and production team", subject: "Brief received · Badge build due Thursday", detail: "We received your Weekend Favourites brief. Your badge build is due Thursday. You can open the brief in BadgeForge to check the offer and artwork." },
+  { name: "Build submitted", recipient: "Submitters and reviewers", subject: "Badge build ready for review", detail: "Weekend Favourites is ready for review. Open the badge in BadgeForge and check the offer copy, artwork and call to action before recording your decision." },
+  { name: "Review decision", recipient: "Submitter and QA team", subject: "Badge approved · Campaign tracking is next", detail: "The Weekend Favourites badge has been approved. QA can now add the campaign tracking links in BadgeForge." },
+  { name: "Files ready", recipient: "Team preparing the files", subject: "Tracked links added · HTML and CSV ready", detail: "Tracking is in place for Weekend Favourites. Open the file viewer to download the final HTML and CSV for handoff." },
+  { name: "Weekday follow-up", recipient: "Reviewers and people with open work", subject: "Daily digest · Builds, reviews and tracking", detail: "Two items need your attention today. Weekend Favourites is ready for review and Friday Pantry Picks still needs tracking links." },
 ] as const;
 
 const stack = [
