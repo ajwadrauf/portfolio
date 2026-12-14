@@ -172,8 +172,11 @@ export default function Home() {
               <div className="ar-range-copy">
                 <p className="ar-kicker">Consumer product</p>
                 <h3>PersoPot</h3>
-                <p>I built PersoPot to help people try outfits on their own photo, save a shortlist and ask a friend what they’d pick. The preview shows AI try-ons and sample feedback.</p>
-                <a className="ar-link" href="https://persopot.com/" target="_blank" rel="noreferrer">Explore PersoPot <span aria-hidden>↗</span></a>
+                <p>I built a virtual fitting room that combines a shopper’s photo, a store link and clothes they already own. Try a pairing and see how I connected the app to Chrome and ChatGPT.</p>
+                <div className="ar-workflow-links">
+                  <Link className="ar-link" href="/persopot">Try the fitting room <span aria-hidden>→</span></Link>
+                  <a className="ar-link" href="https://persopot.com/" target="_blank" rel="noreferrer">Open PersoPot <span aria-hidden>↗</span></a>
+                </div>
               </div>
             </article>
             <article className="ar-range-project">

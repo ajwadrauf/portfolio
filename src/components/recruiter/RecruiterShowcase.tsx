@@ -5,21 +5,23 @@ import styles from "./recruiter-showcase.module.css";
 import { recruiterCaseHref } from "@/lib/recruiterCases";
 import { RecruiterOperations } from "./RecruiterOperations";
 import { RecruiterSalesCase } from "./RecruiterSalesCase";
-import { ModelReleaseEvidence, QACoaching } from "./RecruiterInterviewEvidence";
+import { ModelReleaseEvidence, QACoaching, WorkDecisions } from "./RecruiterInterviewEvidence";
 import { VeluneShowcase, WorkplaceAwards, WorkplaceExamples, WorkroomTour, type WorkplaceContent } from "./RecruiterPortfolioChapters";
+
+import { FittingProvider, FittingRoom, InputRoutes } from "@/components/persopot/FittingRoom";
+import { sampleImage, sampleSubject, suggestedSubject } from "./badgeforge-demo";
 
 const chapters = [
   { id: "campaign-production", label: "BadgeForge", short: "BadgeForge" },
-  { id: "connections", label: "PersoPot MCP and model tests", short: "MCP + tests" },
+  { id: "connections", label: "PersoPot · MCP & try-on", short: "PersoPot" },
   { id: "qa-coaching", label: "QA coaching", short: "QA" },
+  { id: "decisions", label: "Rollout decisions", short: "Decisions" },
   { id: "more-work", label: "More examples", short: "More" },
 ] as const;
 
 type Chapter = (typeof chapters)[number];
 
 const storeUrl = "https://apps.apple.com/ca/app/persopot/id6817541024";
-const chromeUrl = "https://chromewebstore.google.com/detail/jbjmknhkoeokgbnmlkaopnlafmihghhp";
-const wearable = "/homepage/persopot-navy.webp";
 const appStoreImage = (path: string) => "https://is1-ssl.mzstatic.com/image/thumb/" + path + "/400x0w.jpg";
 
 const appFlows = [
@@ -59,8 +61,8 @@ const models = [
 ] as const;
 
 const forgeSteps = [
-  ["Brief", "Turn the campaign request into a brief the whole team can use."],
-  ["Plan", "Match offers to the release calendar and apply a placement order the team can review."],
+  ["Brief", "The marketer, reviewer and developer start with the same approved offer."],
+  ["Plan", "I use past placement data to help teams decide which offer to feature."],
   ["Preview", "See the offer in its email layout while there’s still time to change it."],
   ["Check", "Catch missing tracking and long copy. Leave the final call with the reviewer."],
   ["Handoff", "Give production the HTML, tracking links and assets together."],
@@ -155,100 +157,146 @@ function WindowBar({ name, label }: { name: string; label: string }) {
   return <div className={styles.windowBar}><span aria-hidden="true" className={styles.windowDots}>● ● ●</span><b>{name}</b><span>{label}</span></div>;
 }
 
-function ForgeDemo({ projectName }: { projectName: string }) {
-  const [step, setStep] = useState(0);
+function PlacementComparison() {
+  const [matched, setMatched] = useState(false);
+  // Fictional history. Matched clicks are a subset of the total for each offer.
+  const offers = [
+    { name: "Weekend favourites", clicks: 480, matched: 125 },
+    { name: "Member picks", clicks: 620, matched: 90 },
+  ];
+  return (
+    <div className={styles.placement}>
+      <div className={styles.plotTitle}>
+        <h3>Which offer gets the lead spot?</h3>
+        <div role="group" aria-label="Compare historical placement">
+          {["All positions", "Same position"].map((name,i) => <button key={name} type="button" aria-pressed={matched === Boolean(i)} onClick={() => setMatched(Boolean(i))}>{name}</button>)}
+        </div>
+      </div>
+      <p>Sample click rate · {matched ? "Lead slot only, 5,000 deliveries per offer" : "All slots, 20,000 deliveries per offer"}</p>
+      <div aria-live="polite">
+        {offers.map(offer => {
+          const clicks = matched ? offer.matched : offer.clicks;
+          const rate = clicks / (matched ? 50 : 200);
+          return <div key={offer.name} className={styles.plotRow}>
+            <b>{offer.name}</b><span><i style={{ width: rate / 4 * 100 + "%" }} /></span>
+            <strong>{rate.toFixed(1)}%</strong><small>{clicks} clicks</small>
+          </div>;
+        })}
+        <p>{matched ? "Weekend favourites leads in the same slot. I’d test that order with a split audience before treating it as a win." : "Member picks leads overall. Before choosing, compare how often people clicked when each offer ran at the top."}</p>
+      </div>
+    </div>
+  );
+}
+
+function ForgeDemo({ projectName, startAtCheck }: { projectName: string; startAtCheck: boolean }) {
+  const [step, setStep] = useState(startAtCheck ? 3 : 0);
   const [playing, setPlaying] = useState(false);
   const [tracked, setTracked] = useState(false);
   const [copyAccepted, setCopyAccepted] = useState(false);
+  const [approved, setApproved] = useState(false);
+  const subject = copyAccepted ? suggestedSubject : sampleSubject;
+  const ready = tracked && copyAccepted;
+  const state = approved ? "Approved" : ready ? "Awaiting approval" : "Review needed";
 
   useEffect(() => {
-    if (!playing) return;
+    if (!playing || step >= 3) return;
     const timer = window.setTimeout(() => {
-      if (step === 3 && !copyAccepted) { setCopyAccepted(true); setTracked(true); }
-      else if (step === forgeSteps.length - 1) setPlaying(false);
-      else setStep(step + 1);
-    }, 3200);
+      if (step === 2) setPlaying(false);
+      setStep(step + 1);
+    }, 3900);
     return () => window.clearTimeout(timer);
-  }, [playing, step, copyAccepted]);
+  }, [playing, step]);
 
   function select(next: number) {
     setPlaying(false);
     setStep(next);
   }
 
+  function reset(play: boolean) {
+    setTracked(false);
+    setCopyAccepted(false);
+    setApproved(false);
+    setStep(0);
+    setPlaying(play);
+  }
+
   return (
     <div className={styles.demo}>
-      <WindowBar name={projectName} label="Demo · fictional campaign" />
+      <WindowBar name={projectName} label="Fictional campaign" />
       <div className={styles.stepRail} role="group" aria-label={projectName + " steps"}>
         {forgeSteps.map(([name], i) => (
           <button type="button" key={name} aria-pressed={i === step} onClick={() => select(i)}>{name}</button>
         ))}
+        <span className={styles.reviewState} data-ready={approved}>{state}</span>
       </div>
       <div key={step} className={styles.forgeStage}>
         {step === 0 && (
-          <div className={styles.brief}>
-            <h3>Weekend favourites</h3>
-            <dl>
-              <div><dt>Requested by</dt><dd>Retail marketing</dd></div>
-              <div><dt>Release slot</dt><dd>Saturday morning</dd></div>
-              <div><dt>Offer</dt><dd>20% off the weekend edit</dd></div>
-              <div><dt>Channels</dt><dd>Email, web, social, push</dd></div>
-            </dl>
+          <div className={styles.briefLayout}>
+            <div className={styles.brief}>
+              <h3>Weekend favourites</h3>
+              <dl>
+                <div><dt>Owner</dt><dd>Retail marketing</dd></div>
+                <div><dt>Release</dt><dd>Saturday morning</dd></div>
+                <div><dt>Offer</dt><dd>20% off <b>selected items</b></dd></div>
+                <div><dt>Channels</dt><dd>Email, web, social, push</dd></div>
+              </dl>
+            </div>
+            <div className={styles.art}><img src={sampleImage} alt="Raspberry ganache carton for the fictional weekend offer" /></div>
           </div>
         )}
-        {step === 1 && (
-          <div className={styles.brief}>
-            <h3>Saturday campaign</h3>
-            <ol className={styles.lines}>
-              <li><span>01</span><b>Weekend favourites</b><small>Lead placement</small></li>
-              <li><span>02</span><b>Back in stock</b><small>Supporting offer</small></li>
-              <li><span>03</span><b>Member picks</b><small>Supporting offer</small></li>
-            </ol>
-          </div>
-        )}
+        {step === 1 && <PlacementComparison />}
         {step === 2 && (
-          <div className={styles.emailSample}>
-            <span>THE WEEKEND EDIT</span><strong>Weekend<br />favourites.</strong><span>20% off selected items</span><b>Shop the edit <span aria-hidden="true">↗</span></b>
+          <div className={styles.preview}>
+            <p><b>Subject</b> {subject}</p>
+            <div className={styles.emailSample}>
+              <span>THE WEEKEND EDIT</span><strong>Weekend<br />favourites.</strong><span>20% off selected items</span><b>Shop the edit <span aria-hidden="true">↗</span></b>
+              <img src={sampleImage} alt="" />
+            </div>
           </div>
         )}
         {step === 3 && (
-          <div className={styles.brief}>
-            <h3>Review before release</h3>
-            <div className={styles.copyCheck} aria-live="polite">
-              <b>{copyAccepted ? "Subject line approved" : "AI copy check · sample"}</b>
-              <p>{copyAccepted ? "20% off selected weekend favourites" : "“20% off sitewide” overstates the offer. The brief says selected items."}</p>
+          <div className={styles.checks} aria-live="polite">
+            <div>
+              <p className={styles.label}>AI copy check · Sample</p>
+              <h3>{copyAccepted ? "Offer matches" : "Scope mismatch"}</h3>
+              <p>“{subject}”</p>
+              <p>{copyAccepted ? "The revision keeps the restriction in the brief." : "The brief limits the discount to selected items."}</p>
               {!copyAccepted && <button type="button" className={styles.fix} onClick={() => setCopyAccepted(true)}>Use suggested wording</button>}
             </div>
-            <ul className={styles.lines}>
-              <li><span aria-hidden="true">✓</span><b>Copy fits the layout</b><small>Passed</small></li>
-              <li><span aria-hidden="true">✓</span><b>Offer dates match</b><small>Passed</small></li>
-              <li><span aria-hidden="true">{tracked ? "✓" : "!"}</span><b>Destination tracking</b><small>{tracked ? "Added" : "Missing"}</small></li>
-            </ul>
-            {!tracked && <button type="button" className={styles.fix} onClick={() => setTracked(true)}>Add tracking</button>}
+            <div>
+              <p className={styles.label}>Rule check · Destination</p>
+              <h3>{tracked ? "Link tracked" : "Missing tracking"}</h3>
+              <p>{tracked ? "The link now identifies the weekend campaign." : "The link opens the right page but has no campaign ID."}</p>
+              <code>{tracked ? "?utm_campaign=weekend-edit" : "/weekend"}</code>
+              {!tracked && <button type="button" className={styles.fix} onClick={() => setTracked(true)}>Add tracking</button>}
+            </div>
           </div>
         )}
         {step === 4 && (
-          <div className={styles.brief}>
-            <h3>Production package</h3>
-            <ul className={styles.lines}>
-              <li><span aria-hidden="true">↳</span><b>Campaign HTML</b><small>Email template</small></li>
-              <li><span aria-hidden="true">↳</span><b>Tracked links</b><small>Destination sheet</small></li>
-              <li><span aria-hidden="true">↳</span><b>Creative assets</b><small>Release folder</small></li>
-            </ul>
+          <div className={styles.brief} aria-live="polite">
+            <h3>{approved ? "Ready for production" : "Handoff on hold"}</h3>
+            {approved ? <>
+              <p>{subject}</p>
+              <ul className={styles.lines}>
+                <li><span>✓</span><b>Campaign HTML</b><small>Approved copy</small></li>
+                <li><span>✓</span><b>Tracked links</b><small>Link plan</small></li>
+                <li><span>✓</span><b>Creative assets</b><small>Release folder</small></li>
+              </ul>
+            </> : <>
+              <p>{ready ? "The reviewer still needs to approve the package." : [!copyAccepted && "Review the offer wording.", !tracked && "Add tracking."].filter(Boolean).join(" ")}</p>
+              <button type="button" className={styles.fix} onClick={() => select(3)}>Return to checks</button>
+            </>}
           </div>
         )}
       </div>
       <div className={styles.demoFoot}>
-        <span aria-live={playing ? "off" : "polite"}>{forgeSteps[step][1]}</span>
+        <span aria-live={playing ? "off" : "polite"}>{step === 3 ? approved ? "Approved by the reviewer." : ready ? "Both checks are clear. The reviewer makes the final call." : "Resolve both findings before approving the handoff." : step === 4 && !approved ? "The team only receives approved files." : forgeSteps[step][1]}</span>
         <div className={styles.demoButtons}>
-          <button type="button" onClick={() => {
-            if (playing) { setPlaying(false); return; }
-            setStep(0);
-            setTracked(false);
-            setCopyAccepted(false);
-            setPlaying(true);
-          }}>{playing ? "Pause" : step === 0 ? "▶ Play walkthrough" : "↻ Replay"}</button>
-          {step < forgeSteps.length - 1 && <button type="button" onClick={() => select(step + 1)}>Next <span aria-hidden="true">→</span></button>}
+          {step < 3 && <button type="button" onClick={() => setPlaying(!playing)}>{playing ? "Pause" : step === 0 ? "▶ Play walkthrough" : "Play to review"}</button>}
+          {step >= 3 && <button type="button" onClick={() => reset(false)}>Reset</button>}
+          {step < 3 && <button type="button" onClick={() => select(step+1)}>Next →</button>}
+          {step === 3 && <button type="button" disabled={!ready} onClick={() => { setApproved(true); select(4); }}>{approved ? "View handoff" : "Approve handoff"}</button>}
+          {step === 4 && approved && <button type="button" onClick={() => reset(true)}>↻ Replay</button>}
         </div>
       </div>
     </div>
@@ -287,41 +335,6 @@ function ModelMap() {
           </div>
         ))}
       </dl>
-    </div>
-  );
-}
-
-function Connections() {
-  const [channel, setChannel] = useState<"chrome" | "chat">("chat");
-  const [step, setStep] = useState(0);
-  return (
-    <div className={styles.demo}>
-      <div className={styles.stepRail} role="group" aria-label="Ways to use PersoPot">
-        <button type="button" aria-pressed={channel === "chrome"} onClick={() => { setChannel("chrome"); setStep(0); }}>Chrome extension</button>
-        <button type="button" aria-pressed={channel === "chat"} onClick={() => { setChannel("chat"); setStep(0); }}>ChatGPT connection (MCP)</button>
-      </div>
-      {channel === "chrome" ? (
-        <div className={styles.chromeStage}>
-          <img src={wearable} loading="lazy" width={170} height={212} alt="Navy outfit from a PersoPot product example" />
-          <div className={styles.chromePanel}>
-            <p className={styles.label}>Extension flow · demo</p>
-            <h3>{step ? "Saved to PersoPot" : "Save from a retailer tab"}</h3>
-            <p>{step ? "The outfit is now in your private wardrobe. Open it in PersoPot when you’re ready to try it on." : "Choose the item you want to keep. You decide when to run a try-on."}</p>
-            <button type="button" className={styles.fix} onClick={() => setStep(step ? 0 : 1)}>{step ? "Reset demo" : "Save to PersoPot"}</button>
-            <JumpLink href={chromeUrl}>Chrome Web Store</JumpLink>
-          </div>
-        </div>
-      ) : (
-        <div className={styles.chatStage}>
-          <p className={styles.label}>MCP pilot · fictional wardrobe replay</p>
-          <p className={styles.bubble}>Pair the navy top with something in my saved clothes.</p>
-          <div className={styles.chatReply} aria-live="polite">
-            <b>{step === 0 ? "Find an outfit from the wardrobe" : step === 1 ? "Navy top + cream trousers" : "Saved to Shopping Picks"}</b>
-            <p>{step === 0 ? "The pilot checks the signed-in account, then calls a tool I built to find pairings in that shopper’s saved clothes." : step === 1 ? "A light neutral makes the top the focus. The shopper chooses whether to save the pair." : "In the pilot, a confirmed save writes to the same account record the app reads."}</p>
-            <button type="button" className={styles.fix} onClick={() => setStep((step + 1) % 3)}>{step === 0 ? "Show pairing" : step === 1 ? "Save the look" : "Reset demo"}</button>
-          </div>
-        </div>
-      )}
     </div>
   );
 }
@@ -385,56 +398,86 @@ function SocialGraph({ imageAvailable, graphAvailable }: { imageAvailable: boole
 }
 
 export function RecruiterShowcase({ employer, role, projectName, result, imageAvailable, graphAvailable, workplace }: { employer: string; role: string; projectName: string; result: string; imageAvailable: boolean; graphAvailable: boolean; workplace: WorkplaceContent }) {
-  const [forge, persopot, coaching, more] = chapters;
+  const [forge, persopot, coaching, decisions, more] = chapters;
+  const [reviewRun, setReviewRun] = useState(0);
   return (
     <main id="recruiter-main" className={styles.showcase}>
       <div className={styles.opening}>
         <header className={styles.hero}>
           <div className={styles.heroCopy}>
             <p className={styles.label}>{employer} · {role}</p>
-            <h1>Marketing AI<br />in practice.</h1>
-            <p>How I build marketing workflows, test them, and help teams use them independently.</p>
+            <h1>Marketing AI<br /><em>in practice.</em></h1>
+            <p>I build tools with the people who run campaigns. Here’s how we catch a misleading subject line, test a model change and put a reviewer in control.</p>
             <div className={styles.heroLinks}>
               <a href="#campaign-production" className={styles.start}>Start with BadgeForge <span aria-hidden="true">↓</span></a>
-              <a href="#more-work" className={styles.browse}>Browse more examples <span aria-hidden="true">↓</span></a>
+              <a href="#more-work" className={styles.browse}>Explore the work <span aria-hidden="true">↓</span></a>
             </div>
           </div>
-          <figure className={styles.heroWorkflow}>
-            <figcaption>BadgeForge workflow</figcaption>
-            <p>From brief to release</p>
-            <ol>
-              <li><b>Brief and plan</b><span>Offer and calendar</span></li>
-              <li><b>Preview and check</b><span>Creative and tracking</span></li>
-              <li><b>Hand off</b><span>Approved assets and HTML</span></li>
-            </ol>
-          </figure>
+          <a className={styles.proof} href="#campaign-production" onClick={() => setReviewRun(n => n+1)}>
+            <span className={styles.proofTop}>BadgeForge <small>Sample review</small></span>
+            <span className={styles.proofPaper}>
+              <small>Draft subject line</small>
+              <strong>20% off <s>sitewide</s></strong>
+              <span>Approved offer <b>Selected items only</b></span>
+            </span>
+            <span className={styles.proofFoot}>Review the mismatch <span aria-hidden="true">↘</span></span>
+          </a>
         </header>
       </div>
 
       <div className={styles.body}>
         <ChapterIndex />
         <div className={styles.chapters}>
-          <Section chapter={forge} label="Loblaw · Adopted workflow" title="BadgeForge" detail="I built one workflow for campaign briefing, QA and production handoff. Marketers, reviewers and developers could work from the same approved offer.">
+          <Section chapter={forge} label="01 / Loblaw · Adopted local workflow" title="BadgeForge" detail="A late change used to send people back through files and email threads. I built one record for the offer, creative, checks and developer handoff.">
             <div className={styles.result}><b>About one day</b><span>{result}</span></div>
-            <ForgeDemo projectName={projectName} />
-            <a className={styles.fullCaseLink} href={recruiterCaseHref("badgeforge")}>Open the full BadgeForge workspace <span aria-hidden="true">↗</span></a>
+            <ForgeDemo key={reviewRun} projectName={projectName} startAtCheck={reviewRun > 0} />
+            <div className={styles.caseLinks}>
+              <a className={styles.fullCaseLink} href={recruiterCaseHref("badgeforge")}>Open the full BadgeForge workspace →</a>
+              <a className={styles.fullCaseLink} href="#connections">Next · PersoPot ↓</a>
+            </div>
           </Section>
 
-          <Section chapter={persopot} label="PersoPot" title="MCP and model tests" detail="I built a signed-in MCP pilot for a shopper’s saved clothes. I also tested and released a change to the model that checks incoming photos.">
-            <Connections />
-            <ModelReleaseEvidence />
+          <Section chapter={persopot} label="02 / Independent product · Web and iOS" title="PersoPot" detail="I built a fitting room for clothes people find online. My ChatGPT pilot can suggest a pairing from saved clothes. The shopper decides what gets saved.">
+            <FittingProvider>
+            <nav className={styles.potLinks} aria-label="PersoPot shortcuts">
+              <a href="#pot-mcp">Integrations</a><a href="#pot-lab">Try-on</a><a href="#pot-test">Model tests</a><a href="/persopot#pip" target="_blank" rel="noreferrer">Pip prototype ↗</a><a href="/persopot" target="_blank" rel="noreferrer">Full case study ↗</a>
+            </nav>
+            <div id="pot-mcp" className={styles.potAnchor}><InputRoutes pilotFirst /></div>
+            <div id="pot-lab" className={styles.potAnchor}>
+              <h3 className={styles.potTitle}>Three inputs, one fitting</h3>
+              <FittingRoom />
+            </div>
+            </FittingProvider>
+            <div id="pot-test" className={styles.potAnchor}><ModelReleaseEvidence /></div>
           </Section>
 
-          <Section chapter={coaching} label="Loblaw · Enablement" title="A QA workflow a teammate runs" detail="I worked with an email tester to build a ChatGPT Enterprise assistant around the checks they already owned.">
+          <Section chapter={coaching} label="03 / Loblaw · Coaching" title="A tester now runs the checks" detail="We built a QA assistant around a teammate’s own checklist. Here’s one example of a decision they still make.">
             <QACoaching />
           </Section>
 
-          <Section chapter={more} title="More examples">
+          <Section chapter={decisions} label="04 / Working across teams" title="Decisions behind the work">
+            <WorkDecisions />
+          </Section>
+
+          <Section chapter={more} label="05 / Selected projects" title="More examples">
             <nav className={styles.galleryJump} aria-label="More examples by topic">
-              <a href="#workroom">Campaign production <span aria-hidden="true">↓</span></a>
-              <a href="#persopot">PersoPot <span aria-hidden="true">↓</span></a>
-              <a href="#loblaw-more">AI at work <span aria-hidden="true">↓</span></a>
+              <a href="#weekly-sales-update">Weekly report ↓</a>
+              <a href="#loblaw-operations">Capacity planner ↓</a>
+              <a href="#workroom">Campaign production ↓</a>
+              <a href="#persopot">PersoPot &amp; ComfyUI ↓</a>
             </nav>
+            <section id="loblaw-more" className={styles.workplaceGallery} aria-labelledby="workplace-gallery-title">
+              <header className={styles.projectHeading}>
+                <h3 id="workplace-gallery-title">{workplace.title}</h3>
+                <p>Reporting, capacity planning and helping teams use AI in their day-to-day work.</p>
+              </header>
+              <WorkplaceAwards awards={workplace.awards} />
+              <div className={styles.galleryGrid}>
+                <RecruiterSalesCase />
+                <RecruiterOperations />
+              </div>
+              <WorkplaceExamples examples={workplace.examples} />
+            </section>
 
             <div className={styles.galleryGrid}>
               <GalleryFeature id="workroom" title="The Workroom" detail="A creative workspace for making, adapting and reviewing campaign assets.">
@@ -455,20 +498,7 @@ export function RecruiterShowcase({ employer, role, projectName, result, imageAv
 
             <section id="discovery" className={styles.discovery} aria-labelledby="discovery-title">
               <h3 id="discovery-title">Search and discovery</h3>
-              <p>PersoPot has a search-friendly homepage, a crawlable FAQ and a public sitemap.</p>
-            </section>
-
-            <section id="loblaw-more" className={styles.workplaceGallery} aria-labelledby="workplace-gallery-title">
-              <header className={styles.projectHeading}>
-                <h3 id="workplace-gallery-title">{workplace.title}</h3>
-                <p>Reporting, capacity planning and helping teams use AI in their day-to-day work.</p>
-              </header>
-              <WorkplaceAwards awards={workplace.awards} />
-              <div className={styles.galleryGrid}>
-                <RecruiterSalesCase />
-                <RecruiterOperations />
-              </div>
-              <WorkplaceExamples examples={workplace.examples} />
+              <p>I made product questions accessible through a public FAQ and sitemap. <a className={styles.link} href="https://persopot.com/" target="_blank" rel="noreferrer">Visit PersoPot ↗</a></p>
             </section>
           </Section>
           <footer className={styles.footer}><a href="mailto:hello@ajwadrauf.com">hello@ajwadrauf.com</a><a href="#recruiter-main">Back to top ↑</a></footer>

@@ -5,6 +5,7 @@ const BASE = "https://ajwadrauf.com";
 /** Every page worth landing on directly. */
 const ROUTES = [
   "",
+  "/persopot",
   "/project-forge",
   "/velune",
   "/velune/treatment",

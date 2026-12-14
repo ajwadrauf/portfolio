@@ -21,6 +21,7 @@ export default async function RecruiterCasePage({ params, searchParams }: {
   const { slug } = await params;
   if (!isRecruiterCase(slug)) notFound();
 
+  const chapter = { badgeforge: "campaign-production", "weekly-sales-update": "weekly-sales-update", "production-operations": "loblaw-operations" }[slug];
   const jar = await cookies();
   const hasAccess = verifyRecruiterSession(jar.get(RECRUITER_COOKIE)?.value);
   const { status } = await searchParams;
@@ -32,7 +33,7 @@ export default async function RecruiterCasePage({ params, searchParams }: {
       <header className="ar-recruiter-header">
         <div className="ar-recruiter-wrap">
           <Link href="/" prefetch={false} className="ar-recruiter-name">ajwad rauf.</Link>
-          <Link href="/recruiter" prefetch={false} className="ar-recruiter-back">← Recruiter walkthrough</Link>
+          <a href={"/recruiter#" + chapter} className="ar-recruiter-back">← Back to walkthrough</a>
         </div>
       </header>
       {Study ? <Study slug={slug} /> : (

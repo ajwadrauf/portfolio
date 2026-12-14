@@ -84,7 +84,7 @@ export function BadgeForgeWorkspace() {
         <div className={base.appWrap}>
           <p className={styles.kicker}>Campaign production · Interactive case study</p>
           <h1>BadgeForge</h1>
-          <p>A campaign brief, bilingual email build, and approved production handoff in one workflow.</p>
+          <p>I built a workflow for briefing, bilingual review and delivery. This interactive reconstruction uses fictional data. My team adopted the local version.</p>
           <nav className={styles.heroLinks} aria-label="BadgeForge sections">
             <a href="#badgeforge-workspace">Try the workspace <span aria-hidden="true">↓</span></a>
             <a href="#badgeforge-notifications">Notifications &amp; tools <span aria-hidden="true">↓</span></a>
@@ -96,7 +96,7 @@ export function BadgeForgeWorkspace() {
         <div className={styles.caseContext}>
           <article><h2>How it started</h2><p>Campaign details lived in spreadsheets, creative folders and email threads. Reviewers and developers had to reconcile changes at the end.</p></article>
           <article><h2>What I built</h2><p>The same record carries dates, bilingual copy, previews, links and review decisions from intake to delivery.</p></article>
-          <article><h2>What changed</h2><p>The team could get some late requests ready for delivery in about a day. Standard briefs still arrive about two weeks ahead.</p></article>
+          <article><h2>What changed</h2><p>Once inputs were ready, the team could build and check some late requests in about a day. Standard briefs still arrive about two weeks ahead.</p></article>
         </div>
 
         <section id="badgeforge-workspace" className={styles.workspace} aria-labelledby="badge-workspace-title">
