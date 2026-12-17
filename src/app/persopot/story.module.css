@@ -32,7 +32,43 @@
 .hanger span{text-align:center;padding-bottom:22px;font-size:22px}
 .story figure{margin:0;min-width:0}
 .story figcaption{letter-spacing:0;margin-top:12px;color:#41564e}
-.reel video{width:100%;border-radius:8px}
+.study {
+  padding-block:var(--pad);
+  display:grid;
+  align-items:center;
+  gap:6%;
+  grid-template-columns: .9fr 1.1fr;
+  border-bottom:1px solid var(--line);
+}
+.study h2 { font-size:clamp(56px,5vw,76px); max-width:13ch; }
+.study h2 em { color:var(--green); }
+.studyLinks { display:flex; flex-wrap:wrap; gap:0 24px; }
+.studyLinks a { display:inline-flex; align-items:center; gap:7px; min-height:40px; }
+.studyLinks a:last-child { border-color:var(--line); font-weight:510; }
+.proof { padding:clamp(13px,2.4vw,34px); background:#e7ebe2; border-radius:8px; }
+.triptych { display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(6px,1.1vw,16px); }
+.triptych img { width:100%; height:auto; border-radius:3px; }
+.triptych span { display:block; font-size:clamp(14px,1.25vw,17px); margin-block:12px 0; }
+.triptych strong { display:block; font:400 clamp(34px,3.1vw,52px)/1.25 var(--pot-serif),serif; }
+.triptych>div:nth-child(2) strong { color:#91402b; }
+.proof figcaption { border-top:1px solid #bcc7bc; padding-top:14px; margin-top:18px; }
+.shared { padding-block:var(--pad); }
+.sharedCopy a {display:inline-block; margin-top:12px; font-size:17px; font-weight:620; border-bottom:1px solid;}
+.open .head .researchNav { color:var(--sea); }
+@media (max-width:1000px) {
+ .open .head {gap:2.4vw}
+ .open .head a[href="#shared"],.open .head a[href="#campaign"] {display:none}
+ .study { grid-template-columns:1fr 1fr;gap:24px; }
+ .studyLinks {column-gap:18px}
+}
+@media(max-width:760px){
+ .study { grid-template-columns:1fr;gap:28px; }
+ .study h2 { max-width:15ch; }
+ .studyLinks a { margin-top:14px; font-size:16px; }
+ .open .head .researchNav { display:inline-flex; }
+ .open .head {gap:4vw}
+}
+@media(max-width:365px){.open .head {gap:2.5vw;font-size:13px}.studyLinks{column-gap:14px}.studyLinks a{font-size:15px}}
 .campaign{padding-top:var(--pad)}
 .shots{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,1.5vw,20px)}
 .shots img{width:100%;height:auto;aspect-ratio:.6;object-fit:cover;border-radius:4px}

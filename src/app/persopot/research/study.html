@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="A PersoPot product case study by Ajwad Rauf. Explore the original experiments behind how a virtual fitting room handles faces, lighting, clothes and trust.">
+<title>PersoPot research · Change the outfit. Keep the person. | Ajwad Rauf</title>
+<link rel="canonical" href="https://www.ajwadrauf.com/persopot/research">
+<link rel="icon" href="/favicon.ico">
+<meta property="og:title" content="PersoPot research · Change the outfit. Keep the person.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.ajwadrauf.com/persopot/research">
+<meta property="og:description" content="What changed when I tested 24 lighting conditions, 42 studio edits and nine virtual try-ons.">
+<meta property="og:image" content="https://www.ajwadrauf.com/pot-study/media/cocoa.webp">
+<link rel="preload" href="/pot-study/InstrumentSerif-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/pot-study/study.css">
+
+</head>
+<body id="top">
+<svg aria-hidden="true" width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4v16l14-8z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3" d="M8 6v12m8-12v12"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.22 4.22l15.56 15.56M4.22 19.78 19.78 4.22M7.79 1.84l8.42 20.32m-14.37-6.0 20.32-8.32M1.84 7.79l20.32 8.42M7.79 22.16l8.42-20.32"/></symbol>
+</defs></svg>
+<header class="header">
+ <div class="wrap mast">
+  <div class="identity"><a class="brand" href="/persopot" aria-label="Back to PersoPot"><img src="/pot-study/media/logo.webp" alt="">Perso<em>Pot</em></a><span><a href="/#ar-persopot">Ajwad Rauf</a></span></div>
+  <nav aria-label="Case study"><a href="#lighting">Lighting</a><a href="#lab">Model lab</a><a href="#polo">Garment test</a><a href="#product">In the app</a><a href="#builds">Build index <svg class="down"><use href="#arrow"/></svg></a></nav>
+  <button id="menu" aria-controls="menuLinks" aria-expanded="false">Index <svg><use href="#plus"/></svg></button>
+ </div>
+ <div id="menuLinks" hidden></div>
+ <div id="read"></div>
+</header>
+<main id="study"><noscript><p class="wrap">Enable JavaScript to use the comparisons and filters.</p></noscript>
+ <section class="wrap hero" aria-labelledby="headline">
+  <div class="intro">
+   <div class="eyebrow"><svg><use href="#sun"/></svg>Product design &nbsp;/&nbsp; AI research</div>
+   <h1 id="headline">Change the outfit.<br><em>Keep the person.</em></h1>
+   <p>I built PersoPot so people could try on clothes in their own photos. When a lighting fix added a smile, I started testing what else was changing.</p>
+   <div class="actions"><a class="primary" href="#lighting">Read the study <svg class="down"><use href="#arrow"/></svg></a><a class="under" href="#lab">Compare models <svg><use href="#arrow"/></svg></a></div>
+  </div>
+  <figure class="heroFig">
+   <div class="wipe" id="wipe">
+    <img class="after" src="/pot-study/media/cocoa.webp" alt="Cocoa studio preview">
+    <img class="before" src="/pot-study/media/blinds.webp" alt="Original portrait in stripes of sunlight">
+    <span class="tag l">Original</span><span class="tag r" id="rightTag">Cocoa studio</span>
+    <div class="seam"><span><svg viewBox="0 0 28 18"><path d="m9 4-5 5 5 5m10-10 5 5-5 5"/></svg></span></div>
+    <input id="split" aria-label="Slide to reveal more of the original photo" type="range" min="0" max="100" value="50">
+   </div>
+   <figcaption class="flex"><span><span class="tiny" id="heroNo">01 / 03</span><span id="heroCap" aria-live="polite">Sunlight through the blinds</span></span><span class="arrows" id="heroArr"></span></figcaption>
+  </figure>
+ </section>
+ <aside class="wrap stats" aria-label="Inside the case study">
+  <a href="#lighting"><b>24</b><span>Lighting trials</span></a>
+  <a href="#lab"><b>42</b><span>Studio edits</span></a>
+  <a href="#polo"><b>9</b><span>Try-on tests</span></a>
+  <a href="#builds"><b>20</b><span>TestFlight builds</span></a>
+ </aside>
+ <section class="wrap pad" id="lighting">
+  <div class="sectionTop">
+   <div><div class="kicker">01 &nbsp; / &nbsp; Lighting</div><h2>What a brightness<br>score <em>missed.</em></h2></div>
+   <div><p>I tested 20 fictional portraits by darkening them or adding shadows, noise and colour casts. I kept the well-lit versions aside for comparison. FLUX 3.1 Fast brought every face closer to its reference brightness.</p>
+   <p>In photo 17, the difference was less than one point out of 255. Look at the corners of her mouth.</p></div>
+  </div>
+  <article id="lightReader" class="reader">
+   <div class="flex tool"><div class="pageControl"><div class="arrows" id="liArr"></div><div class="selectWrap"><select aria-label="Choose lighting test" id="liCases"></select></div></div>
+    <div id="liViews" class="switch"></div>
+   </div>
+   <div id="liGrid" class="grid"></div>
+   <div class="judgment" aria-live="polite"><strong id="liGrade"></strong><p id="liNote"></p></div>
+   <div id="strip" aria-label="All 24 lighting trials"></div>
+   <p class="fine">Mean face brightness runs from 0 to 255. Photos 21–24 add four difficult scenes with no well-lit reference. Each ran once. My visual review across all 24 put 13 in the preview group, nine in closer review and two in retakes.</p>
+  </article>
+  <details id="six">
+   <summary>Could a mask keep her smile? An earlier six-model test <svg><use href="#plus"/></svg></summary>
+   <p>I gave six models the same portrait and asked for a plain studio wall. Then I tried three of them again with <button id="maskFile" class="inline">a mask over her face</button>. The black oval marked the area I wanted to leave alone.</p>
+   <div class="flex tool">
+    <div class="selectWrap"><select id="sixModels" aria-label="Compare a different model"></select></div>
+    <div id="sixTabs" class="switch"></div>
+   </div>
+   <div class="grid" id="sixGrid"></div>
+   <p id="sixReview" aria-live="polite"></p>
+   <p class="fine">I checked the original files before compressing them for this page. A small colour shift can register as a pixel change even if the expression looks the same. Output size and settings also varied, so I can’t attribute every difference to the mask.</p>
+   <details class="method" id="sixNotes">
+    <summary>Read the instructions I sent <svg><use href="#plus"/></svg></summary>
+    <div id="sixText"></div>
+   </details>
+  </details>
+ </section>
+ <section class="night" id="lab"><div class="wrap pad">
+  <div class="sectionTop">
+   <div><div class="kicker">02 &nbsp; / &nbsp; Model lab</div><h2>Same person.<br><em>Three different edits.</em></h2></div>
+   <div><p>I ran 14 portraits through three studio setups. Each got the same source photo and the same empty studio for that scene. I tailored the instructions to the controls each model offered.</p>
+   <p>I started with a blind review of eyelids, gaze and expression. Then I checked clothes, hands and shadows. Try it yourself.</p></div>
+  </div>
+  <div class="flex tool labTools">
+   <div class="pageControl"><div id="labArr" class="arrows"></div><div class="selectWrap"><select id="labCases" aria-label="Choose a studio scene"></select></div></div>
+   <div class="viewTools"><div class="switch" id="labViews"></div><button id="blind" class="outline" aria-pressed="false">Hide names</button></div>
+  </div>
+  <div id="outputs" class="grid"></div>
+  <p class="fine" id="labKey">Eye review · Close means visually similar. Review flags a possible change. Unclear means the source hid detail. Exact sample refers only to the tested eye pixels.</p>
+  <div class="labNote"><div id="finding" aria-live="polite"></div><p id="observation"></p></div>
+  <details id="prompt">
+   <summary>See the prompts, masks and head boxes <svg><use href="#plus"/></svg></summary>
+   <div class="direct">
+    <div><div id="controlImages" class="grid"></div><p id="controlNote" class="fine"></p></div>
+    <div><div id="promptTabs" class="switch"></div><p id="technique"></p><blockquote id="promptText"></blockquote></div>
+   </div>
+  </details>
+  <div id="score">
+   <div><div class="kicker">The decision</div><h3>Why I chose <em>Fast.</em></h3>
+    <p>I preferred Fast on seven of ten relit photos. Quality kept the eyelid crease better in <button class="inline" data-case="01">the plaid shirt test</button>. In two deep shadows, including <button class="inline" data-case="W">the one with glasses</button>, there wasn’t enough detail to make a call.</p>
+    <p>Quality edged out Fast on time. What made the difference for me was how often I preferred the result at a lower estimated cost.</p>
+   </div>
+   <div class="measures">
+    <table><caption>14 edits per setup</caption><thead><tr><th scope="col">Model</th><th scope="col">Median time</th><th scope="col">Est. total</th></tr></thead>
+     <tbody><tr><th scope="row">FLUX 3.1 Fast</th><td>6.82 s</td><td>$0.14</td></tr><tr><th scope="row">FLUX 3.1 Quality</th><td>6.68 s</td><td>$0.26</td></tr><tr><th scope="row">Nano Banana 2.1</th><td>12.81 s</td><td>$0.62</td></tr></tbody>
+    </table>
+    <p class="fine">December 2026 test estimates in USD. Timings cover successful requests. One run per setup and photo. The image review was AI-assisted.</p>
+    <details class="method"><summary>How to read these results <svg><use href="#plus"/></svg></summary>
+     <p>Four well-lit photos used a full-person mask in both FLUX modes. All eight edits matched the original pixels in the sampled eye areas. That check says nothing about the rest of the face. On the ten other photos, a box guided the head position. Gemini received written instructions throughout.</p>
+     <p>The FLUX estimates divide the observed $0.399 balance change between modes in proportion to their rates. Returned credit quotes disagreed with the balance. The Google estimate uses recorded token counts. Four Google requests hit a rate limit before succeeding. Waits for retries, hosting and subsequent try-ons are excluded.</p>
+     <p>Output sizes and controls varied by provider. I compared the setups available to me. These tests can’t establish identity accuracy or isolate the effect of a single prompt change.</p>
+     <button class="inline" id="csv">Download the 42 observations ↓</button>
+    </details>
+   </div>
+  </div>
+ </div></section>
+ <section class="wrap pad" id="polo">
+  <div class="sectionTop">
+   <div><div class="kicker">03 &nbsp; / &nbsp; The garment test</div><h2>Would it survive<br><em>another edit?</em></h2></div>
+   <div><p>Preparing a photo and putting on clothes are separate steps. I wanted to see whether a face that looked right after lighting would still look right in the final outfit.</p>
+    <p>I tried three lighting treatments on three photos. All nine used the same navy polo, prompt, FLUX Virtual Try-On v2 and seed 42. For light transfer, I applied only the broad brightness changes to the original pixels.</p></div>
+  </div>
+  <div class="flex tool"><div class="pageControl"><div class="arrows" id="poloArr"></div><div class="selectWrap"><select aria-label="Choose a garment test" id="poloScene"></select></div></div><div class="viewTools"><div class="switch" id="poloTabs"></div><button class="outline" aria-pressed="false" id="poloFace">See faces</button></div></div>
+  <div class="grid" id="tops"></div>
+  <div class="takeaway"><svg><use href="#sun"/></svg><p id="take" aria-live="polite"></p></div>
+ </section>
+ <section class="app" id="product"><div class="wrap pad">
+  <div class="kicker">04 &nbsp; / &nbsp; Product decisions</div>
+  <h2>What changed <em>in the app.</em></h2>
+  <div class="chapter">
+   <div class="copy">
+    <div class="tiny">Camera &nbsp; / &nbsp; Build 214</div>
+    <h3>One photo I’d keep.</h3>
+    <p>My first camera prototype asked for front, left and right views. I tried it in a mirror. Once, I turned only one way and the prototype said I was done. On another attempt it kept asking for more light.</p>
+    <p>I tested a second idea. Would adding a selfie to the mirror shot give me a better face? I tried five models with and without it. FLUX 3.1 Quality with the selfie came closest to me. I still felt that every generated version changed my face.</p>
+    <p>So I changed the camera’s job. It now looks for one clear, front-facing frame from the actual capture. You can review it, retake it or use your own photo.</p>
+    <button id="hear" class="sound"><span><svg><use href="#play"/></svg></span><span><b>Hear a camera cue</b><small id="phrase"></small></span></button>
+    <audio id="voice" preload="none"></audio>
+   </div>
+   <div class="deviceArea">
+    <div class="phone"><img id="cameraPic" loading="lazy" src="/pot-study/media/mirror.webp" alt="Mirror mode in the guided camera"></div>
+    <div class="switch" id="camTabs"></div>
+    <span class="fine">Simulator preview · Sample voice cues</span>
+   </div>
+  </div>
+  <div class="chapter alternate">
+   <div class="copy">
+    <div class="tiny">Studio lighting &nbsp; / &nbsp; Builds 211–214</div>
+    <h3>Let the light belong<br>to the room.</h3>
+    <p>In the experiment, masking the entire person protected the eyes beautifully. It also kept the lighting from the old room. That mattered when someone picked a dark studio.</p>
+    <p>I kept FLUX Virtual Try-On v2 for clothes and used FLUX 3.1 Fast for the studio. I narrowed the protected area to the eyes when they’re clearly lit. Otherwise, a box guides head position while the model adjusts the light. The original stays available.</p>
+    <p>Five of six live studio previews passed the appearance check. The service held back one <button id="rejected" class="inline">Sage preview</button> without identifying a specific feature. I kept a retry path for that case.</p>
+   </div>
+   <div class="studioArea"><div id="studioResult"></div><div class="switch" id="studioTabs"></div><p class="fine" id="studioInfo"></p></div>
+  </div>
+  <div class="more"><div class="tiny">From the release notes</div><h3>Small decisions on the way to a try-on.</h3>
+   <div class="sections" id="sections"></div>
+   <div id="stories" class="story"><div id="storyWords" class="copy" aria-live="polite"></div><div id="screens" class="grid"></div></div>
+  </div>
+ </div></section>
+ <section class="wrap pad" id="builds">
+  <div class="sectionTop"><div><div class="kicker">05 &nbsp; / &nbsp; Release index</div><h2>20 builds <em>on TestFlight.</em></h2></div>
+   <div><p>I kept returning to one question. When people leave a screen, what do they expect to carry through to the next one?</p>
+   <p class="fine">Selected changes from internal iOS builds, in release order. Apple closed the version used for 194, so it became 195. Build 204 was a local photo-picker test.</p></div></div>
+  <div class="flex filter"><div class="switch" id="filters"></div><div class="tiny" id="count" aria-live="polite"></div></div>
+  <div id="log"></div>
+  <div class="credits"><p>Based on my own capture trials, fictional test portraits, app simulations and internal release records. Portraits are web previews. The pixel comparisons used original files. I kept personal camera captures private.</p><p>My work covered the research questions, prototype trials, visual review, product decisions and release testing. I used AI coding tools to implement experiments and check builds.</p></div>
+ </section>
+</main>
+<footer><div class="wrap flex"><div><a href="/persopot#research">← &nbsp; Back to PersoPot</a></div><a href="#top">Back to top ↑</a></div></footer>
+<dialog id="viewer" aria-labelledby="viewTitle" aria-describedby="viewNote"><div class="flex"><div id="viewTitle"></div><button aria-label="Close image" id="close"><svg><use href="#plus"/></svg></button></div><img id="viewImage" alt=""><p id="viewNote"></p></dialog>
+<script type="application/json" id="records">{{records}}</script>
+<script type="application/json" id="images">{{images}}</script>
+<script src="/pot-study/study.js"></script>
+</body>
+</html>

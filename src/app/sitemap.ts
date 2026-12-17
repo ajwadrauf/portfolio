@@ -6,6 +6,7 @@ const BASE = "https://ajwadrauf.com";
 const ROUTES = [
   "",
   "/persopot",
+  "/persopot/research",
   "/project-forge",
   "/velune",
   "/velune/treatment",

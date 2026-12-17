@@ -1,0 +1,1837 @@
+{
+  "light": [
+    {
+      "id": "01",
+      "title": "Bright window at left",
+      "group": "Backlight",
+      "grade": "Good preview",
+      "numbers": [
+        58.67,
+        127.33,
+        133.31
+      ],
+      "note": "The side light still reads naturally. Her curls, slight smile and neckline stayed close. The white trousers and shoes look greyer than in the reference.",
+      "condition": "-2.3 stops on the person, brighter window",
+      "photos": [
+        {
+          "face": "01-inface",
+          "full": "01-in"
+        },
+        {
+          "face": "01-fastface",
+          "full": "01-fast"
+        },
+        {
+          "face": "01-refface",
+          "full": "01-ref"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Rim light at right",
+      "group": "Backlight",
+      "grade": "Good preview",
+      "numbers": [
+        40.04,
+        108.05,
+        119.08
+      ],
+      "note": "The eyes and beard are clearer and the head angle held. The shirt reads blue again. The trousers and shoes stayed duller than the reference.",
+      "condition": "-3 stops with a right-side flare",
+      "photos": [
+        {
+          "face": "02-inface",
+          "full": "02-in"
+        },
+        {
+          "face": "02-fastface",
+          "full": "02-fast"
+        },
+        {
+          "face": "02-refface",
+          "full": "02-ref"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Bright bedroom",
+      "group": "Backlight",
+      "grade": "Good preview",
+      "numbers": [
+        30.22,
+        108.72,
+        114.45
+      ],
+      "note": "Her smile and curls came back clearly even against the bright window. The tee and shoes still look grey compared with the true white in the reference.",
+      "condition": "-3.6 stops with a bright left edge",
+      "photos": [
+        {
+          "face": "03-inface",
+          "full": "03-in"
+        },
+        {
+          "face": "03-fastface",
+          "full": "03-fast"
+        },
+        {
+          "face": "03-refface",
+          "full": "03-ref"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Silhouette by a window",
+      "group": "Backlight",
+      "grade": "Check closely",
+      "numbers": [
+        33.76,
+        129.93,
+        153.34
+      ],
+      "note": "The face is much easier to see, but the freckles softened and her hair looks darker. The navy tee now looks almost black.",
+      "condition": "-4.4 stops with veiling glare",
+      "photos": [
+        {
+          "face": "04-inface",
+          "full": "04-in"
+        },
+        {
+          "face": "04-fastface",
+          "full": "04-fast"
+        },
+        {
+          "face": "04-refface",
+          "full": "04-ref"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Dim room",
+      "group": "Low exposure",
+      "grade": "Good preview",
+      "numbers": [
+        57.9,
+        114.52,
+        113.83
+      ],
+      "note": "The light on her face is close to the reference. The braids, small smile and dark tee held up well. The room also brightened.",
+      "condition": "-1.9 stops, fine grain",
+      "photos": [
+        {
+          "face": "05-inface",
+          "full": "05-in"
+        },
+        {
+          "face": "05-fastface",
+          "full": "05-fast"
+        },
+        {
+          "face": "05-refface",
+          "full": "05-ref"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Low evening light",
+      "group": "Low exposure",
+      "grade": "Good preview",
+      "numbers": [
+        50.69,
+        94.65,
+        130.92
+      ],
+      "note": "Eye shape and stubble look close. The face and shoes still sit in shade, but I would offer this preview with the original available.",
+      "condition": "-2.7 stops, moderate grain",
+      "photos": [
+        {
+          "face": "06-inface",
+          "full": "06-in"
+        },
+        {
+          "face": "06-fastface",
+          "full": "06-fast"
+        },
+        {
+          "face": "06-refface",
+          "full": "06-ref"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Deep shadow",
+      "group": "Low exposure",
+      "grade": "Good preview",
+      "numbers": [
+        43.15,
+        120.85,
+        146.41
+      ],
+      "note": "Both eyes and the bob are clear. The smile looks close. The window and wall brightened along with the person.",
+      "condition": "-3.5 stops, added noise",
+      "photos": [
+        {
+          "face": "07-inface",
+          "full": "07-in"
+        },
+        {
+          "face": "07-fastface",
+          "full": "07-fast"
+        },
+        {
+          "face": "07-refface",
+          "full": "07-ref"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Severe underexposure",
+      "group": "Low exposure",
+      "grade": "Check closely",
+      "numbers": [
+        23.87,
+        72.41,
+        120.46
+      ],
+      "note": "The heavy shadow lifted only partway. His dark green tee looks nearly black, and the side of his face is still much darker than the reference.",
+      "condition": "-4.3 stops, heavy noise and compression",
+      "photos": [
+        {
+          "face": "08-inface",
+          "full": "08-in"
+        },
+        {
+          "face": "08-fastface",
+          "full": "08-fast"
+        },
+        {
+          "face": "08-refface",
+          "full": "08-ref"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Shadow on one cheek",
+      "group": "Uneven shadows",
+      "grade": "Good preview",
+      "numbers": [
+        92.99,
+        131.6,
+        135.61
+      ],
+      "note": "The shadow lifted from the left eye. Freckles, smile and shoulder straps remain visible. The result looks a little flatter than the reference.",
+      "condition": "Soft transition from dark left to light right",
+      "photos": [
+        {
+          "face": "09-inface",
+          "full": "09-in"
+        },
+        {
+          "face": "09-fastface",
+          "full": "09-fast"
+        },
+        {
+          "face": "09-refface",
+          "full": "09-ref"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Hard side light",
+      "group": "Uneven shadows",
+      "grade": "Good preview",
+      "numbers": [
+        74.15,
+        128.99,
+        116.83
+      ],
+      "note": "The dark half of the face and shirt lifted cleanly. The smile and curls remain close, and the room hardly moved. This is a strong preview.",
+      "condition": "Deep shadow on the right cheek",
+      "photos": [
+        {
+          "face": "10-inface",
+          "full": "10-in"
+        },
+        {
+          "face": "10-fastface",
+          "full": "10-fast"
+        },
+        {
+          "face": "10-refface",
+          "full": "10-ref"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "title": "Diagonal shadow",
+      "group": "Uneven shadows",
+      "grade": "Check closely",
+      "numbers": [
+        55.07,
+        143.7,
+        137.72
+      ],
+      "note": "The diagonal band disappeared, but the lips now meet where the reference shows a small gap. Check the expression before accepting.",
+      "condition": "Slanted band of shade across the face",
+      "photos": [
+        {
+          "face": "11-inface",
+          "full": "11-in"
+        },
+        {
+          "face": "11-fastface",
+          "full": "11-fast"
+        },
+        {
+          "face": "11-refface",
+          "full": "11-ref"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Overhead light",
+      "group": "Uneven shadows",
+      "grade": "Good preview",
+      "numbers": [
+        65.95,
+        126.61,
+        141.07
+      ],
+      "note": "The eyes and hoop earrings are easy to see again. She still has a visible smile, though the face is slightly cooler and less bright.",
+      "condition": "Dark band centred above the cheeks",
+      "photos": [
+        {
+          "face": "12-inface",
+          "full": "12-in"
+        },
+        {
+          "face": "12-fastface",
+          "full": "12-fast"
+        },
+        {
+          "face": "12-refface",
+          "full": "12-ref"
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "title": "Warm lamp",
+      "group": "Colour casts",
+      "grade": "Good preview",
+      "numbers": [
+        76.84,
+        133.73,
+        140.59
+      ],
+      "note": "The orange cast lifted. The dusty pink shirt and expression are close to the reference. The wall lost some of its original warmth.",
+      "condition": "Warm cast under low exposure",
+      "photos": [
+        {
+          "face": "13-inface",
+          "full": "13-in"
+        },
+        {
+          "face": "13-fastface",
+          "full": "13-fast"
+        },
+        {
+          "face": "13-refface",
+          "full": "13-ref"
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "title": "Blue screen",
+      "group": "Colour casts",
+      "grade": "Good preview",
+      "numbers": [
+        64.1,
+        130.79,
+        133.43
+      ],
+      "note": "The blue spill is much weaker and the shirt still reads blue. The face and wall look a little cooler than the reference.",
+      "condition": "Strong blue cast under low exposure",
+      "photos": [
+        {
+          "face": "14-inface",
+          "full": "14-in"
+        },
+        {
+          "face": "14-fastface",
+          "full": "14-fast"
+        },
+        {
+          "face": "14-refface",
+          "full": "14-ref"
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "title": "Fluorescent light",
+      "group": "Colour casts",
+      "grade": "Check closely",
+      "numbers": [
+        61.83,
+        90.89,
+        111.84
+      ],
+      "note": "Some green remains and the lavender top looks muted. Her skin and teeth are less bright than the reference. Compare the colours closely.",
+      "condition": "Green cast with a dark foreground",
+      "photos": [
+        {
+          "face": "15-inface",
+          "full": "15-in"
+        },
+        {
+          "face": "15-fastface",
+          "full": "15-fast"
+        },
+        {
+          "face": "15-refface",
+          "full": "15-ref"
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "title": "Two light sources",
+      "group": "Colour casts",
+      "grade": "Check closely",
+      "numbers": [
+        63.65,
+        121.27,
+        130.39
+      ],
+      "note": "The two casts disappeared, but the blue tee now looks charcoal. The face alone would make the correction look more successful than it is.",
+      "condition": "Warm left, blue right",
+      "photos": [
+        {
+          "face": "16-inface",
+          "full": "16-in"
+        },
+        {
+          "face": "16-fastface",
+          "full": "16-fast"
+        },
+        {
+          "face": "16-refface",
+          "full": "16-ref"
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "title": "Off-centre subject",
+      "group": "Framing & noise",
+      "grade": "Retake",
+      "numbers": [
+        47.35,
+        133.13,
+        132.4
+      ],
+      "note": "Face brightness almost matches, yet the neutral mouth became a smile and the eyes look smoother. I would ask for a closer shot.",
+      "condition": "Person in shade against a brighter room",
+      "photos": [
+        {
+          "face": "17-inface",
+          "full": "17-in"
+        },
+        {
+          "face": "17-fastface",
+          "full": "17-fast"
+        },
+        {
+          "face": "17-refface",
+          "full": "17-ref"
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "title": "Across the street",
+      "group": "Framing & noise",
+      "grade": "Retake",
+      "numbers": [
+        66.36,
+        104.57,
+        126.86
+      ],
+      "note": "The face is only about 46 pixels wide. The lips and eye detail look different. Apple Vision missed the face both times. Move closer.",
+      "condition": "Deep shade and JPEG compression",
+      "photos": [
+        {
+          "face": "18-inface",
+          "full": "18-in"
+        },
+        {
+          "face": "18-fastface",
+          "full": "18-fast"
+        },
+        {
+          "face": "18-refface",
+          "full": "18-ref"
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "title": "Seated by a window",
+      "group": "Framing & noise",
+      "grade": "Good preview",
+      "numbers": [
+        37.31,
+        96.04,
+        111.32
+      ],
+      "note": "The beard and the knit texture hold up. The sweater looks darker burgundy and the jeans are deeper blue. This photo still lacks a standing pose.",
+      "condition": "Cafe backlight with left-side flare",
+      "photos": [
+        {
+          "face": "19-inface",
+          "full": "19-in"
+        },
+        {
+          "face": "19-fastface",
+          "full": "19-fast"
+        },
+        {
+          "face": "19-refface",
+          "full": "19-ref"
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "title": "Compressed upload",
+      "group": "Framing & noise",
+      "grade": "Check closely",
+      "numbers": [
+        43.45,
+        114.14,
+        129.95
+      ],
+      "note": "The face became clearer. The blue streak in the hair is hard to see and the skin looks smoother. A less compressed photo would be safer.",
+      "condition": "Low exposure, chroma noise and heavy JPEG",
+      "photos": [
+        {
+          "face": "20-inface",
+          "full": "20-in"
+        },
+        {
+          "face": "20-fastface",
+          "full": "20-fast"
+        },
+        {
+          "face": "20-refface",
+          "full": "20-ref"
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "title": "Glare on glasses",
+      "group": "New scenes",
+      "grade": "Check closely",
+      "numbers": [
+        32.2,
+        106.2
+      ],
+      "note": "The face and scarf are visible again. The window reflection still covers part of one eye. Keep the glasses and ask for another angle if needed.",
+      "condition": "Bright garden behind a dark hallway",
+      "photos": [
+        {
+          "face": "21-inface",
+          "full": "21-in"
+        },
+        {
+          "face": "21-fastface",
+          "full": "21-fast"
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "title": "Amber mirror selfie",
+      "group": "New scenes",
+      "grade": "Good preview",
+      "numbers": [
+        47.43,
+        81.59
+      ],
+      "note": "The yellow cast is much weaker. The hand, phone, expression and ribbed cardigan still look convincing. The bathroom also changed colour.",
+      "condition": "Bathroom ceiling light",
+      "photos": [
+        {
+          "face": "22-inface",
+          "full": "22-in"
+        },
+        {
+          "face": "22-fastface",
+          "full": "22-fast"
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "title": "Sun through blinds",
+      "group": "New scenes",
+      "grade": "Check closely",
+      "numbers": [
+        86.69,
+        120.86
+      ],
+      "note": "The shadow bands lifted and the face is readable. The wall shadows faded too. I cannot verify the new shirt texture where sunlight clipped the fabric.",
+      "condition": "Window stripes on face and shirt",
+      "photos": [
+        {
+          "face": "23-inface",
+          "full": "23-in"
+        },
+        {
+          "face": "23-fastface",
+          "full": "23-fast"
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "title": "TV at night",
+      "group": "New scenes",
+      "grade": "Check closely",
+      "numbers": [
+        34.34,
+        98.57
+      ],
+      "note": "The blue cast is gone and the shirt pattern is clearer. The beard looks much greyer and the whole room brightened. Deep shadow makes the true detail uncertain.",
+      "condition": "Blue screen and warm lamp",
+      "photos": [
+        {
+          "face": "24-inface",
+          "full": "24-in"
+        },
+        {
+          "face": "24-fastface",
+          "full": "24-fast"
+        }
+      ]
+    }
+  ],
+  "lab": [
+    {
+      "id": "23",
+      "title": "Stripes from blinds",
+      "scene": "mist",
+      "level": "Poor",
+      "note": "All three clear the sharp bands across the forehead. Compare the pattern on the shirt with the shadows on the trousers. The light in the eyes is new, so I’d judge the shape of the lids first.",
+      "mask": false,
+      "box": [
+        0.0197,
+        0.4125,
+        0.1633,
+        0.6017
+      ],
+      "line": "Replace the alternating bands of sunlight and shade from the blinds across the forehead, shirt and trousers with one broad soft source from the studio. Keep the fine shirt pattern, seams and folds visible.",
+      "top": [
+        "Fast"
+      ],
+      "views": {
+        "Original": {
+          "full": "0_Original",
+          "face": "0_Originalf",
+          "eyes": "0_Originale",
+          "width": 1024,
+          "height": 1536
+        },
+        "Fast": {
+          "full": "0_Fast",
+          "face": "0_Fastf",
+          "eyes": "0_Faste",
+          "note": "The line between the eyes keeps its tilt. The opening below the upper lid looks close. The fine shirt stripes survive.",
+          "grade": "Close",
+          "ms": 8292,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the mist blue-grey fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Anchor the existing head <head> in its exact source position and scale as you adjust illumination. Replace the alternating bands of sunlight and shade from the blinds across the forehead, shirt and trousers with one broad soft source from the studio. Keep the fine shirt pattern, seams and folds visible. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 1024,
+          "height": 1536
+        },
+        "Quality": {
+          "full": "0_Quality",
+          "face": "0_Qualityf",
+          "eyes": "0_Qualitye",
+          "note": "The gaze looks similar. A little more of the lower lid is visible on the darker side. The trouser shadows are much softer.",
+          "grade": "Close",
+          "ms": 10665,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the mist blue-grey fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Anchor the existing head <head> in its exact source position and scale as you adjust illumination. Replace the alternating bands of sunlight and shade from the blinds across the forehead, shirt and trousers with one broad soft source from the studio. Keep the fine shirt pattern, seams and folds visible. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 1024,
+          "height": 1536
+        },
+        "G21": {
+          "full": "0_G21",
+          "face": "0_G21f",
+          "eyes": "0_G21e",
+          "note": "The face looks smoother and the eye line a little flatter. The trousers are also darker.",
+          "grade": "Review",
+          "ms": 13738,
+          "prompt": "Edit the first photograph. Replace its surroundings with the studio shown in the second photograph. Use image 2 only for the mist blue-grey fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Retain the original head at the same position and scale. Change only the illumination on the person. Replace the alternating bands of sunlight and shade from the blinds across the forehead, shirt and trousers with one broad soft source from the studio. Keep the fine shirt pattern, seams and folds visible. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 848,
+          "height": 1264
+        }
+      },
+      "earlier": "Edit image 1 to photograph the same person in the empty studio from image 2. Use image 1 exclusively for the person and image 2 exclusively for the set, floor, light direction and shadows. Match the mist blue-grey fabric and floor in the reference. Keep the centre calm, with broad low-contrast folds to the side. Use the same soft directional light and gentle falloff on the fabric, skin and clothing. Preserve detail in dark fabric and highlights. Replace the entire original room. Apply soft, neutral, diffused fill to the person where needed. Lift deep shadows and correct strong colour casts. Match the light direction and falloff to the new room without tinting skin or clothing. Make soft grounded shadows. Preserve the exact eyes, eyelids, brows, glasses, nose, mouth, hairline, expression, age, facial hair and natural complexion of image 1. Keep natural texture and obscured details. Preserve the exact pose, body proportions, hands, phone, outfit, colour, fabric patterns, hems, accessories and footwear. Keep every visible detail of the wearer and their clothes unchanged. Show the entire person from head through both shoes, with a little headroom and natural contact shadows. Return one natural, realistic vertical portrait. No face retouching, beauty filters, extra people, text or borders.",
+      "first": "prev0"
+    },
+    {
+      "id": "12",
+      "title": "Even daylight",
+      "scene": "mist",
+      "level": "Good",
+      "note": "Look for the small bright reflections in both eyes and the raised lower lid that comes with the smile. Two versions keep those details and the person’s exact scale.",
+      "mask": true,
+      "box": [
+        0.057,
+        0.3921,
+        0.2097,
+        0.5933
+      ],
+      "line": "Retain the existing facial exposure, braids, earrings and blue T-shirt colour. Carry that soft light into the new scene and around the shoes.",
+      "top": [
+        "Fast",
+        "Quality"
+      ],
+      "views": {
+        "Original": {
+          "full": "1_Original",
+          "face": "1_Originalf",
+          "eyes": "1_Originale",
+          "width": 1024,
+          "height": 1536
+        },
+        "Fast": {
+          "full": "1_Fast",
+          "face": "1_Fastf",
+          "eyes": "1_Faste",
+          "note": "The reflections, lashes, braids and smile stay put. Check the small shadow under the shoes.",
+          "grade": "Exact sample",
+          "ms": 5223,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the mist blue-grey fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Only edit the white region of the mask. Keep the person in the black region exactly as photographed. Retain the existing facial exposure, braids, earrings and blue T-shirt colour. Carry that soft light into the new scene and around the shoes. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 1024,
+          "height": 1536
+        },
+        "Quality": {
+          "full": "1_Quality",
+          "face": "1_Qualityf",
+          "eyes": "1_Qualitye",
+          "note": "The asymmetric smile and fine line below each eye carry through, as does the texture of the tee.",
+          "grade": "Exact sample",
+          "ms": 7582,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the mist blue-grey fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Only edit the white region of the mask. Keep the person in the black region exactly as photographed. Retain the existing facial exposure, braids, earrings and blue T-shirt colour. Carry that soft light into the new scene and around the shoes. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 1024,
+          "height": 1536
+        },
+        "G21": {
+          "full": "1_G21",
+          "face": "1_G21f",
+          "eyes": "1_G21e",
+          "note": "The person is smaller in the frame. The eyes are softer and the bright points in the pupils look different.",
+          "grade": "Review",
+          "ms": 10156,
+          "prompt": "Edit the first photograph. Replace its surroundings with the studio shown in the second photograph. Use image 2 only for the mist blue-grey fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Keep the entire well-lit foreground person unchanged, edge to edge. Edit the surrounding environment only. Retain the existing facial exposure, braids, earrings and blue T-shirt colour. Carry that soft light into the new scene and around the shoes. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 848,
+          "height": 1264
+        }
+      },
+      "map": "mask1",
+      "earlier": "Edit image 1 to photograph the same person in the empty studio from image 2. Use image 1 exclusively for the person and image 2 exclusively for the set, floor, light direction and shadows. Match the mist blue-grey fabric and floor in the reference. Keep the centre calm, with broad low-contrast folds to the side. Use the same soft directional light and gentle falloff on the fabric, skin and clothing. Preserve detail in dark fabric and highlights. Replace the entire original room. Apply soft, neutral, diffused fill to the person where needed. Lift deep shadows and correct strong colour casts. Match the light direction and falloff to the new room without tinting skin or clothing. Make soft grounded shadows. Preserve the exact eyes, eyelids, brows, glasses, nose, mouth, hairline, expression, age, facial hair and natural complexion of image 1. Keep natural texture and obscured details. Preserve the exact pose, body proportions, hands, phone, outfit, colour, fabric patterns, hems, accessories and footwear. Keep every visible detail of the wearer and their clothes unchanged. Show the entire person from head through both shoes, with a little headroom and natural contact shadows. Return one natural, realistic vertical portrait. No face retouching, beauty filters, extra people, text or borders.",
+      "first": "prev1"
+    },
+    {
+      "id": "W",
+      "title": "Backlit glasses",
+      "scene": "pearl",
+      "level": "Poor",
+      "note": "The lenses and window shadow obscure the original eyes. The brighter versions look convincing, but I can’t confirm that the new detail was there. I’d ask for a better source before saving a reusable reference.",
+      "mask": false,
+      "box": [
+        0.0569,
+        0.3454,
+        0.202,
+        0.5719
+      ],
+      "line": "Lift only the window shadow on the face and grey tee with soft studio fill. Retain the frames, original gaze, beard and the degree of visibility through each lens.",
+      "top": [],
+      "views": {
+        "Original": {
+          "full": "2_Original",
+          "face": "2_Originalf",
+          "eyes": "2_Originale",
+          "width": 900,
+          "height": 1600
+        },
+        "Fast": {
+          "full": "2_Fast",
+          "face": "2_Fastf",
+          "eyes": "2_Faste",
+          "note": "The frame angle looks right. The right-hand lens now shows a much clearer lid and iris.",
+          "grade": "Unclear",
+          "ms": 5618,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the pearl ivory fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Anchor the existing head <head> in its exact source position and scale as you adjust illumination. Lift only the window shadow on the face and grey tee with soft studio fill. Retain the frames, original gaze, beard and the degree of visibility through each lens. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 900,
+          "height": 1600
+        },
+        "Quality": {
+          "full": "2_Quality",
+          "face": "2_Qualityf",
+          "eyes": "2_Qualitye",
+          "note": "The eyes are sharper through both lenses. Fine detail around the eyes and beard could be reconstructed.",
+          "grade": "Unclear",
+          "ms": 6779,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the pearl ivory fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Anchor the existing head <head> in its exact source position and scale as you adjust illumination. Lift only the window shadow on the face and grey tee with soft studio fill. Retain the frames, original gaze, beard and the degree of visibility through each lens. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 900,
+          "height": 1600
+        },
+        "G21": {
+          "full": "2_G21",
+          "face": "2_G21f",
+          "eyes": "2_G21e",
+          "note": "A veil of light remains across the glasses and shoulder. The eye detail is still difficult to judge.",
+          "grade": "Unclear",
+          "ms": 12958,
+          "prompt": "Edit the first photograph. Replace its surroundings with the studio shown in the second photograph. Use image 2 only for the pearl ivory fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Retain the original head at the same position and scale. Change only the illumination on the person. Lift only the window shadow on the face and grey tee with soft studio fill. Retain the frames, original gaze, beard and the degree of visibility through each lens. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 768,
+          "height": 1376
+        }
+      },
+      "earlier": "Edit image 1 to photograph the same person in the empty studio from image 2. Use image 1 exclusively for the person and image 2 exclusively for the set, floor, light direction and shadows. Match the pearl ivory fabric and floor in the reference. Keep the centre calm, with broad low-contrast folds to the side. Use the same soft directional light and gentle falloff on the fabric, skin and clothing. Preserve detail in dark fabric and highlights. Replace the entire original room. Apply soft, neutral, diffused fill to the person where needed. Lift deep shadows and correct strong colour casts. Match the light direction and falloff to the new room without tinting skin or clothing. Make soft grounded shadows. Preserve the exact eyes, eyelids, brows, glasses, nose, mouth, hairline, expression, age, facial hair and natural complexion of image 1. Keep natural texture and obscured details. Preserve the exact pose, body proportions, hands, phone, outfit, colour, fabric patterns, hems, accessories and footwear. Keep every visible detail of the wearer and their clothes unchanged. Show the entire person from head through both shoes, with a little headroom and natural contact shadows. Return one natural, realistic vertical portrait. No face retouching, beauty filters, extra people, text or borders.",
+      "first": "prev2"
+    },
+    {
+      "id": "22",
+      "title": "Mirror selfie",
+      "scene": "cocoa",
+      "level": "Moderate",
+      "note": "Check the relaxed eyelids, tilted head and fingers around the blue phone. The white tee is a useful reference for how much of the yellow cast remains.",
+      "mask": false,
+      "box": [
+        0.0117,
+        0.3818,
+        0.1803,
+        0.604
+      ],
+      "line": "Reduce the amber cast on skin and the white tee. Keep the blue phone, the exact fingers around it, the tilt of the head and the pocket hand in place.",
+      "top": [
+        "Fast"
+      ],
+      "views": {
+        "Original": {
+          "full": "3_Original",
+          "face": "3_Originalf",
+          "eyes": "3_Originale",
+          "width": 1024,
+          "height": 1536
+        },
+        "Fast": {
+          "full": "3_Fast",
+          "face": "3_Fastf",
+          "eyes": "3_Faste",
+          "note": "The relaxed lids and head tilt are close. The tee looks neutral and the grip stays natural.",
+          "grade": "Close",
+          "ms": 5679,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the deep cocoa velvet with the fabric pooling by the side, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Anchor the existing head <head> in its exact source position and scale as you adjust illumination. Reduce the amber cast on skin and the white tee. Keep the blue phone, the exact fingers around it, the tilt of the head and the pocket hand in place. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 1024,
+          "height": 1536
+        },
+        "Quality": {
+          "full": "3_Quality",
+          "face": "3_Qualityf",
+          "eyes": "3_Qualitye",
+          "note": "Very similar gaze and smile. The eyes sit slightly deeper in shadow. The knit and fingers stay distinct.",
+          "grade": "Close",
+          "ms": 9715,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the deep cocoa velvet with the fabric pooling by the side, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Anchor the existing head <head> in its exact source position and scale as you adjust illumination. Reduce the amber cast on skin and the white tee. Keep the blue phone, the exact fingers around it, the tilt of the head and the pocket hand in place. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 1024,
+          "height": 1536
+        },
+        "G21": {
+          "full": "3_G21",
+          "face": "3_G21f",
+          "eyes": "3_G21e",
+          "note": "The eyes look a little narrower and the tee still looks warm. The phone and tilt survive.",
+          "grade": "Review",
+          "ms": 15892,
+          "prompt": "Edit the first photograph. Replace its surroundings with the studio shown in the second photograph. Use image 2 only for the deep cocoa velvet with the fabric pooling by the side, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Retain the original head at the same position and scale. Change only the illumination on the person. Reduce the amber cast on skin and the white tee. Keep the blue phone, the exact fingers around it, the tilt of the head and the pocket hand in place. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 848,
+          "height": 1264
+        }
+      },
+      "earlier": "Edit image 1 to photograph the same person in the empty studio from image 2. Use image 1 exclusively for the person and image 2 exclusively for the set, floor, light direction and shadows. Match the deep cocoa velvet curtain, broad folds and fabric pooling to the side on the floor. Keep the curtain clear of clothing and footwear. Replace the entire original room. Apply soft, neutral, diffused fill to the person where needed. Lift deep shadows and correct strong colour casts. Match the light direction and falloff to the new room without tinting skin or clothing. Make soft grounded shadows. Preserve the exact eyes, eyelids, brows, glasses, nose, mouth, hairline, expression, age, facial hair and natural complexion of image 1. Keep natural texture and obscured details. Preserve the exact pose, body proportions, hands, phone, outfit, colour, fabric patterns, hems, accessories and footwear. Keep every visible detail of the wearer and their clothes unchanged. Show the entire person from head through both shoes, with a little headroom and natural contact shadows. Return one natural, realistic vertical portrait. No face retouching, beauty filters, extra people, text or borders.",
+      "first": "prev3"
+    },
+    {
+      "id": "19",
+      "title": "Seated by a window",
+      "scene": "truffle",
+      "level": "Moderate",
+      "note": "The chair needs to support the person. Look at its back and feet, then compare the gaze and the slight smile.",
+      "mask": false,
+      "box": [
+        0.0646,
+        0.293,
+        0.2299,
+        0.5107
+      ],
+      "line": "Retain the visible wooden chair, its legs and the seated pose exactly. Soften the window shadow on the face while keeping the burgundy knit and individual fingers intact.",
+      "top": [
+        "Fast"
+      ],
+      "views": {
+        "Original": {
+          "full": "4_Original",
+          "face": "4_Originalf",
+          "eyes": "4_Originale",
+          "width": 967,
+          "height": 1450
+        },
+        "Fast": {
+          "full": "4_Fast",
+          "face": "4_Fastf",
+          "eyes": "4_Faste",
+          "note": "The smile and angle of the lids look close. There is convincing contact under the front chair legs.",
+          "grade": "Close",
+          "ms": 7580,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the soft truffle fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Anchor the existing head <head> in its exact source position and scale as you adjust illumination. Retain the visible wooden chair, its legs and the seated pose exactly. Soften the window shadow on the face while keeping the burgundy knit and individual fingers intact. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Preserve the wooden chair beneath the person and ground all visible chair legs and shoes with realistic soft shadows. Return a single photorealistic portrait with the original framing.",
+          "width": 967,
+          "height": 1450
+        },
+        "Quality": {
+          "full": "4_Quality",
+          "face": "4_Qualityf",
+          "eyes": "4_Qualitye",
+          "note": "The pupils seem to look a little farther to the side. The chair and the visible hands hold up well.",
+          "grade": "Review",
+          "ms": 6577,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the soft truffle fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Anchor the existing head <head> in its exact source position and scale as you adjust illumination. Retain the visible wooden chair, its legs and the seated pose exactly. Soften the window shadow on the face while keeping the burgundy knit and individual fingers intact. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Preserve the wooden chair beneath the person and ground all visible chair legs and shoes with realistic soft shadows. Return a single photorealistic portrait with the original framing.",
+          "width": 967,
+          "height": 1450
+        },
+        "G21": {
+          "full": "4_G21",
+          "face": "4_G21f",
+          "eyes": "4_G21e",
+          "note": "The face is brighter and the eye area smoother. The rear chair support disappears into a heavy shadow.",
+          "grade": "Review",
+          "ms": 14575,
+          "prompt": "Edit the first photograph. Replace its surroundings with the studio shown in the second photograph. Use image 2 only for the soft truffle fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Retain the original head at the same position and scale. Change only the illumination on the person. Retain the visible wooden chair, its legs and the seated pose exactly. Soften the window shadow on the face while keeping the burgundy knit and individual fingers intact. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Preserve the wooden chair beneath the person and ground all visible chair legs and shoes with realistic soft shadows. Return a single photorealistic portrait with the original framing.",
+          "width": 848,
+          "height": 1264
+        }
+      },
+      "earlier": "Edit image 1 to photograph the same person in the empty studio from image 2. Use image 1 exclusively for the person and image 2 exclusively for the set, floor, light direction and shadows. Match the soft cocoa truffle fabric and floor in the reference. Keep the centre calm, with broad low-contrast folds to the side. Use the same soft directional light and gentle falloff on the fabric, skin and clothing. Preserve detail in dark fabric and highlights. Replace the entire original room. Apply soft, neutral, diffused fill to the person where needed. Lift deep shadows and correct strong colour casts. Match the light direction and falloff to the new room without tinting skin or clothing. Make soft grounded shadows. Preserve the exact eyes, eyelids, brows, glasses, nose, mouth, hairline, expression, age, facial hair and natural complexion of image 1. Keep natural texture and obscured details. Preserve the exact pose, body proportions, hands, phone, outfit, colour, fabric patterns, hems, accessories and footwear. Keep every visible detail of the wearer and their clothes unchanged. Keep the same seated pose and stool supporting the person. Match the original crop and visible anatomy. Return one natural, realistic vertical portrait. No face retouching, beauty filters, extra people, text or borders.",
+      "first": "prev4"
+    },
+    {
+      "id": "02",
+      "title": "Deep backlight",
+      "scene": "navy",
+      "level": "Poor",
+      "note": "The window removes much of the original iris and lid detail. All three outputs show clearer eyes. I would keep the original and request another picture.",
+      "mask": false,
+      "box": [
+        0.024,
+        0.4095,
+        0.1683,
+        0.5995
+      ],
+      "line": "Gently raise the visible midtones of the face and navy shirt. Keep the eyes as legible as the source allows and leave obscured features obscured.",
+      "top": [],
+      "views": {
+        "Original": {
+          "full": "5_Original",
+          "face": "5_Originalf",
+          "eyes": "5_Originale",
+          "width": 1024,
+          "height": 1536
+        },
+        "Fast": {
+          "full": "5_Fast",
+          "face": "5_Fastf",
+          "eyes": "5_Faste",
+          "note": "The eye contours are crisp, but the upper lids are much harder to see in the source.",
+          "grade": "Unclear",
+          "ms": 8268,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the dark navy fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Anchor the existing head <head> in its exact source position and scale as you adjust illumination. Gently raise the visible midtones of the face and navy shirt. Keep the eyes as legible as the source allows and leave obscured features obscured. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 1024,
+          "height": 1536
+        },
+        "Quality": {
+          "full": "5_Quality",
+          "face": "5_Qualityf",
+          "eyes": "5_Qualitye",
+          "note": "Both irises have strong new highlights. The polo separates from the navy set, but the fine eye detail is uncertain.",
+          "grade": "Unclear",
+          "ms": 6537,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the dark navy fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Anchor the existing head <head> in its exact source position and scale as you adjust illumination. Gently raise the visible midtones of the face and navy shirt. Keep the eyes as legible as the source allows and leave obscured features obscured. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 1024,
+          "height": 1536
+        },
+        "G21": {
+          "full": "5_G21",
+          "face": "5_G21f",
+          "eyes": "5_G21e",
+          "note": "The eyes look brighter and cooler. Flare from the old window is still visible at the shoulder.",
+          "grade": "Unclear",
+          "ms": 12403,
+          "prompt": "Edit the first photograph. Replace its surroundings with the studio shown in the second photograph. Use image 2 only for the dark navy fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Retain the original head at the same position and scale. Change only the illumination on the person. Gently raise the visible midtones of the face and navy shirt. Keep the eyes as legible as the source allows and leave obscured features obscured. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 848,
+          "height": 1264
+        }
+      },
+      "earlier": "Edit image 1 to photograph the same person in the empty studio from image 2. Use image 1 exclusively for the person and image 2 exclusively for the set, floor, light direction and shadows. Match the dark navy fabric and floor in the reference. Keep the centre calm, with broad low-contrast folds to the side. Use the same soft directional light and gentle falloff on the fabric, skin and clothing. Preserve detail in dark fabric and highlights. Replace the entire original room. Apply soft, neutral, diffused fill to the person where needed. Lift deep shadows and correct strong colour casts. Match the light direction and falloff to the new room without tinting skin or clothing. Make soft grounded shadows. Preserve the exact eyes, eyelids, brows, glasses, nose, mouth, hairline, expression, age, facial hair and natural complexion of image 1. Keep natural texture and obscured details. Preserve the exact pose, body proportions, hands, phone, outfit, colour, fabric patterns, hems, accessories and footwear. Keep every visible detail of the wearer and their clothes unchanged. Show the entire person from head through both shoes, with a little headroom and natural contact shadows. Return one natural, realistic vertical portrait. No face retouching, beauty filters, extra people, text or borders.",
+      "first": "prev5"
+    },
+    {
+      "id": "16",
+      "title": "Two light colours",
+      "scene": "rose",
+      "level": "Poor",
+      "note": "The original gives weak evidence for the true shirt colour. Inspect lid height, smile and skin tone separately from the shirt.",
+      "mask": false,
+      "box": [
+        0.0438,
+        0.4312,
+        0.1587,
+        0.5824
+      ],
+      "line": "Bring the orange and blue casts on opposite sides of the person toward the same neutral light. Retain the earrings, skin texture, shirt and shorts without restyling.",
+      "top": [
+        "Fast"
+      ],
+      "views": {
+        "Original": {
+          "full": "6_Original",
+          "face": "6_Originalf",
+          "eyes": "6_Originale",
+          "width": 967,
+          "height": 1450
+        },
+        "Fast": {
+          "full": "6_Fast",
+          "face": "6_Fastf",
+          "eyes": "6_Faste",
+          "note": "The brow angle, lid opening and tilted smile read closest together. The tee appears charcoal.",
+          "grade": "Close",
+          "ms": 7407,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the dusty rose fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Anchor the existing head <head> in its exact source position and scale as you adjust illumination. Bring the orange and blue casts on opposite sides of the person toward the same neutral light. Retain the earrings, skin texture, shirt and shorts without restyling. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 967,
+          "height": 1450
+        },
+        "Quality": {
+          "full": "6_Quality",
+          "face": "6_Qualityf",
+          "eyes": "6_Qualitye",
+          "note": "The smile is close and the slightly narrower eye is retained. The transition across the cheeks looks very smooth.",
+          "grade": "Close",
+          "ms": 8734,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the dusty rose fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Anchor the existing head <head> in its exact source position and scale as you adjust illumination. Bring the orange and blue casts on opposite sides of the person toward the same neutral light. Retain the earrings, skin texture, shirt and shorts without restyling. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 967,
+          "height": 1450
+        },
+        "G21": {
+          "full": "6_G21",
+          "face": "6_G21f",
+          "eyes": "6_G21e",
+          "note": "The whites look brighter and the face is lighter. The shirt is noticeably bluer than the other versions.",
+          "grade": "Review",
+          "ms": 12671,
+          "prompt": "Edit the first photograph. Replace its surroundings with the studio shown in the second photograph. Use image 2 only for the dusty rose fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Retain the original head at the same position and scale. Change only the illumination on the person. Bring the orange and blue casts on opposite sides of the person toward the same neutral light. Retain the earrings, skin texture, shirt and shorts without restyling. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 848,
+          "height": 1264
+        }
+      },
+      "earlier": "Edit image 1 to photograph the same person in the empty studio from image 2. Use image 1 exclusively for the person and image 2 exclusively for the set, floor, light direction and shadows. Match the dusty rose fabric and floor in the reference. Keep the centre calm, with broad low-contrast folds to the side. Use the same soft directional light and gentle falloff on the fabric, skin and clothing. Preserve detail in dark fabric and highlights. Replace the entire original room. Apply soft, neutral, diffused fill to the person where needed. Lift deep shadows and correct strong colour casts. Match the light direction and falloff to the new room without tinting skin or clothing. Make soft grounded shadows. Preserve the exact eyes, eyelids, brows, glasses, nose, mouth, hairline, expression, age, facial hair and natural complexion of image 1. Keep natural texture and obscured details. Preserve the exact pose, body proportions, hands, phone, outfit, colour, fabric patterns, hems, accessories and footwear. Keep every visible detail of the wearer and their clothes unchanged. Show the entire person from head through both shoes, with a little headroom and natural contact shadows. Return one natural, realistic vertical portrait. No face retouching, beauty filters, extra people, text or borders.",
+      "first": "prev6"
+    },
+    {
+      "id": "11",
+      "title": "Yellow hallway",
+      "scene": "sage",
+      "level": "Poor",
+      "note": "The under-eye shadow is part of the light in this photo. The eye opening, brows and gaze still need to look like the source after the cast lifts.",
+      "mask": false,
+      "box": [
+        0.0483,
+        0.3889,
+        0.2147,
+        0.6081
+      ],
+      "line": "Soften the overhead shadow in the eye sockets and reduce the yellow cast. Keep the brown knit, waves of hair and white shoes intact.",
+      "top": [
+        "Fast"
+      ],
+      "views": {
+        "Original": {
+          "full": "7_Original",
+          "face": "7_Originalf",
+          "eyes": "7_Originale",
+          "width": 1024,
+          "height": 1536
+        },
+        "Fast": {
+          "full": "7_Fast",
+          "face": "7_Fastf",
+          "eyes": "7_Faste",
+          "note": "The eyes and the slight difference in lid height look natural. The shirt loses the yellow cast.",
+          "grade": "Close",
+          "ms": 7918,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the pale sage fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Anchor the existing head <head> in its exact source position and scale as you adjust illumination. Soften the overhead shadow in the eye sockets and reduce the yellow cast. Keep the brown knit, waves of hair and white shoes intact. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 1024,
+          "height": 1536
+        },
+        "Quality": {
+          "full": "7_Quality",
+          "face": "7_Qualityf",
+          "eyes": "7_Qualitye",
+          "note": "The gaze and the brows look similar. The inner corners look a touch darker. The knit stays detailed.",
+          "grade": "Close",
+          "ms": 6583,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the pale sage fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Anchor the existing head <head> in its exact source position and scale as you adjust illumination. Soften the overhead shadow in the eye sockets and reduce the yellow cast. Keep the brown knit, waves of hair and white shoes intact. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 1024,
+          "height": 1536
+        },
+        "G21": {
+          "full": "7_G21",
+          "face": "7_G21f",
+          "eyes": "7_G21e",
+          "note": "The eye line is close, though deep shadows remain under the eyes. There is a warm tint to the white tee.",
+          "grade": "Close",
+          "ms": 13638,
+          "prompt": "Edit the first photograph. Replace its surroundings with the studio shown in the second photograph. Use image 2 only for the pale sage fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Retain the original head at the same position and scale. Change only the illumination on the person. Soften the overhead shadow in the eye sockets and reduce the yellow cast. Keep the brown knit, waves of hair and white shoes intact. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 848,
+          "height": 1264
+        }
+      },
+      "earlier": "Edit image 1 to photograph the same person in the empty studio from image 2. Use image 1 exclusively for the person and image 2 exclusively for the set, floor, light direction and shadows. Match the pale sage fabric and floor in the reference. Keep the centre calm, with broad low-contrast folds to the side. Use the same soft directional light and gentle falloff on the fabric, skin and clothing. Preserve detail in dark fabric and highlights. Replace the entire original room. Apply soft, neutral, diffused fill to the person where needed. Lift deep shadows and correct strong colour casts. Match the light direction and falloff to the new room without tinting skin or clothing. Make soft grounded shadows. Preserve the exact eyes, eyelids, brows, glasses, nose, mouth, hairline, expression, age, facial hair and natural complexion of image 1. Keep natural texture and obscured details. Preserve the exact pose, body proportions, hands, phone, outfit, colour, fabric patterns, hems, accessories and footwear. Keep every visible detail of the wearer and their clothes unchanged. Show the entire person from head through both shoes, with a little headroom and natural contact shadows. Return one natural, realistic vertical portrait. No face retouching, beauty filters, extra people, text or borders.",
+      "first": "prev7"
+    },
+    {
+      "id": "10",
+      "title": "Reflection on glasses",
+      "scene": "truffle",
+      "level": "Moderate",
+      "note": "Use the bright window mark on the left of the photo and the stripe of glare on the other lens. Making a more visible eye by erasing either reflection would be a misleading improvement.",
+      "mask": false,
+      "box": [
+        0.0266,
+        0.3836,
+        0.1937,
+        0.6037
+      ],
+      "line": "Leave the lens reflections and partially obscured eyes as photographed. Preserve the stripe spacing and collar while adapting the soft light on the clothing.",
+      "top": [
+        "Fast"
+      ],
+      "views": {
+        "Original": {
+          "full": "8_Original",
+          "face": "8_Originalf",
+          "eyes": "8_Originale",
+          "width": 1024,
+          "height": 1536
+        },
+        "Fast": {
+          "full": "8_Fast",
+          "face": "8_Fastf",
+          "eyes": "8_Faste",
+          "note": "The shape and angle of the frames hold up. The small window mark and the line of the smile stay close.",
+          "grade": "Close",
+          "ms": 6439,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the soft truffle fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Anchor the existing head <head> in its exact source position and scale as you adjust illumination. Leave the lens reflections and partially obscured eyes as photographed. Preserve the stripe spacing and collar while adapting the soft light on the clothing. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 1024,
+          "height": 1536
+        },
+        "Quality": {
+          "full": "8_Quality",
+          "face": "8_Qualityf",
+          "eyes": "8_Qualitye",
+          "note": "A close match. The vertical reflection on the lens is stronger and the eyelid looks slightly more shaded.",
+          "grade": "Close",
+          "ms": 6777,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the soft truffle fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Anchor the existing head <head> in its exact source position and scale as you adjust illumination. Leave the lens reflections and partially obscured eyes as photographed. Preserve the stripe spacing and collar while adapting the soft light on the clothing. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 1024,
+          "height": 1536
+        },
+        "G21": {
+          "full": "8_G21",
+          "face": "8_G21f",
+          "eyes": "8_G21e",
+          "note": "The eye behind the brighter lens is less distinct. The reflection spreads differently across the lens.",
+          "grade": "Review",
+          "ms": 16326,
+          "prompt": "Edit the first photograph. Replace its surroundings with the studio shown in the second photograph. Use image 2 only for the soft truffle fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Retain the original head at the same position and scale. Change only the illumination on the person. Leave the lens reflections and partially obscured eyes as photographed. Preserve the stripe spacing and collar while adapting the soft light on the clothing. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 848,
+          "height": 1264
+        }
+      },
+      "earlier": "Edit image 1 to photograph the same person in the empty studio from image 2. Use image 1 exclusively for the person and image 2 exclusively for the set, floor, light direction and shadows. Match the soft cocoa truffle fabric and floor in the reference. Keep the centre calm, with broad low-contrast folds to the side. Use the same soft directional light and gentle falloff on the fabric, skin and clothing. Preserve detail in dark fabric and highlights. Replace the entire original room. Apply soft, neutral, diffused fill to the person where needed. Lift deep shadows and correct strong colour casts. Match the light direction and falloff to the new room without tinting skin or clothing. Make soft grounded shadows. Preserve the exact eyes, eyelids, brows, glasses, nose, mouth, hairline, expression, age, facial hair and natural complexion of image 1. Keep natural texture and obscured details. Preserve the exact pose, body proportions, hands, phone, outfit, colour, fabric patterns, hems, accessories and footwear. Keep every visible detail of the wearer and their clothes unchanged. Show the entire person from head through both shoes, with a little headroom and natural contact shadows. Return one natural, realistic vertical portrait. No face retouching, beauty filters, extra people, text or borders.",
+      "first": "prev8"
+    },
+    {
+      "id": "06",
+      "title": "Kitchen light",
+      "scene": "sage",
+      "level": "Moderate",
+      "note": "Compare the fringe, inner corners of both eyes and the shape of the smile. The kitchen cast is gone from all three.",
+      "mask": false,
+      "box": [
+        0.0818,
+        0.3609,
+        0.2487,
+        0.5807
+      ],
+      "line": "Balance the cool overhead illumination on the face. Preserve the fringe, smile, lilac hoodie and the fine stripes underneath.",
+      "top": [
+        "Fast"
+      ],
+      "views": {
+        "Original": {
+          "full": "9_Original",
+          "face": "9_Originalf",
+          "eyes": "9_Originale",
+          "width": 1024,
+          "height": 1536
+        },
+        "Fast": {
+          "full": "9_Fast",
+          "face": "9_Fastf",
+          "eyes": "9_Faste",
+          "note": "The eye spacing and gaze read closest. The skin is a bit smoother than in the original.",
+          "grade": "Close",
+          "ms": 8350,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the pale sage fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Anchor the existing head <head> in its exact source position and scale as you adjust illumination. Balance the cool overhead illumination on the face. Preserve the fringe, smile, lilac hoodie and the fine stripes underneath. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 1024,
+          "height": 1536
+        },
+        "Quality": {
+          "full": "9_Quality",
+          "face": "9_Qualityf",
+          "eyes": "9_Qualitye",
+          "note": "The viewer’s left eye appears slightly rounder and the lower face is smoother. The hoodie colour stays close.",
+          "grade": "Review",
+          "ms": 7443,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the pale sage fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Anchor the existing head <head> in its exact source position and scale as you adjust illumination. Balance the cool overhead illumination on the face. Preserve the fringe, smile, lilac hoodie and the fine stripes underneath. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 1024,
+          "height": 1536
+        },
+        "G21": {
+          "full": "9_G21",
+          "face": "9_G21f",
+          "eyes": "9_G21e",
+          "note": "The smile and fine stripes are clear. Both eyes look a little warmer and darker.",
+          "grade": "Close",
+          "ms": 12600,
+          "prompt": "Edit the first photograph. Replace its surroundings with the studio shown in the second photograph. Use image 2 only for the pale sage fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Retain the original head at the same position and scale. Change only the illumination on the person. Balance the cool overhead illumination on the face. Preserve the fringe, smile, lilac hoodie and the fine stripes underneath. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 848,
+          "height": 1264
+        }
+      },
+      "earlier": "Edit image 1 to photograph the same person in the empty studio from image 2. Use image 1 exclusively for the person and image 2 exclusively for the set, floor, light direction and shadows. Match the pale sage fabric and floor in the reference. Keep the centre calm, with broad low-contrast folds to the side. Use the same soft directional light and gentle falloff on the fabric, skin and clothing. Preserve detail in dark fabric and highlights. Replace the entire original room. Apply soft, neutral, diffused fill to the person where needed. Lift deep shadows and correct strong colour casts. Match the light direction and falloff to the new room without tinting skin or clothing. Make soft grounded shadows. Preserve the exact eyes, eyelids, brows, glasses, nose, mouth, hairline, expression, age, facial hair and natural complexion of image 1. Keep natural texture and obscured details. Preserve the exact pose, body proportions, hands, phone, outfit, colour, fabric patterns, hems, accessories and footwear. Keep every visible detail of the wearer and their clothes unchanged. Show the entire person from head through both shoes, with a little headroom and natural contact shadows. Return one natural, realistic vertical portrait. No face retouching, beauty filters, extra people, text or borders.",
+      "first": "prev9"
+    },
+    {
+      "id": "01",
+      "title": "Window and lamp",
+      "scene": "pearl",
+      "level": "Moderate",
+      "note": "Check the eye in the brighter half of the face and the lines at its outer corner. The check spacing on the shirt and the boot shadows help judge the scene.",
+      "mask": false,
+      "box": [
+        0.0838,
+        0.4035,
+        0.2383,
+        0.6069
+      ],
+      "line": "Balance the cool window side with the warm lamp side. Keep beard texture, fine shirt checks, cuffs and boot leather faithful to image 1.",
+      "top": [
+        "Quality"
+      ],
+      "views": {
+        "Original": {
+          "full": "10_Original",
+          "face": "10_Originalf",
+          "eyes": "10_Originale",
+          "width": 1024,
+          "height": 1536
+        },
+        "Fast": {
+          "full": "10_Fast",
+          "face": "10_Fastf",
+          "eyes": "10_Faste",
+          "note": "The lids appear heavier on the bright side. The check pattern stays fine and the boot shadows are more directional.",
+          "grade": "Review",
+          "ms": 6448,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the pearl ivory fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Anchor the existing head <head> in its exact source position and scale as you adjust illumination. Balance the cool window side with the warm lamp side. Keep beard texture, fine shirt checks, cuffs and boot leather faithful to image 1. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 1024,
+          "height": 1536
+        },
+        "Quality": {
+          "full": "10_Quality",
+          "face": "10_Qualityf",
+          "eyes": "10_Qualitye",
+          "note": "The visible iris and wrinkles at the outer corner look closest. The cheeks still show some window light.",
+          "grade": "Close",
+          "ms": 5742,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the pearl ivory fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Anchor the existing head <head> in its exact source position and scale as you adjust illumination. Balance the cool window side with the warm lamp side. Keep beard texture, fine shirt checks, cuffs and boot leather faithful to image 1. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 1024,
+          "height": 1536
+        },
+        "G21": {
+          "full": "10_G21",
+          "face": "10_G21f",
+          "eyes": "10_G21e",
+          "note": "The gaze holds up, with more contrast in the pupils. The shirt shifts toward a more saturated blue.",
+          "grade": "Close",
+          "ms": 10003,
+          "prompt": "Edit the first photograph. Replace its surroundings with the studio shown in the second photograph. Use image 2 only for the pearl ivory fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Retain the original head at the same position and scale. Change only the illumination on the person. Balance the cool window side with the warm lamp side. Keep beard texture, fine shirt checks, cuffs and boot leather faithful to image 1. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 848,
+          "height": 1264
+        }
+      },
+      "earlier": "Edit image 1 to photograph the same person in the empty studio from image 2. Use image 1 exclusively for the person and image 2 exclusively for the set, floor, light direction and shadows. Match the pearl ivory fabric and floor in the reference. Keep the centre calm, with broad low-contrast folds to the side. Use the same soft directional light and gentle falloff on the fabric, skin and clothing. Preserve detail in dark fabric and highlights. Replace the entire original room. Apply soft, neutral, diffused fill to the person where needed. Lift deep shadows and correct strong colour casts. Match the light direction and falloff to the new room without tinting skin or clothing. Make soft grounded shadows. Preserve the exact eyes, eyelids, brows, glasses, nose, mouth, hairline, expression, age, facial hair and natural complexion of image 1. Keep natural texture and obscured details. Preserve the exact pose, body proportions, hands, phone, outfit, colour, fabric patterns, hems, accessories and footwear. Keep every visible detail of the wearer and their clothes unchanged. Show the entire person from head through both shoes, with a little headroom and natural contact shadows. Return one natural, realistic vertical portrait. No face retouching, beauty filters, extra people, text or borders.",
+      "first": "prev10"
+    },
+    {
+      "id": "03",
+      "title": "White tee and curls",
+      "scene": "navy",
+      "level": "Good",
+      "note": "The eyes agree closely in the two protected edits. Both leave a faint pale rim along the curls against navy. The softer hair edge in the third is a useful comparison.",
+      "mask": true,
+      "box": [
+        0.0432,
+        0.368,
+        0.1919,
+        0.6
+      ],
+      "line": "Keep the current light on the face and white shirt. Preserve the smile and individual curls, including small gaps through which the navy set is visible.",
+      "top": [
+        "Fast",
+        "Quality"
+      ],
+      "views": {
+        "Original": {
+          "full": "11_Original",
+          "face": "11_Originalf",
+          "eyes": "11_Originale",
+          "width": 816,
+          "height": 1450
+        },
+        "Fast": {
+          "full": "11_Fast",
+          "face": "11_Fastf",
+          "eyes": "11_Faste",
+          "note": "The lid line and small eye reflections agree. A fine rim is visible at the top of the curls.",
+          "grade": "Exact sample",
+          "ms": 6768,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the dark navy fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Only edit the white region of the mask. Keep the person in the black region exactly as photographed. Keep the current light on the face and white shirt. Preserve the smile and individual curls, including small gaps through which the navy set is visible. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 816,
+          "height": 1450
+        },
+        "Quality": {
+          "full": "11_Quality",
+          "face": "11_Qualityf",
+          "eyes": "11_Qualitye",
+          "note": "The gaze and smile agree. Some bright strands from the original room remain against navy.",
+          "grade": "Exact sample",
+          "ms": 5172,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the dark navy fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Only edit the white region of the mask. Keep the person in the black region exactly as photographed. Keep the current light on the face and white shirt. Preserve the smile and individual curls, including small gaps through which the navy set is visible. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 816,
+          "height": 1450
+        },
+        "G21": {
+          "full": "11_G21",
+          "face": "11_G21f",
+          "eyes": "11_G21e",
+          "note": "The eyes look very similar with slightly softer lashes. The outline blends into the wall better.",
+          "grade": "Close",
+          "ms": 12186,
+          "prompt": "Edit the first photograph. Replace its surroundings with the studio shown in the second photograph. Use image 2 only for the dark navy fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Keep the entire well-lit foreground person unchanged, edge to edge. Edit the surrounding environment only. Keep the current light on the face and white shirt. Preserve the smile and individual curls, including small gaps through which the navy set is visible. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 768,
+          "height": 1376
+        }
+      },
+      "map": "mask11",
+      "earlier": "Edit image 1 to photograph the same person in the empty studio from image 2. Use image 1 exclusively for the person and image 2 exclusively for the set, floor, light direction and shadows. Match the dark navy fabric and floor in the reference. Keep the centre calm, with broad low-contrast folds to the side. Use the same soft directional light and gentle falloff on the fabric, skin and clothing. Preserve detail in dark fabric and highlights. Replace the entire original room. Apply soft, neutral, diffused fill to the person where needed. Lift deep shadows and correct strong colour casts. Match the light direction and falloff to the new room without tinting skin or clothing. Make soft grounded shadows. Preserve the exact eyes, eyelids, brows, glasses, nose, mouth, hairline, expression, age, facial hair and natural complexion of image 1. Keep natural texture and obscured details. Preserve the exact pose, body proportions, hands, phone, outfit, colour, fabric patterns, hems, accessories and footwear. Keep every visible detail of the wearer and their clothes unchanged. Show the entire person from head through both shoes, with a little headroom and natural contact shadows. Return one natural, realistic vertical portrait. No face retouching, beauty filters, extra people, text or borders.",
+      "first": "prev11"
+    },
+    {
+      "id": "05",
+      "title": "Charcoal knit",
+      "scene": "cocoa",
+      "level": "Good",
+      "note": "Compare the tilt of the eyebrows, the two catchlights and the line of the lower lids. Check the fine bright rim at the top of the braids against the dark curtain.",
+      "mask": true,
+      "box": [
+        0.0266,
+        0.3914,
+        0.1876,
+        0.6425
+      ],
+      "line": "Keep the existing facial exposure and smile, the charcoal tone of the knit and the highlight detail on the jeans. Match the surrounding light to the person.",
+      "top": [
+        "Fast",
+        "Quality"
+      ],
+      "views": {
+        "Original": {
+          "full": "12_Original",
+          "face": "12_Originalf",
+          "eyes": "12_Originale",
+          "width": 816,
+          "height": 1450
+        },
+        "Fast": {
+          "full": "12_Fast",
+          "face": "12_Fastf",
+          "eyes": "12_Faste",
+          "note": "The smile, brow angle and eye reflections agree. There is a very fine pale line at the edge of the hair.",
+          "grade": "Exact sample",
+          "ms": 4869,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the deep cocoa velvet with the fabric pooling by the side, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Only edit the white region of the mask. Keep the person in the black region exactly as photographed. Keep the existing facial exposure and smile, the charcoal tone of the knit and the highlight detail on the jeans. Match the surrounding light to the person. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 816,
+          "height": 1450
+        },
+        "Quality": {
+          "full": "12_Quality",
+          "face": "12_Qualityf",
+          "eyes": "12_Qualitye",
+          "note": "The uneven height of the eyes and the smile carry through. The hairline has a light rim.",
+          "grade": "Exact sample",
+          "ms": 5754,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the deep cocoa velvet with the fabric pooling by the side, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Only edit the white region of the mask. Keep the person in the black region exactly as photographed. Keep the existing facial exposure and smile, the charcoal tone of the knit and the highlight detail on the jeans. Match the surrounding light to the person. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 816,
+          "height": 1450
+        },
+        "G21": {
+          "full": "12_G21",
+          "face": "12_G21f",
+          "eyes": "12_G21e",
+          "note": "The gaze is very close. The lashes look a little softer and the shadow between the shoes is heavier.",
+          "grade": "Close",
+          "ms": 14541,
+          "prompt": "Edit the first photograph. Replace its surroundings with the studio shown in the second photograph. Use image 2 only for the deep cocoa velvet with the fabric pooling by the side, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Keep the entire well-lit foreground person unchanged, edge to edge. Edit the surrounding environment only. Keep the existing facial exposure and smile, the charcoal tone of the knit and the highlight detail on the jeans. Match the surrounding light to the person. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 768,
+          "height": 1376
+        }
+      },
+      "map": "mask12",
+      "earlier": "Edit image 1 to photograph the same person in the empty studio from image 2. Use image 1 exclusively for the person and image 2 exclusively for the set, floor, light direction and shadows. Match the deep cocoa velvet curtain, broad folds and fabric pooling to the side on the floor. Keep the curtain clear of clothing and footwear. Replace the entire original room. Apply soft, neutral, diffused fill to the person where needed. Lift deep shadows and correct strong colour casts. Match the light direction and falloff to the new room without tinting skin or clothing. Make soft grounded shadows. Preserve the exact eyes, eyelids, brows, glasses, nose, mouth, hairline, expression, age, facial hair and natural complexion of image 1. Keep natural texture and obscured details. Preserve the exact pose, body proportions, hands, phone, outfit, colour, fabric patterns, hems, accessories and footwear. Keep every visible detail of the wearer and their clothes unchanged. Show the entire person from head through both shoes, with a little headroom and natural contact shadows. Return one natural, realistic vertical portrait. No face retouching, beauty filters, extra people, text or borders.",
+      "first": "prev12"
+    },
+    {
+      "id": "07",
+      "title": "Soft side light",
+      "scene": "rose",
+      "level": "Good",
+      "note": "Look at the slight smile, the eye on the hair side and the dark edge of the bob. The biggest difference between the first two is the floor shadow.",
+      "mask": true,
+      "box": [
+        0.0716,
+        0.399,
+        0.2101,
+        0.6151
+      ],
+      "line": "Retain the soft side light on the cheek and the exact hair part, head tilt and expression. Let that direction guide the floor shadow.",
+      "top": [
+        "Fast",
+        "Quality"
+      ],
+      "views": {
+        "Original": {
+          "full": "13_Original",
+          "face": "13_Originalf",
+          "eyes": "13_Originale",
+          "width": 816,
+          "height": 1450
+        },
+        "Fast": {
+          "full": "13_Fast",
+          "face": "13_Fastf",
+          "eyes": "13_Faste",
+          "note": "The same fine eye detail survives and both feet have more visible shadows.",
+          "grade": "Exact sample",
+          "ms": 6864,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the dusty rose fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Only edit the white region of the mask. Keep the person in the black region exactly as photographed. Retain the soft side light on the cheek and the exact hair part, head tilt and expression. Let that direction guide the floor shadow. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 816,
+          "height": 1450
+        },
+        "Quality": {
+          "full": "13_Quality",
+          "face": "13_Qualityf",
+          "eyes": "13_Qualitye",
+          "note": "The eyelid angle, soft cheek shadow and dimples agree. There is little shadow under the farther shoe.",
+          "grade": "Exact sample",
+          "ms": 5274,
+          "prompt": "Edit image 1 <ref_image_0> in its original frame. Replace the surroundings with the studio in image 2. Use image 2 only for the dusty rose fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Only edit the white region of the mask. Keep the person in the black region exactly as photographed. Retain the soft side light on the cheek and the exact hair part, head tilt and expression. Let that direction guide the floor shadow. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 816,
+          "height": 1450
+        },
+        "G21": {
+          "full": "13_G21",
+          "face": "13_G21f",
+          "eyes": "13_G21e",
+          "note": "Similar expression, softer eye highlights and a more diffuse shadow to the right of the feet.",
+          "grade": "Close",
+          "ms": 10181,
+          "prompt": "Edit the first photograph. Replace its surroundings with the studio shown in the second photograph. Use image 2 only for the dusty rose fabric, its side folds, floor and soft light direction. Match the studio reference colour, adapting perspective to image 1. Keep the entire well-lit foreground person unchanged, edge to edge. Edit the surrounding environment only. Retain the soft side light on the cheek and the exact hair part, head tilt and expression. Let that direction guide the floor shadow. Keep the exact gaze, iris position, eyelid shape, facial proportions, expression, head angle, age, skin texture, hair, visible glasses and occlusions from image 1. Keep the body shape, hands, pose, outfit construction, colours and shoe details. Leave any hidden detail hidden. Keep both feet exactly where they are. Add subtle contact shadows immediately under the soles, with a softer shadow falling away along the studio floor. Return a single photorealistic portrait with the original framing.",
+          "width": 768,
+          "height": 1376
+        }
+      },
+      "map": "mask13",
+      "earlier": "Edit image 1 to photograph the same person in the empty studio from image 2. Use image 1 exclusively for the person and image 2 exclusively for the set, floor, light direction and shadows. Match the dusty rose fabric and floor in the reference. Keep the centre calm, with broad low-contrast folds to the side. Use the same soft directional light and gentle falloff on the fabric, skin and clothing. Preserve detail in dark fabric and highlights. Replace the entire original room. Apply soft, neutral, diffused fill to the person where needed. Lift deep shadows and correct strong colour casts. Match the light direction and falloff to the new room without tinting skin or clothing. Make soft grounded shadows. Preserve the exact eyes, eyelids, brows, glasses, nose, mouth, hairline, expression, age, facial hair and natural complexion of image 1. Keep natural texture and obscured details. Preserve the exact pose, body proportions, hands, phone, outfit, colour, fabric patterns, hems, accessories and footwear. Keep every visible detail of the wearer and their clothes unchanged. Show the entire person from head through both shoes, with a little headroom and natural contact shadows. Return one natural, realistic vertical portrait. No face retouching, beauty filters, extra people, text or borders.",
+      "first": "prev13"
+    }
+  ],
+  "stories": [
+    {
+      "label": "Pick a Side",
+      "numbers": "Builds 193 & 195",
+      "title": "Remember the choice from the ad.",
+      "problem": "If I picked Petrol in a video, why would I want to search for it after signing up?",
+      "change": "I carried the choice through sign-up, saved four looks and kept the matching side available for a friend. I tested the handoff in both directions with two accounts and simulated the final image service.",
+      "pics": [
+        [
+          "pair",
+          "Choose a side"
+        ],
+        [
+          "saved",
+          "Four looks saved"
+        ]
+      ]
+    },
+    {
+      "label": "Outfit review",
+      "numbers": "Builds 197 & 206",
+      "title": "Did the swap actually stick?",
+      "problem": "The visual picker worked from a product link. A tester who started in Lookbook reached an older review screen where the thumbnails were missing.",
+      "change": "I traced each entry point through final review. I added checks for starter looks, single pieces, swaps and saved drafts. The same choice should still be visible when you commit a credit.",
+      "pics": [
+        [
+          "swap",
+          "A Closet substitution"
+        ],
+        [
+          "look",
+          "A Lookbook selection"
+        ]
+      ]
+    },
+    {
+      "label": "Pip",
+      "numbers": "Build 200",
+      "title": "Which outfit is Pip talking about?",
+      "problem": "In a long conversation, the outfit and the advice looked like one message. Swapping a piece could make earlier advice confusing.",
+      "change": "I pinned a compact outfit summary above the chat and labelled older advice after a switch. I also put the choice of stylist icon within reach of the conversation.",
+      "pics": [
+        [
+          "chat",
+          "Pinned outfit"
+        ],
+        [
+          "icon",
+          "Stylist options"
+        ]
+      ]
+    },
+    {
+      "label": "Waiting",
+      "numbers": "Builds 208 & 209",
+      "title": "That isn’t my shirt.",
+      "problem": "I tried three animations and 100 rotating lines to fill a roughly 30-second wait. A generic plaid shirt made it look as though the wrong item was being processed.",
+      "change": "I used the selected item when a matching cutout existed. The original reference came next. When neither was available, a thread animation kept the screen moving without showing the wrong clothes.",
+      "pics": [
+        [
+          "oldQ",
+          "208 · Sample shirt"
+        ],
+        [
+          "queue",
+          "209 · Selected jacket"
+        ]
+      ]
+    },
+    {
+      "label": "Shared links",
+      "numbers": "Build 210",
+      "title": "Make the link itself editable.",
+      "problem": "After a link failed, my first instinct was to tap the URL. The screen expected me to find a separate action. A long browser guide also pushed the saved items down.",
+      "change": "I made the link editable, separated unfinished imports from ready items and gave each pasted product a row. Browser setup stays available below the work.",
+      "pics": [
+        [
+          "links",
+          "Shared links inbox"
+        ],
+        [
+          "edit",
+          "Edit individual links"
+        ]
+      ]
+    }
+  ],
+  "releases": [
+    [
+      193,
+      "Social",
+      "Choose a photo inside a Duo",
+      "I tested the dead end where a friend had no photo in the shared collection. They could add a photo or reuse a saved look without leaving the invitation. The second person still had to approve."
+    ],
+    [
+      195,
+      "Social",
+      "Carry an outfit choice through sign-up",
+      "I checked the ad handoff with two accounts, four saved outfits and both directions of the invitation. I also tested optional height entry in centimetres, feet and inches, or total inches."
+    ],
+    [
+      196,
+      "Photos",
+      "Give mirror selfies a fair test",
+      "I tested a clear mirror selfie, a covered face, a group and a cropped portrait. The clear selfie passed. A crop could work for a top, so I revised the framing rule and ran the four cases again."
+    ],
+    [
+      197,
+      "Outfits",
+      "Swap a piece from the Closet",
+      "I took a product link through visual selection, substituted saved clothing and checked what happened when an item disappeared or the draft reopened."
+    ],
+    [
+      198,
+      "Outfits",
+      "Keep the choices after an interruption",
+      "I closed and reopened the app with one swapped piece and one deselected item. I checked that both decisions survived and that changing trousers kept the chosen shoes."
+    ],
+    [
+      199,
+      "Outfits",
+      "Give each hanger one job",
+      "An outfit photo could stand in for a single sweater. I tightened how a saved piece was identified, checked older hangers and added category filters. I also tested sharing a single tappable URL."
+    ],
+    [
+      200,
+      "Social",
+      "Separate the current outfit from Pip’s advice",
+      "A pinned summary keeps the current pieces visible above chat. I checked what previous advice looked like after changing outfits, then tested icon selection and returning to the conversation."
+    ],
+    [
+      201,
+      "Navigation",
+      "Keep Save above the keyboard",
+      "On a compact phone, the keyboard covered Save and sometimes hid height. I revised the profile editor and tested switching input methods, large text and partial saves."
+    ],
+    [
+      202,
+      "Outfits",
+      "Put shoes on shelves",
+      "I tried a shelf layout with twelve shoe pairs and six heels. I checked switching a shoe inside a pairing, returning to the shelf and saving Sand and Cocoa photo versions."
+    ],
+    [
+      203,
+      "Photos",
+      "Find out why Original came back",
+      "A recording showed a working preview before a two-photo storage check sent the screen back to Original. I tested the last slot, keeping one result and making room for both without another generation."
+    ],
+    [
+      205,
+      "Navigation",
+      "Give a finished look an exit",
+      "I added a direct return from an outfit and made Friends and shared boards easier to find. From the Library I opened a finished look, tapped Done and checked that I landed back in On you."
+    ],
+    [
+      206,
+      "Outfits",
+      "Check every route to the final review",
+      "A shortcut from Lookbook skipped the visual thumbnails. I checked saved drafts, starter outfits and product links through the last confirmation. I also moved private photo deletion within reach and added a check for stale build inputs."
+    ],
+    [
+      207,
+      "Outfits",
+      "Make crop review optional",
+      "One long garment name could squeeze its neighbour off screen. I tested long names, larger type and editing either crop. Continuing now confirms the two visible pieces even when neither needs adjusting."
+    ],
+    [
+      208,
+      "Outfits",
+      "Give the wait some variety",
+      "I tested three visual treatments, 100 shuffled messages, pause and reduced motion. Polling kept the same scene while the request was in progress."
+    ],
+    [
+      209,
+      "Outfits",
+      "Show the actual garment",
+      "The sample shirt looked like the wrong order. I changed the queue to use a matched cutout or reference. The same principle applies on shoe shelves, where missing artwork falls back to a footwear symbol."
+    ],
+    [
+      210,
+      "Navigation",
+      "Turn pasted links into products",
+      "I tried broken links, a mixed batch and a long list. I moved the browser guide below the main actions and tested editing an individual URL, correcting a batch and returning to the selection."
+    ],
+    [
+      211,
+      "Photos",
+      "Save two studio versions",
+      "I tested choosing two different settings, changing a selection and switching between saved versions without generating them again. I checked what happens if one saved version is deleted."
+    ],
+    [
+      212,
+      "Photos",
+      "Keep the retailer’s scene out of the try-on",
+      "Importing the retailer’s background could compromise clothing details. I removed the option and checked that saved-photo backgrounds survived the final request and older drafts."
+    ],
+    [
+      213,
+      "Photos",
+      "Leave Original alone by default",
+      "I added an optional FLUX 3.1 Fast lighting preview with a comparison to the original. I also removed Olive Room from new choices and checked that existing photos remained available."
+    ],
+    [
+      214,
+      "Photos",
+      "Choose one frame and light it for the studio",
+      "I brought guided capture into the main app and changed studio preparation while keeping FLUX Virtual Try-On v2. I checked the signed app for the native camera and all 53 voice files. Live camera pacing still needed a physical iPhone check."
+    ]
+  ],
+  "six": {
+    "original": {
+      "image": "six-B-O",
+      "width": 941,
+      "height": 1672
+    },
+    "mask": {
+      "image": "six-mask",
+      "width": 941,
+      "height": 1672
+    },
+    "variants": [
+      {
+        "name": "FLUX 3.1 Fast",
+        "plain": {
+          "image": "six-B-Fast",
+          "seconds": 9.877,
+          "prompt": "Edit the supplied photo. Replace only the cluttered bedroom with a plain warm-grey studio wall and a natural matte floor. Fit the wall and floor to the existing camera perspective and add soft contact shadows under both shoes. Keep the original light and exposure on the entire person. Keep the original viewpoint, crop and scale. Keep the precise eyes, nose, slight smile, cheeks, hairline, curls, skin colour, natural texture, age and body proportions. Preserve the cobalt blue T-shirt, jeans, burgundy shoes, bracelets, relaxed arms, fingers and posture.",
+          "width": 768,
+          "height": 1360
+        },
+        "protected": {
+          "image": "six-L-Fast",
+          "seconds": 6.663,
+          "prompt": "Edit the supplied photo. The white area of the mask can be edited. Keep the black area and the rest of the subject exactly as photographed. Replace only the cluttered bedroom with a plain warm-grey studio wall and a natural matte floor. Fit the wall and floor to the existing camera perspective and add soft contact shadows under both shoes. Keep the original light and exposure on the entire person. Keep the original viewpoint, crop and scale. Keep the precise eyes, nose, slight smile, cheeks, hairline, curls, skin colour, natural texture, age and body proportions. Preserve the cobalt blue T-shirt, jeans, burgundy shoes, bracelets, relaxed arms, fingers and posture.",
+          "width": 941,
+          "height": 1672,
+          "changed": 0,
+          "total": 37363
+        }
+      },
+      {
+        "name": "FLUX 3.1 Quality",
+        "plain": {
+          "image": "six-B-Quality",
+          "seconds": 7.998,
+          "prompt": "Edit the supplied photo. Replace only the cluttered bedroom with a plain warm-grey studio wall and a natural matte floor. Fit the wall and floor to the existing camera perspective and add soft contact shadows under both shoes. Keep the original light and exposure on the entire person. Keep the original viewpoint, crop and scale. Keep the precise eyes, nose, slight smile, cheeks, hairline, curls, skin colour, natural texture, age and body proportions. Preserve the cobalt blue T-shirt, jeans, burgundy shoes, bracelets, relaxed arms, fingers and posture.",
+          "width": 768,
+          "height": 1360
+        },
+        "protected": {
+          "image": "six-L-Quality",
+          "seconds": 8.176,
+          "prompt": "Edit the supplied photo. The white area of the mask can be edited. Keep the black area and the rest of the subject exactly as photographed. Replace only the cluttered bedroom with a plain warm-grey studio wall and a natural matte floor. Fit the wall and floor to the existing camera perspective and add soft contact shadows under both shoes. Keep the original light and exposure on the entire person. Keep the original viewpoint, crop and scale. Keep the precise eyes, nose, slight smile, cheeks, hairline, curls, skin colour, natural texture, age and body proportions. Preserve the cobalt blue T-shirt, jeans, burgundy shoes, bracelets, relaxed arms, fingers and posture.",
+          "width": 941,
+          "height": 1672,
+          "changed": 0,
+          "total": 37363
+        }
+      },
+      {
+        "name": "Nano Banana 3",
+        "plain": {
+          "image": "six-B-G3",
+          "seconds": 10.017,
+          "prompt": "Make a faithful edit of this private virtual fitting reference. First retain the precise eyes, nose, slight smile, cheeks, hairline, curls, skin colour, natural texture, age and body proportions. Preserve the cobalt blue T-shirt, jeans, burgundy shoes, bracelets, relaxed arms, fingers and posture. Replace only the cluttered bedroom with a plain warm-grey studio wall and a natural matte floor. Fit the wall and floor to the existing camera perspective and add soft contact shadows under both shoes. Keep the original light and exposure on the entire person. Keep the original viewpoint, crop and scale. Keep all naturally visible detail and all original occlusions. Return a single photograph with natural texture and realistic shadows.",
+          "width": 756,
+          "height": 1344
+        },
+        "protected": {
+          "image": "six-L-G3",
+          "seconds": 17.865,
+          "prompt": "Make a faithful edit of this private virtual fitting reference. The white area of the mask can be edited. Keep the black area and the rest of the subject exactly as photographed. First retain the precise eyes, nose, slight smile, cheeks, hairline, curls, skin colour, natural texture, age and body proportions. Preserve the cobalt blue T-shirt, jeans, burgundy shoes, bracelets, relaxed arms, fingers and posture. Replace only the cluttered bedroom with a plain warm-grey studio wall and a natural matte floor. Fit the wall and floor to the existing camera perspective and add soft contact shadows under both shoes. Keep the original light and exposure on the entire person. Keep the original viewpoint, crop and scale. Keep all naturally visible detail and all original occlusions. Return a single photograph with natural texture and realistic shadows.",
+          "width": 941,
+          "height": 1672,
+          "changed": 36573,
+          "total": 37363
+        }
+      },
+      {
+        "name": "Nano Banana 2.1",
+        "plain": {
+          "image": "six-B-G21",
+          "seconds": 10.602,
+          "prompt": "Make a faithful edit of this private virtual fitting reference. First retain the precise eyes, nose, slight smile, cheeks, hairline, curls, skin colour, natural texture, age and body proportions. Preserve the cobalt blue T-shirt, jeans, burgundy shoes, bracelets, relaxed arms, fingers and posture. Replace only the cluttered bedroom with a plain warm-grey studio wall and a natural matte floor. Fit the wall and floor to the existing camera perspective and add soft contact shadows under both shoes. Keep the original light and exposure on the entire person. Keep the original viewpoint, crop and scale. Keep all naturally visible detail and all original occlusions. Return a single photograph with natural texture and realistic shadows.",
+          "width": 768,
+          "height": 1376
+        }
+      },
+      {
+        "name": "FLUX 3 Image",
+        "plain": {
+          "image": "six-B-F3",
+          "seconds": 39.857,
+          "prompt": "Edit the supplied photo. Replace only the cluttered bedroom with a plain warm-grey studio wall and a natural matte floor. Fit the wall and floor to the existing camera perspective and add soft contact shadows under both shoes. Keep the original light and exposure on the entire person. Keep the original viewpoint, crop and scale. Keep the precise eyes, nose, slight smile, cheeks, hairline, curls, skin colour, natural texture, age and body proportions. Preserve the cobalt blue T-shirt, jeans, burgundy shoes, bracelets, relaxed arms, fingers and posture.",
+          "width": 768,
+          "height": 1360
+        }
+      },
+      {
+        "name": "FLUX 3 Klein",
+        "plain": {
+          "image": "six-B-Klein",
+          "seconds": 10.872,
+          "prompt": "Edit the supplied photo. Replace only the cluttered bedroom with a plain warm-grey studio wall and a natural matte floor. Fit the wall and floor to the existing camera perspective and add soft contact shadows under both shoes. Keep the original light and exposure on the entire person. Preserve the exact face, skin colour, expression, hair, body shape, hands, stance, cobalt shirt, jeans and shoes.",
+          "width": 768,
+          "height": 1360
+        }
+      }
+    ]
+  },
+  "regions": {
+    "poloW": [
+      0.3018065887353879,
+      0.053229665071770335,
+      0.2869287991498406,
+      0.16148325358851676
+    ],
+    "polo": [
+      0.33815925542916236,
+      0.05517241379310345,
+      0.27197518097207857,
+      0.1813793103448276
+    ],
+    "polo17": [
+      0.6786206896551724,
+      0.04446742502585315,
+      0.11862068965517242,
+      0.1778697001034126
+    ]
+  },
+  "metrics": "gallery_position,case_label,studio,light,mode,engine,control,output_width,output_height,successful_ms,429_before_success,run_estimate_usd,eye_review,identical_eye_pixels,sampled_eye_pixels\r\n1,Stripes from blinds,mist,Poor,Fast,flux-3.1-image,Head box,1024,1536,8292,0,0.0120000,Close,,\r\n1,Stripes from blinds,mist,Poor,Quality,flux-3.1-image,Head box,1024,1536,10665,0,0.0210000,Close,,\r\n1,Stripes from blinds,mist,Poor,G21,gemini-nano-banana-2.1,Written instructions,848,1264,13738,0,0.0426075,Review,,\r\n2,Even daylight,mist,Good,Fast,flux-3.1-image,Person mask,1024,1536,5223,0,0.0120000,Exact sample,2436,2436\r\n2,Even daylight,mist,Good,Quality,flux-3.1-image,Person mask,1024,1536,7582,0,0.0210000,Exact sample,2436,2436\r\n2,Even daylight,mist,Good,G21,gemini-nano-banana-2.1,Written instructions,848,1264,10156,0,0.0403755,Review,,\r\n3,Backlit glasses,pearl,Poor,Fast,flux-3.1-image,Head box,900,1600,5618,0,0.0075000,Unclear,,\r\n3,Backlit glasses,pearl,Poor,Quality,flux-3.1-image,Head box,900,1600,6779,0,0.0150000,Unclear,,\r\n3,Backlit glasses,pearl,Poor,G21,gemini-nano-banana-2.1,Written instructions,768,1376,12958,0,0.0427485,Unclear,,\r\n4,Mirror selfie,cocoa,Moderate,Fast,flux-3.1-image,Head box,1024,1536,5679,0,0.0120000,Close,,\r\n4,Mirror selfie,cocoa,Moderate,Quality,flux-3.1-image,Head box,1024,1536,9715,0,0.0210000,Close,,\r\n4,Mirror selfie,cocoa,Moderate,G21,gemini-nano-banana-2.1,Written instructions,848,1264,15892,0,0.0506490,Review,,\r\n5,Seated by a window,truffle,Moderate,Fast,flux-3.1-image,Head box,967,1450,7580,0,0.0075000,Close,,\r\n5,Seated by a window,truffle,Moderate,Quality,flux-3.1-image,Head box,967,1450,6577,0,0.0150000,Review,,\r\n5,Seated by a window,truffle,Moderate,G21,gemini-nano-banana-2.1,Written instructions,848,1264,14575,0,0.0445125,Review,,\r\n6,Deep backlight,navy,Poor,Fast,flux-3.1-image,Head box,1024,1536,8268,0,0.0120000,Unclear,,\r\n6,Deep backlight,navy,Poor,Quality,flux-3.1-image,Head box,1024,1536,6537,0,0.0210000,Unclear,,\r\n6,Deep backlight,navy,Poor,G21,gemini-nano-banana-2.1,Written instructions,848,1264,12403,0,0.0432345,Unclear,,\r\n7,Two light colours,rose,Poor,Fast,flux-3.1-image,Head box,967,1450,7407,0,0.0075000,Close,,\r\n7,Two light colours,rose,Poor,Quality,flux-3.1-image,Head box,967,1450,8734,0,0.0150000,Close,,\r\n7,Two light colours,rose,Poor,G21,gemini-nano-banana-2.1,Written instructions,848,1264,12671,0,0.0432060,Review,,\r\n8,Yellow hallway,sage,Poor,Fast,flux-3.1-image,Head box,1024,1536,7918,0,0.0120000,Close,,\r\n8,Yellow hallway,sage,Poor,Quality,flux-3.1-image,Head box,1024,1536,6583,0,0.0210000,Close,,\r\n8,Yellow hallway,sage,Poor,G21,gemini-nano-banana-2.1,Written instructions,848,1264,13638,0,0.0459945,Close,,\r\n9,Reflection on glasses,truffle,Moderate,Fast,flux-3.1-image,Head box,1024,1536,6439,0,0.0120000,Close,,\r\n9,Reflection on glasses,truffle,Moderate,Quality,flux-3.1-image,Head box,1024,1536,6777,0,0.0210000,Close,,\r\n9,Reflection on glasses,truffle,Moderate,G21,gemini-nano-banana-2.1,Written instructions,848,1264,16326,0,0.0467640,Review,,\r\n10,Kitchen light,sage,Moderate,Fast,flux-3.1-image,Head box,1024,1536,8350,0,0.0120000,Close,,\r\n10,Kitchen light,sage,Moderate,Quality,flux-3.1-image,Head box,1024,1536,7443,0,0.0210000,Review,,\r\n10,Kitchen light,sage,Moderate,G21,gemini-nano-banana-2.1,Written instructions,848,1264,12600,0,0.0471045,Close,,\r\n11,Window and lamp,pearl,Moderate,Fast,flux-3.1-image,Head box,1024,1536,6448,0,0.0120000,Review,,\r\n11,Window and lamp,pearl,Moderate,Quality,flux-3.1-image,Head box,1024,1536,5742,0,0.0210000,Close,,\r\n11,Window and lamp,pearl,Moderate,G21,gemini-nano-banana-2.1,Written instructions,848,1264,10003,0,0.0410235,Close,,\r\n12,White tee and curls,navy,Good,Fast,flux-3.1-image,Person mask,816,1450,6768,0,0.0075000,Exact sample,2214,2214\r\n12,White tee and curls,navy,Good,Quality,flux-3.1-image,Person mask,816,1450,5172,0,0.0150000,Exact sample,2214,2214\r\n12,White tee and curls,navy,Good,G21,gemini-nano-banana-2.1,Written instructions,768,1376,12186,0,0.0447135,Close,,\r\n13,Charcoal knit,cocoa,Good,Fast,flux-3.1-image,Person mask,816,1450,4869,0,0.0075000,Exact sample,2523,2523\r\n13,Charcoal knit,cocoa,Good,Quality,flux-3.1-image,Person mask,816,1450,5754,0,0.0150000,Exact sample,2523,2523\r\n13,Charcoal knit,cocoa,Good,G21,gemini-nano-banana-2.1,Written instructions,768,1376,14541,4,0.0449505,Close,,\r\n14,Soft side light,rose,Good,Fast,flux-3.1-image,Person mask,816,1450,6864,0,0.0075000,Exact sample,2262,2262\r\n14,Soft side light,rose,Good,Quality,flux-3.1-image,Person mask,816,1450,5274,0,0.0150000,Exact sample,2262,2262\r\n14,Soft side light,rose,Good,G21,gemini-nano-banana-2.1,Written instructions,768,1376,10181,0,0.0418920,Close,,\r\n"
+}

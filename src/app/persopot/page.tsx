@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Instrument_Serif } from "next/font/google";
-import { ViewportPreview } from "@/components/home/ViewportPreview";
+import { ShortlistDemo } from "@/components/persopot/ShortlistDemo";
 import { FittingProvider, FittingRoom, InputRoutes, PipReplay } from "@/components/persopot/FittingRoom";
 import styles from "./story.module.css";
 
 const serif = Instrument_Serif({ subsets:["latin"],weight:"400",style:["normal","italic"],display:"swap",variable:"--pot-serif" });
 export const metadata: Metadata = {
   title: "PersoPot · Designing a virtual fitting room | Ajwad Rauf",
-  description: "Explore how I connected product links, wardrobe photos, a Chrome extension and a ChatGPT pilot to help someone decide what to wear.",
+  description: "Explore how I connected product links, wardrobe photos, a Chrome extension and a ChatGPT pilot to help someone decide what to wear. Explore my lighting trials and compare three AI models.",
   alternates: { canonical: "https://www.ajwadrauf.com/persopot" },
 };
 
@@ -20,7 +20,8 @@ export default function PersoPotStory(){
       <div className={styles.wrap}>
         <nav aria-label="Portfolio" className={styles.head}>
           <Link href="/#ar-persopot">↖ &nbsp;Ajwad Rauf</Link>
-          <a href="#inputs">Integrations</a><a href="#closet">Closet</a><a href="#pip">Pip</a><a href="#campaign">Campaign</a>
+          <a href="#inputs">Integrations</a><a href="#closet">Closet</a><a href="#pip">Pip</a><a href="#shared">Shortlist</a><a href="#campaign">Campaign</a>
+          <a href="/persopot/research" className={styles.researchNav}>Research</a>
           <a href="https://persopot.com/" target="_blank" rel="noreferrer">Open PersoPot ↗</a>
         </nav>
         <header className={styles.intro}>
@@ -34,6 +35,33 @@ export default function PersoPotStory(){
       </div>
     </div>
     <div className={styles.wrap}>
+      <section id="research" className={styles.study} aria-labelledby="research-title">
+        <div className={styles.copy}>
+          <p className={styles.label}>AI research &nbsp; / &nbsp; Lighting trial 17</p>
+          <h2 id="research-title">Where did that <em>smile</em> come from?</h2>
+          <p>I asked the model to fix the lighting. It came within one point of the reference brightness, but it gave her a smile. I marked the image for a retake.</p>
+          <div className={styles.studyLinks}>
+            <a href="/persopot/research">Read the research <span aria-hidden>→</span></a>
+            <a href="/persopot/research#lab">Compare models <span aria-hidden>→</span></a>
+          </div>
+        </div>
+        <figure className={styles.proof}>
+          <div className={styles.triptych}>
+            {[
+              ["in", "Test input", "47.35", "Darkened portrait with a neutral expression"],
+              ["fast", "Fast edit", "133.13", "Relit portrait with the corners of the mouth lifted"],
+              ["ref", "Reference", "132.40", "Well-lit reference portrait with a neutral expression"],
+            ].map(([key, title, reading, alt]) => (
+              <div key={key}>
+                <img src={"/pot-study/media/17-"+key+"face.jpeg"} alt={alt} width="172" height="172" loading="lazy"/>
+                <span>{title}</span><strong>{reading}</strong>
+              </div>
+            ))}
+          </div>
+          <figcaption>Mean face brightness out of 255 · Fictional portrait</figcaption>
+        </figure>
+      </section>
+
       <section className={styles.block} id="inputs">
         <div className={styles.intro}>
           <div><p className={styles.label}>01 &nbsp; / &nbsp; Integrations</p><h2>How a look <em>starts.</em></h2></div>
@@ -56,18 +84,15 @@ export default function PersoPotStory(){
         </div>
       </section>
       <section id="pip" className={styles.pip}><PipReplay /></section>
-      <section className={styles.pair}>
-        <div className={styles.copy}>
-          <p className={styles.label}>04 &nbsp; / &nbsp; Shared decisions</p>
-          <h2>“Which <em>one?”</em></h2>
-          <p>That’s the text I designed the rest of the app around. A shopper saves a shortlist to a pot and sends a review link. A friend can react or reply to a particular look without setting up an account first.</p>
-          <p className={styles.foot}>I kept feedback attached to the outfit, so “the green one” still makes sense after someone adds another option.</p>
-          <a href="https://apps.apple.com/ca/app/persopot/id6817541024" target="_blank" rel="noreferrer">View the iPhone and iPad app ↗</a>
+      <section id="shared" className={styles.shared}>
+        <div className={styles.intro}>
+          <div><p className={styles.label}>04 &nbsp; / &nbsp; Shared decisions</p><h2>“Which <em>one?”</em></h2></div>
+          <div className={styles.sharedCopy}>
+            <span>Leah has two outfits in mind for dinner. She sends a link so Bella can reply to the exact look she likes, even without an account. I kept the reply attached to the outfit so it still makes sense if Leah adds a third option.</span>
+            <a href="https://apps.apple.com/ca/app/persopot/id6817541024" target="_blank" rel="noreferrer">View the iPhone and iPad app ↗</a>
+          </div>
         </div>
-        <figure className={styles.reel}>
-          <ViewportPreview src="/homepage/persopot-motion.mp4" poster="/homepage/persopot-motion-poster.jpg" label="A PersoPot shortlist and example reply" descriptionId="pot-film"/>
-          <figcaption id="pot-film">Shortlist walkthrough · Sample conversation · Silent</figcaption>
-        </figure>
+        <ShortlistDemo/>
       </section>
     </div>
     <section id="campaign" className={styles.campaign}>
