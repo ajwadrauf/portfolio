@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { cookies } from "next/headers";
 import { z } from "zod";
+import { isInterviewItem, interviewHref } from "@/lib/recruiterCases";
+import { readRecruiterInterview } from "@/lib/recruiterInterview";
+import Interview from "./Interview";
 import type { WorkplaceContent } from "@/components/recruiter/RecruiterPortfolioChapters";
 import { RecruiterCodeForm } from "@/components/recruiter/RecruiterAccess";
 import { RECRUITER_COOKIE, verifyRecruiterSession } from "@/lib/recruiterAccess";
@@ -46,11 +49,15 @@ function readLabels() {
 }
 
 export default async function RecruiterPage({ searchParams }: {
-  searchParams: Promise<{ status?: string | string[] }>;
+  searchParams: Promise<{ status?: string | string[]; open?: string | string[] }>;
 }) {
   const jar = await cookies();
-  const hasAccess = verifyRecruiterSession(jar.get(RECRUITER_COOKIE)?.value);
-  const { status } = await searchParams;
+  const session = jar.get(RECRUITER_COOKIE)?.value;
+  const hasAccess = verifyRecruiterSession(session);
+  const { status, open } = await searchParams;
+  const destination = isInterviewItem(open) ? interviewHref(open) : undefined;
+  const materials = hasAccess ? await readRecruiterInterview(session) : null;
+  const labels = readLabels();
   const initialError = typeof status === "string" ? status : "";
   const Showcase = hasAccess ? (await import("@/components/recruiter/RecruiterShowcase")).RecruiterShowcase : null;
 
@@ -58,14 +65,24 @@ export default async function RecruiterPage({ searchParams }: {
     <div className="ar-recruiter-page">
       <a className="ar-recruiter-skip" href="#recruiter-main">Skip to content</a>
       <header className="ar-recruiter-header">
-        <div className="ar-recruiter-wrap">
+        <div className={"ar-recruiter-wrap" + (materials ? " ar-interview-nav" : "")}>
           <Link href="/" prefetch={false} className="ar-recruiter-name">ajwad rauf.</Link>
+          {materials && <a className="ar-recruiter-back" href="#selected-work">Selected work ↓</a>}
           <Link href="/" prefetch={false} className="ar-recruiter-back">← Portfolio</Link>
         </div>
       </header>
       {Showcase ? (
         <Showcase
-          {...readLabels()}
+          {...labels}
+          interview={materials && (
+            <Interview
+              employer={labels.employer}
+              role={labels.role}
+              question={materials.question}
+              cover={materials.cover}
+              artifactTitle={materials.artifactTitle}
+            />
+          )}
           workplace={readWorkplace()}
           imageAvailable={Boolean(process.env.RECRUITER_SOCIAL_FRAME)}
           graphAvailable={Boolean(process.env.RECRUITER_COMFY_GRAPH)}
@@ -74,7 +91,7 @@ export default async function RecruiterPage({ searchParams }: {
         <main id="recruiter-main" className="ar-recruiter-wrap ar-recruiter-locked">
           <h1>Have a recruiter code?</h1>
           <p>Use the code Ajwad shared to open your role-specific walkthrough.</p>
-          <RecruiterCodeForm initialError={initialError} />
+          <RecruiterCodeForm initialError={initialError} returnTo={destination} />
         </main>
       )}
     </div>

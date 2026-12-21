@@ -1,6 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  outputFileTracingIncludes: {
+    "/recruiter": ["./private/recruiter-interview.bin"],
+    "/recruiter/interview/*": ["./private/recruiter-interview.bin"],
+  },
   async headers() {
     return [{
       source: "/recruiter/:path*",

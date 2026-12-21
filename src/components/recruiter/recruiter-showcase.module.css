@@ -710,3 +710,24 @@
 .potAnchor .releaseList {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:16px}
 .potAnchor .releaseList > div:first-child {margin-top:0}
 @media(max-width:700px){.potAnchor .releaseList{display:block}.potLinks{gap:0 14px}.potLinks a:last-child{margin:0}.potLinks a{font-size:.94rem}}
+
+/* Keep previous work one click away when an interview is featured. */
+.selected { background: var(--paper); color: var(--ink); }
+.selected .hero { padding-block: 34px 36px; border-bottom: 1px solid var(--line); }
+.selected .hero h2 { margin: 0 0 .45rem; font-size: clamp(2rem,3.7vw,3rem); letter-spacing: -.046em; line-height: 1.1; font-weight: 600; }
+.selected .heroCopy > p { color: var(--muted); font-size: 1.04rem; max-width: 52ch; }
+.selected .heroLinks { margin-top: 14px; }
+.selected .start, .selected .browse { padding: 0; background: transparent; color: #215e54; text-decoration: underline; }
+.selected .start:focus-visible, .selected .browse:focus-visible { outline-color: var(--blue); }
+.selected .proof { color: var(--ink); width:min(100%,430px); }
+.selected .proofPaper { box-shadow: 4px 5px 0 #bed0c1; border: 1px solid #becdc6; padding: 13px 20px; background: #fff; }
+.selected .proofPaper strong { font-size: clamp(1.5rem,2.2vw,2.1rem); margin: 2px 0 7px; }
+.selected .proofPaper > span { padding-top: 6px; }
+.selected .proofTop { margin-bottom: 7px; font-size: 1rem; }
+.selected .proofTop small { color: var(--muted); }
+.selected .proofFoot { margin-top: 11px; color: #215e54; font-size: .96rem; }
+@media (max-width:700px) {
+  .selected .hero { padding-block: 26px; }
+  .selected .proof { margin-top: 15px; }
+  .selected .heroLinks { margin-top: 6px; }
+}

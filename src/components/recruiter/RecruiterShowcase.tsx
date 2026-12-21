@@ -397,16 +397,23 @@ function SocialGraph({ imageAvailable, graphAvailable }: { imageAvailable: boole
   );
 }
 
-export function RecruiterShowcase({ employer, role, projectName, result, imageAvailable, graphAvailable, workplace }: { employer: string; role: string; projectName: string; result: string; imageAvailable: boolean; graphAvailable: boolean; workplace: WorkplaceContent }) {
+export function RecruiterShowcase({ interview, employer, role, projectName, result, imageAvailable, graphAvailable, workplace }: { interview?: ReactNode; employer: string; role: string; projectName: string; result: string; imageAvailable: boolean; graphAvailable: boolean; workplace: WorkplaceContent }) {
   const [forge, persopot, coaching, decisions, more] = chapters;
   const [reviewRun, setReviewRun] = useState(0);
   return (
     <main id="recruiter-main" className={styles.showcase}>
-      <div className={styles.opening}>
+      {interview}
+      <div id="selected-work" className={interview ? styles.selected : styles.opening}>
         <header className={styles.hero}>
           <div className={styles.heroCopy}>
-            <p className={styles.label}>{employer} · {role}</p>
-            <h1>Marketing AI<br /><em>in practice.</em></h1>
+            {interview ? (
+              <h2>Selected work</h2>
+            ) : (
+              <>
+                <p className={styles.label}>{employer} · {role}</p>
+                <h1>Marketing AI<br /><em>in practice.</em></h1>
+              </>
+            )}
             <p>I build tools with the people who run campaigns. Here’s how we catch a misleading subject line, test a model change and put a reviewer in control.</p>
             <div className={styles.heroLinks}>
               <a href="#campaign-production" className={styles.start}>Start with BadgeForge <span aria-hidden="true">↓</span></a>

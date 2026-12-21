@@ -111,3 +111,9 @@
   .ar-recruiter-process li { padding-block:4px; }
 }
 @media(max-width:350px) { .ar-recruiter-fields { flex-direction:column; } }
+
+.ar-recruiter-header .ar-interview-nav { width: min(1250px,calc(100% - 84px)); gap:28px; }
+.ar-interview-nav .ar-recruiter-name { margin-right:auto; }
+@media (max-width:1040px) { .ar-recruiter-header .ar-interview-nav { width:calc(100% - 48px); } }
+@media (max-width:620px) { .ar-recruiter-header .ar-interview-nav { width:calc(100% - 38px); gap:14px; } }
+@media (max-width:390px) { .ar-interview-nav a[href="#selected-work"] { display:none; } }
